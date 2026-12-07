@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; frame-src 'self'; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'">
+  <title>AlwaysBot characters: pick a new look for your desk buddy</title>
+  <meta name="description" content="Free, openly licensed characters for AlwaysBot's pet, made by the community. See them move, then add one from AlwaysBot's settings.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="theme-early.js"></script>
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar" id="top">
+    <a class="logo" href="https://alwaysbot.org/" aria-label="AlwaysBot home">
+      <img src="images/logo.svg" alt="" width="30" height="30">
+      <span>alwaysbot <em>characters</em></span>
+    </a>
+    <nav class="bar__nav" aria-label="Main">
+      <a href="#community">store</a>
+      <a href="#built-in">built in</a>
+      <a href="#make">make one</a>
+      <a href="https://github.com/jaschadub/alwaysbot-characters">github&nbsp;↗</a>
+    </nav>
+    <div class="theme" role="group" aria-label="Colour theme">
+      <button type="button" data-set-theme="system" aria-pressed="true" title="Follow the system">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="10" rx="2"/><path d="M7 17h6M10 13.5V17"/></svg>
+        <span class="vh">System</span>
+      </button>
+      <button type="button" data-set-theme="light" aria-pressed="false" title="Light">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.5"/><path d="M10 1.5v2.2M10 16.3v2.2M1.5 10h2.2M16.3 10h2.2M4 4l1.6 1.6M14.4 14.4 16 16M4 16l1.6-1.6M14.4 5.6 16 4"/></svg>
+        <span class="vh">Light</span>
+      </button>
+      <button type="button" data-set-theme="dark" aria-pressed="false" title="Dark">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 12.5A7 7 0 0 1 7.5 3.5a7 7 0 1 0 9 9Z"/></svg>
+        <span class="vh">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro">
+      <div>
+        <p class="kicker">the character store · free · open licences</p>
+        <h1>New <span class="hl">looks</span> for the pet on your&nbsp;desk.</h1>
+        <p class="lead">Characters people drew and shared for AlwaysBot's pet. Each one
+          walks, climbs, naps and dances with AlwaysBot's own moves and face,
+          so every mood works on every character. Try the buttons under one to
+          see it move.</p>
+      </div>
+      <aside class="how" aria-labelledby="how-title">
+        <h2 id="how-title" class="how__title">Adding one</h2>
+        <ol>
+          <li>In AlwaysBot, open <b>Settings → Pet</b>.</li>
+          <li>Press <b>Get more characters…</b></li>
+          <li><b>Show</b> one, then <b>Add</b> it and save.</li>
+        </ol>
+        <p class="how__or">or in a terminal</p>
+        <pre><code><span class="p">$</span> alwaysbot character browse
+<span class="p">$</span> alwaysbot character add <i>name</i> --use</code></pre>
+        <p class="fine">AlwaysBot only goes online for this when you ask, checks every
+          file, and never adds or updates anything by itself.</p>
+      </aside>
+    </section>
+
+    <section class="shelf" id="community" aria-labelledby="community-title">
+      <header class="shelf__head">
+        <h2 id="community-title">From the community</h2>
+        <p id="community-count" class="count" aria-live="polite">Loading the list…</p>
+      </header>
+      <ul class="cards" id="community-cards"></ul>
+      <div class="empty" id="community-empty" hidden>
+        <div class="empty__face" aria-hidden="true"><i></i><i></i></div>
+        <p><b>Nothing here yet.</b> The store just opened, so the first character could be
+          yours. <a href="#make">Here is how to make one.</a></p>
+      </div>
+    </section>
+
+    <section class="shelf" id="built-in" aria-labelledby="built-in-title">
+      <header class="shelf__head">
+        <h2 id="built-in-title">Comes with AlwaysBot</h2>
+        <p class="count">Already on your computer. Pick them in Settings → Pet.</p>
+      </header>
+      <ul class="cards" id="built-in-cards"></ul>
+    </section>
+
+    <section class="make" id="make" aria-labelledby="make-title">
+      <div>
+        <p class="kicker">send one in</p>
+        <h2 id="make-title">Draw a character, share&nbsp;it.</h2>
+        <p>A character is a <code>character.toml</code> and a few SVG, PNG or WebP
+          parts: a head, a body, arms or claws, legs, maybe ears and a tail. AlwaysBot
+          does all the moving. The
+          <a href="https://github.com/jaschadub/AlwaysBot/blob/main/characters/SKILL.md">step-by-step guide</a>
+          works for people and for coding agents.</p>
+      </div>
+      <ul class="rules">
+        <li><b>Your own art.</b> No characters, mascots, logos or names that belong to
+          someone else, and no lookalikes.</li>
+        <li><b>An open licence.</b> CC0, CC BY, CC BY-SA, Apache 2.0 or MIT.</li>
+        <li><b>Data only.</b> Checked by the same rules AlwaysBot uses, then looked at
+          by a person.</li>
+        <li><b>Send it</b> as a pull request that adds <code>packs/&lt;name&gt;/</code>.
+          <a href="https://github.com/jaschadub/alwaysbot-characters/blob/main/CONTRIBUTING.md">How to send one in</a>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a class="logo" href="https://alwaysbot.org/"><img src="images/logo.svg" alt="" width="22" height="22"><span>alwaysbot</span></a>
+    <nav aria-label="Footer">
+      <a href="https://alwaysbot.org/">AlwaysBot</a>
+      <a href="https://docs.alwaysbot.org/" target="_blank" rel="noopener">Docs</a>
+      <a href="https://github.com/jaschadub/alwaysbot-characters">Store on GitHub</a>
+      <a href="https://github.com/jaschadub/alwaysbot-characters/security/advisories/new">Report a problem privately</a>
+    </nav>
+    <p>Each character has its own open licence, shown on its card. No trackers, no cookies.</p>
+  </footer>
+
+  <a class="totop" href="#top" aria-label="Back to top">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16V4M4.5 9.5 10 4l5.5 5.5"/></svg>
+  </a>
+
+  <template id="card">
+    <li class="card">
+      <div class="card__stage">
+        <iframe sandbox="allow-scripts" loading="lazy" tabindex="-1" width="240" height="200"></iframe>
+      </div>
+      <div class="acts" role="group">
+        <button type="button" data-act="stand" aria-pressed="true">stand</button>
+        <button type="button" data-act="walk" aria-pressed="false">walk</button>
+        <button type="button" data-act="dance" aria-pressed="false">dance</button>
+        <button type="button" data-act="sleep" aria-pressed="false">nap</button>
+      </div>
+      <h3 class="card__name"></h3>
+      <p class="card__about"></p>
+      <p class="card__meta"></p>
+      <div class="card__add">
+        <code></code>
+        <button type="button" class="copy">copy</button>
+      </div>
+    </li>
+  </template>
+</body>
+</html>

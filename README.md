@@ -1,0 +1,76 @@
+# AlwaysBot characters
+
+The character store for [AlwaysBot](https://github.com/jaschadub/AlwaysBot):
+characters for the pet that people made and shared. Each one is free and
+under an open licence.
+
+**Browse them moving at <https://characters.alwaysbot.org/>.**
+
+## Adding a character
+
+In AlwaysBot's settings, open **Pet**, press **Get more characters…**, then
+**Show** to see one moving and **Add** to add it. Or from a terminal:
+
+```sh
+alwaysbot character browse          # what the store has
+alwaysbot character add <name>      # shows who made it and asks first
+alwaysbot character use <name>      # make it the pet
+alwaysbot character remove <name>   # take it away again
+```
+
+AlwaysBot only goes online for the store when you do one of these. It never
+adds or updates anything on its own.
+
+## How a character stays harmless
+
+A character is data only: a `character.toml` and the pictures it names (SVG,
+PNG or WebP). AlwaysBot never runs anything from it. Before a character is
+written to your computer:
+
+- the store's list comes from this repository over HTTPS, and redirects are
+  not followed;
+- every file must match the size and SHA-256 in that list;
+- the character goes through the same checks as one you make yourself:
+  fixed fields only, colours and sizes checked, SVG files with scripts,
+  event attributes or outside links refused, 256 KB per file and 1 MB per
+  character, no links or folders;
+- the name, author and licence must be the ones you were shown.
+
+A character you made yourself with the same name is never replaced, and
+`remove` only removes characters that came from the store.
+
+The list, `index.json`, is built by this repository's workflow from the
+`packs/` folder after review, and signed there with
+[cosign](https://docs.sigstore.dev/) (`index.json.sigstore.json`). To check
+a copy by hand:
+
+```sh
+cosign verify-blob index.json \
+  --bundle index.json.sigstore.json \
+  --certificate-identity https://github.com/jaschadub/alwaysbot-characters/.github/workflows/store.yml@refs/heads/main \
+  --certificate-oidc-issuer https://token.actions.githubusercontent.com
+```
+
+## Sending in a character
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). In short: make a pack with the
+guide in AlwaysBot's
+[`characters/SKILL.md`](https://github.com/jaschadub/AlwaysBot/blob/main/characters/SKILL.md),
+check it with `alwaysbot character check`, and open a pull request that adds
+its folder under `packs/`. Characters must be your own original work under
+an open licence.
+
+## Layout
+
+| Path | What it is |
+|---|---|
+| `packs/<name>/` | One character: `character.toml`, its pictures, a `README.md` and an optional `preview.png`. |
+| `index.json` | The list AlwaysBot reads. Built by the workflow; do not edit it by hand. |
+| `site/` | The gallery page, built together with the list. |
+| `.github/workflows/store.yml` | Checks every pack, builds the list and the gallery, signs the list. |
+
+## Licence
+
+Each character has its own licence, named in its `character.toml` and
+`README.md`. Everything else here is under the Apache License 2.0
+([LICENSE](LICENSE)).
