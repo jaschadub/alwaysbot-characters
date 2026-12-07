@@ -73,5 +73,6 @@ an open licence.
 
 Each character has its own licence and credit, named in its
 `character.toml` and `README.md`. Everything else here is
-Copyright 2026 Jascha Wanger (<https://jascha.me>) and under the Apache
+Copyright 2026 Jascha Wanger (<https://jascha.me>) and AlwaysBot
+contributors, under the Apache
 License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)).
