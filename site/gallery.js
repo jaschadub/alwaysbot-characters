@@ -68,12 +68,6 @@
 
   // ---- Characters
 
-  var BUILT_IN = [
-    { id: "robot", name: "Robot", description: "The original AlwaysBot: a screen face on a small metal body.", author: "AlwaysBot contributors", license: "Apache-2.0" },
-    { id: "ferris", name: "Ferris", description: "Ferris the crab, the unofficial Rust mascot. Walks sideways.", author: "AlwaysBot contributors, after the original Ferris by Karen Rustad Tölva", license: "CC0-1.0" },
-    { id: "cat", name: "Cat", description: "A little black kitten with big green eyes. Twitches its ears and swishes its tail.", author: "AlwaysBot contributors", license: "CC0-1.0" }
-  ];
-
   var ACTS = {
     stand: "act=stand",
     walk: "act=walk",
@@ -165,10 +159,22 @@
     return node;
   }
 
+  // The characters that ship with AlwaysBot, written by the same build from
+  // AlwaysBot's own packs, so names and credits match the program.
   var builtIn = document.getElementById("built-in-cards");
-  BUILT_IN.forEach(function (item) {
-    builtIn.append(card(item, true));
-  });
+  fetch("built-in.json", { cache: "no-cache" })
+    .then(function (response) {
+      if (!response.ok) throw new Error(response.status);
+      return response.json();
+    })
+    .then(function (packs) {
+      (Array.isArray(packs) ? packs : []).forEach(function (item) {
+        builtIn.append(card(item, true));
+      });
+    })
+    .catch(function () {
+      document.getElementById("built-in").hidden = true;
+    });
 
   var shelf = document.getElementById("community-cards");
   var count = document.getElementById("community-count");

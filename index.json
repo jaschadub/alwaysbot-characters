@@ -5,14 +5,14 @@
       "id": "bindy",
       "name": "Bindy",
       "description": "A sunny yellow binder clip who waves its wire handles and holds things together.",
-      "author": "AlwaysBot contributors",
+      "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "8430859f2d8c",
+      "revision": "8bdf1af03424",
       "files": [
         {
           "name": "character.toml",
-          "bytes": 1853,
-          "sha256": "8817327e0dcdec0b0d10349b84d2c5d9d91abc65fac91853ac8c19f42a66d87b"
+          "bytes": 1864,
+          "sha256": "eed99d4492b7e05bb28460b00852bb120f9da87857fb68864555fdcfc5fa90f6"
         },
         {
           "name": "foot.svg",

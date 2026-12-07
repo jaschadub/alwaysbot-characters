@@ -3,7 +3,7 @@
 format = 1
 name = "Bindy"
 description = "A sunny yellow binder clip who waves its wire handles and holds things together."
-author = "AlwaysBot contributors"
+author = "Jascha Wanger (https://jascha.me)"
 license = "CC0-1.0"
 width = 84
 height = 104

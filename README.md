@@ -71,6 +71,7 @@ an open licence.
 
 ## Licence
 
-Each character has its own licence, named in its `character.toml` and
-`README.md`. Everything else here is under the Apache License 2.0
-([LICENSE](LICENSE)).
+Each character has its own licence and credit, named in its
+`character.toml` and `README.md`. Everything else here is
+Copyright 2026 Jascha Wanger (<https://jascha.me>) and under the Apache
+License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)).

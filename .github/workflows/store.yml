@@ -71,10 +71,6 @@ jobs:
           mkdir -p _site
           cp -r site/. _site/
           alwaysbot/target/release/alwaysbot character index packs --out _site
-          for pack in alwaysbot/characters/*/; do
-            name=$(basename "$pack")
-            alwaysbot/target/release/alwaysbot character preview "$pack" --out "_site/previews/built-in-$name.html"
-          done
 
       - uses: actions/upload-artifact@v4
         with:
