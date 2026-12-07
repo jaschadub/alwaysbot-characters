@@ -1,4 +1,45 @@
 {
   "format": 1,
-  "packs": []
+  "packs": [
+    {
+      "id": "bindy",
+      "name": "Bindy",
+      "description": "A sunny yellow binder clip who waves its wire handles and holds things together.",
+      "author": "AlwaysBot contributors",
+      "license": "CC0-1.0",
+      "revision": "8430859f2d8c",
+      "files": [
+        {
+          "name": "character.toml",
+          "bytes": 1853,
+          "sha256": "8817327e0dcdec0b0d10349b84d2c5d9d91abc65fac91853ac8c19f42a66d87b"
+        },
+        {
+          "name": "foot.svg",
+          "bytes": 217,
+          "sha256": "00a8b598040ef4f947c07fb6cb3ecbebf10d307046882d402902bc9928d9f116"
+        },
+        {
+          "name": "handle.svg",
+          "bytes": 481,
+          "sha256": "2fd008a8cbf7146631eebf9febb874e5fc914ad2026b39b3d63df8ed40955ec4"
+        },
+        {
+          "name": "head.svg",
+          "bytes": 714,
+          "sha256": "c75bb1c17894293c6f3923e14c650271ccc1b5418f7a02a84108f8651477788c"
+        },
+        {
+          "name": "leg.svg",
+          "bytes": 271,
+          "sha256": "7e3ded3cb43b58d4824c496e0c917683e880d035d83cac051a7aa5343801be4b"
+        }
+      ],
+      "preview": {
+        "name": "preview.png",
+        "bytes": 5684,
+        "sha256": "58c4ff51ee056a3a5db30bf0fe65b8093d117a02b52fb2d0e16985da242f0010"
+      }
+    }
+  ]
 }

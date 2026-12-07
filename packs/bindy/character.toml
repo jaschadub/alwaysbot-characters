@@ -1,0 +1,128 @@
+# Bindy, a sunny yellow binder clip. The clip's body carries the face, its
+# two wire handles wave like arms, and it toddles on short legs.
+format = 1
+name = "Bindy"
+description = "A sunny yellow binder clip who waves its wire handles and holds things together."
+author = "AlwaysBot contributors"
+license = "CC0-1.0"
+width = 84
+height = 104
+mirror = true
+sit = "legs-forward"
+
+[colors]
+blush = "#ff7a8a"
+
+[face]
+part = "head"
+x = 10
+y = 17
+width = 52
+height = 30
+screen = false
+eyes = "#262a36"
+eye_shape = "round"
+glint = true
+mouth = "#7a2f2a"
+
+# Parts are drawn in this order: later parts cover earlier ones. The head
+# and what sits in it are always drawn over the body.
+
+[[parts]]
+name = "leg-left"
+role = "leg"
+side = "left"
+image = "leg.svg"
+x = 28
+y = 84
+width = 10
+height = 16
+pivot = [5, 2]
+
+[[parts]]
+name = "foot-left"
+parent = "leg-left"
+role = "foot"
+image = "foot.svg"
+x = -3
+y = 12
+width = 14
+height = 7
+
+[[parts]]
+name = "leg-right"
+role = "leg"
+side = "right"
+image = "leg.svg"
+x = 46
+y = 84
+width = 10
+height = 16
+pivot = [5, 2]
+
+[[parts]]
+name = "foot-right"
+parent = "leg-right"
+role = "foot"
+image = "foot.svg"
+x = -1
+y = 12
+width = 14
+height = 7
+
+[[parts]]
+name = "head"
+role = "head"
+image = "head.svg"
+x = 6
+y = 32
+width = 72
+height = 56
+pivot = [36, 54]
+shadow = true
+
+[[parts]]
+name = "handle-left"
+parent = "head"
+role = "claw"
+side = "left"
+image = "handle.svg"
+x = 12
+y = -26
+width = 16
+height = 34
+pivot = [8, 32]
+
+[[parts]]
+name = "handle-right"
+parent = "head"
+role = "claw"
+side = "right"
+image = "handle.svg"
+x = 44
+y = -26
+width = 16
+height = 34
+pivot = [8, 32]
+
+[[parts]]
+name = "cheek-left"
+parent = "head"
+role = "cheek"
+x = 12
+y = 38
+width = 9
+height = 5
+fill = "blush"
+radius = "50%"
+
+[[parts]]
+name = "cheek-right"
+parent = "head"
+role = "cheek"
+x = 51
+y = 38
+width = 9
+height = 5
+fill = "blush"
+radius = "50%"

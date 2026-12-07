@@ -379,7 +379,7 @@ h1 {
   background: #0d0e12;
   border-radius: 10px;
 }
-.card__add code { flex: 1; min-width: 0; overflow-x: auto; white-space: nowrap; color: #e6e3da; font-size: 0.76rem; }
+.card__add code { flex: 1; min-width: 0; color: #e6e3da; font-size: 0.76rem; line-height: 1.45; }
 .card__add code::before { content: "$ "; color: #5fd6e6; }
 .copy {
   padding: 3px 10px;
