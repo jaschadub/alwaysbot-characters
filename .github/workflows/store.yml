@@ -87,6 +87,8 @@ jobs:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
+    outputs:
+      current: ${{ steps.publish.outputs.current }}
     permissions:
       # Only this job, which runs no project code, can get a signing identity
       # or write to the repository.
@@ -103,9 +105,23 @@ jobs:
       - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
 
       - name: Sign and commit the list when it changed
+        id: publish
         env:
           IDENTITY: https://github.com/${{ github.repository }}/.github/workflows/store.yml@${{ github.ref }}
         run: |
+          # A newer push to main has its own run queued behind this one and
+          # publishes everything this one would; stand down instead of
+          # racing it.
+          superseded() {
+            git fetch --quiet origin main
+            [ "$(git rev-parse origin/main)" != "$GITHUB_SHA" ]
+          }
+          if superseded; then
+            echo "main moved on since this run started; the newer run publishes."
+            echo "current=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "current=true" >> "$GITHUB_OUTPUT"
           if cmp -s built/index.json index.json && [ -f index.json.sigstore.json ]; then
             echo "The list is unchanged."
             exit 0
@@ -120,10 +136,17 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index.json index.json.sigstore.json
           git commit -m "Update the character list"
-          git push
+          if ! git push; then
+            if superseded; then
+              echo "main moved on while signing; the newer run publishes."
+              echo "current=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            exit 1
+          fi
 
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.sign.outputs.current == 'true'
     needs: sign
     runs-on: ubuntu-latest
     permissions:
