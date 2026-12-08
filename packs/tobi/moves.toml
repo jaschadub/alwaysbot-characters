@@ -154,6 +154,8 @@ parts.arm-left = { turn = 40 }
 parts.arm-right = { turn = -40 }
 
 # A bow: bend from the belt with the head going down too, hold, straighten.
+# The arms and head turn with the jacket and move to where its shoulders and
+# collar go, so nothing comes apart.
 [[moves]]
 name = "bow"
 seconds = 1.8
@@ -161,15 +163,15 @@ moods = ["happy"]
 
 [[moves.poses]]
 at = 0.3
-parts.torso = { turn = 16, move = [2, 1] }
-parts.head = { turn = 22, move = [11, 7] }
-parts.arm-left = { turn = 8, move = [6, 3] }
-parts.arm-right = { turn = 8, move = [4, 3] }
+parts.torso = { turn = 16 }
+parts.head = { turn = 24, move = [9, 3] }
+parts.arm-left = { turn = 16, move = [8.5, -4.4] }
+parts.arm-right = { turn = 16, move = [6.9, 6.6] }
 
 [[moves.poses]]
 at = 0.7
 ease = "linear"
-parts.torso = { turn = 16, move = [2, 1] }
-parts.head = { turn = 22, move = [11, 7] }
-parts.arm-left = { turn = 8, move = [6, 3] }
-parts.arm-right = { turn = 8, move = [4, 3] }
+parts.torso = { turn = 16 }
+parts.head = { turn = 24, move = [9, 3] }
+parts.arm-left = { turn = 16, move = [8.5, -4.4] }
+parts.arm-right = { turn = 16, move = [6.9, 6.6] }
