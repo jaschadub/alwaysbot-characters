@@ -6,8 +6,8 @@ description = "The Linux penguin. Waddles on orange feet and flaps its flippers.
 author = "Jascha Wanger (https://jascha.me), after Tux by Larry Ewing, made with The GIMP"
 license = "CC0-1.0"
 source = "https://isc.tamu.edu/~lewing/linux/"
-width = 88
-height = 108
+width = 96
+height = 106
 mirror = true
 sit = "legs-forward"
 
@@ -16,60 +16,61 @@ blush = "#ff8fa3"
 
 [face]
 part = "head"
-x = 18
-y = 18
-width = 36
-height = 30
+x = 9
+y = 9
+width = 34
+height = 21
 screen = false
 eyes = "#18181c"
 eye_shape = "round"
 glint = true
 mouth = "#a3550a"
 
+# One pear-shaped penguin: a narrow dome of a head that widens into a big
+# body with a large white belly, flippers at the sides and big feet.
+
 [[parts]]
 name = "leg-left"
 role = "leg"
 side = "left"
 image = "foot.svg"
-x = 24
-y = 96
-width = 20
-height = 12
-pivot = [10, 1]
+flip = true
+x = 16
+y = 91
+width = 28
+height = 15
+pivot = [16, 1]
 
 [[parts]]
 name = "leg-right"
 role = "leg"
 side = "right"
 image = "foot.svg"
-flip = true
-x = 44
-y = 96
-width = 20
-height = 12
-pivot = [10, 1]
+x = 52
+y = 91
+width = 28
+height = 15
+pivot = [12, 1]
 
 [[parts]]
 name = "torso"
 role = "torso"
 image = "torso.svg"
-x = 14
-y = 50
-width = 60
-height = 50
-shadow = true
+x = 6
+y = 30
+width = 84
+height = 66
 
 [[parts]]
 name = "arm-left"
 role = "arm"
 side = "left"
 image = "flipper.svg"
-x = 10
-y = 58
+x = 7
+y = 50
 width = 13
-height = 30
-pivot = [6.5, 3]
-shadow = true
+height = 32
+pivot = [9, 3]
 
 [[parts]]
 name = "arm-right"
@@ -77,32 +78,30 @@ role = "arm"
 side = "right"
 image = "flipper.svg"
 flip = true
-x = 65
-y = 58
+x = 76
+y = 50
 width = 13
-height = 30
-pivot = [6.5, 3]
-shadow = true
+height = 32
+pivot = [4, 3]
 
 [[parts]]
 name = "head"
 role = "head"
 image = "head.svg"
-x = 10
-y = 2
-width = 72
-height = 60
-pivot = [36, 56]
-shadow = true
+x = 22
+y = 0
+width = 52
+height = 46
+pivot = [26, 44]
 
 [[parts]]
 name = "cheek-left"
 parent = "head"
 role = "cheek"
-x = 16
-y = 37
-width = 7
-height = 4
+x = 9
+y = 27
+width = 5
+height = 3
 fill = "blush"
 radius = "50%"
 
@@ -110,9 +109,9 @@ radius = "50%"
 name = "cheek-right"
 parent = "head"
 role = "cheek"
-x = 49
-y = 37
-width = 7
-height = 4
+x = 38
+y = 27
+width = 5
+height = 3
 fill = "blush"
 radius = "50%"
