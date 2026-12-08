@@ -1,9 +1,9 @@
-# Dojo, a small karate kid in an indigo gi with a black belt and a topknot.
+# Tobi, a small karate kid in an indigo gi with a black belt and a topknot.
 # An original character in the spirit of kung fu films and arcade fighting
 # games. Its own moves (a rising kick, a flurry of punches, a jumping spin
 # kick and a bow) are in moves.toml.
 format = 1
-name = "Dojo"
+name = "Tobi"
 description = "A pint-sized karate kid in an indigo gi who kicks, punches, spins and bows."
 author = "Jascha Wanger (https://jascha.me)"
 license = "CC0-1.0"

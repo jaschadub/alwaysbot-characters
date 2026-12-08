@@ -1,5 +1,5 @@
-# Dojo's signature moves, read by AlwaysBot versions that have moves;
-# older ones load Dojo without them.
+# Tobi's signature moves, read by AlwaysBot versions that have moves;
+# older ones load Tobi without them.
 
 [traits]
 walk_speed = 1.1
@@ -7,7 +7,7 @@ show_off = 1.5
 
 # Each pose says where parts are at a point of the
 # move (`at`, 0 to 1); a part a pose leaves out is at rest there, and every
-# move starts and ends at rest. Turns are degrees, clockwise for Dojo facing
+# move starts and ends at rest. Turns are degrees, clockwise for Tobi facing
 # right, so a leg swings forward with a negative turn.
 
 # A rising front kick: chamber, snap the right leg up high, hold, set down.
