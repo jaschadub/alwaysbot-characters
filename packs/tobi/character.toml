@@ -1,0 +1,125 @@
+# Tobi, a small karate kid in an indigo gi with a black belt and a topknot.
+# An original character in the spirit of kung fu films and arcade fighting
+# games. Its own moves (a rising kick, a flurry of punches, a jumping spin
+# kick and a bow) are in moves.toml.
+format = 1
+name = "Tobi"
+description = "A pint-sized karate kid in an indigo gi who kicks, punches, spins and bows."
+author = "Jascha Wanger (https://jascha.me)"
+license = "CC0-1.0"
+width = 84
+height = 112
+mirror = true
+sit = "legs-forward"
+
+[colors]
+blush = "#f08a7e"
+
+[face]
+part = "head"
+x = 12
+y = 21
+width = 32
+height = 23
+screen = false
+rest_eyes = "#2a2433"
+eye_shape = "round"
+glint = true
+mouth = "#7a2f2a"
+
+# Parts are drawn in this order: later parts cover earlier ones. The head
+# and what sits in it are always drawn over the body.
+
+[[parts]]
+name = "arm-left"
+role = "arm"
+side = "left"
+image = "arm.svg"
+flip = true
+x = 16
+y = 52
+width = 12
+height = 30
+pivot = [6, 4]
+shadow = true
+
+[[parts]]
+name = "leg-left"
+role = "leg"
+side = "left"
+image = "leg.svg"
+x = 26
+y = 84
+width = 16
+height = 28
+pivot = [7, 3]
+shadow = true
+
+[[parts]]
+name = "torso"
+role = "torso"
+image = "torso.svg"
+x = 22
+y = 50
+width = 40
+height = 38
+pivot = [20, 34]
+shadow = true
+
+# The kicking leg goes over the jacket, so a kick shows from the hip.
+[[parts]]
+name = "leg-right"
+role = "leg"
+side = "right"
+image = "leg.svg"
+x = 42
+y = 84
+width = 16
+height = 28
+pivot = [7, 3]
+shadow = true
+
+[[parts]]
+name = "arm-right"
+role = "arm"
+side = "right"
+image = "arm.svg"
+x = 56
+y = 52
+width = 12
+height = 30
+pivot = [6, 4]
+shadow = true
+
+[[parts]]
+name = "head"
+role = "head"
+image = "head.svg"
+x = 14
+y = 2
+width = 56
+height = 52
+pivot = [28, 50]
+shadow = true
+
+[[parts]]
+name = "cheek-left"
+parent = "head"
+role = "cheek"
+x = 11
+y = 37
+width = 8
+height = 4
+fill = "blush"
+radius = "50%"
+
+[[parts]]
+name = "cheek-right"
+parent = "head"
+role = "cheek"
+x = 37
+y = 37
+width = 8
+height = 4
+fill = "blush"
+radius = "50%"
