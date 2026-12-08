@@ -23,9 +23,10 @@ concurrency:
 
 env:
   CARGO_TERM_COLOR: always
-  # The AlwaysBot source whose checks the store runs. Move it to each new
-  # release tag once that release has `character index`.
-  ALWAYSBOT_REF: main
+  # The AlwaysBot source whose checks the store runs. The store commands
+  # are on feat/character-store until it is merged; then use main, and
+  # later each release tag.
+  ALWAYSBOT_REF: feat/character-store
 
 jobs:
   build:
