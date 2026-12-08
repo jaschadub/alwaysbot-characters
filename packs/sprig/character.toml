@@ -1,0 +1,146 @@
+# Sprig: original SVG artwork, with expressions and movement supplied by AlwaysBot.
+format = 1
+name = "Sprig"
+description = "A plucky sprout in a clay pot who perks up its leaves and waves eager little vines."
+author = "Jascha Wanger (https://jascha.me)"
+license = "CC0-1.0"
+width = 104
+height = 116
+mirror = true
+sit = "legs-forward"
+
+[colors]
+blush = "#f59c7e"
+
+[face]
+part = "pot"
+x = 14
+y = 15
+width = 44
+height = 32
+screen = false
+eyes = "#302e25"
+eye_shape = "round"
+glint = true
+mouth = "#633c31"
+mouth_shape = "line"
+
+[[parts]]
+name = "root-left"
+role = "leg"
+side = "left"
+image = "root.svg"
+flip = true
+x = 30
+y = 94
+width = 20
+height = 22
+pivot = [13, 3]
+edge = true
+
+[[parts]]
+name = "root-right"
+role = "leg"
+side = "right"
+image = "root.svg"
+x = 54
+y = 94
+width = 20
+height = 22
+pivot = [7, 3]
+edge = true
+
+[[parts]]
+name = "vine-left"
+role = "arm"
+side = "left"
+image = "vine.svg"
+flip = true
+x = 7
+y = 59
+width = 22
+height = 36
+pivot = [17, 4]
+edge = true
+
+[[parts]]
+name = "vine-right"
+role = "arm"
+side = "right"
+image = "vine.svg"
+x = 75
+y = 59
+width = 22
+height = 36
+pivot = [5, 4]
+edge = true
+
+[[parts]]
+name = "pot"
+role = "head"
+image = "pot.svg"
+x = 16
+y = 44
+width = 72
+height = 58
+pivot = [36, 52]
+shadow = true
+
+[[parts]]
+name = "stem"
+parent = "pot"
+role = "extra"
+image = "stem.svg"
+x = 31
+y = -17
+width = 12
+height = 26
+
+[[parts]]
+name = "leaf-left"
+parent = "pot"
+role = "ear"
+side = "left"
+image = "leaf.svg"
+flip = true
+x = 8
+y = -29
+width = 32
+height = 36
+pivot = [27, 33]
+edge = true
+
+[[parts]]
+name = "leaf-right"
+parent = "pot"
+role = "ear"
+side = "right"
+image = "leaf.svg"
+x = 32
+y = -36
+width = 32
+height = 36
+pivot = [5, 33]
+edge = true
+
+[[parts]]
+name = "cheek-left"
+parent = "pot"
+role = "cheek"
+x = 13
+y = 34
+width = 8
+height = 4
+fill = "blush"
+radius = "50%"
+
+[[parts]]
+name = "cheek-right"
+parent = "pot"
+role = "cheek"
+x = 51
+y = 34
+width = 8
+height = 4
+fill = "blush"
+radius = "50%"
