@@ -7,7 +7,7 @@
       "description": "A sunny yellow binder clip who waves its wire handles and holds things together.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "8bdf1af03424",
+      "revision": "bd23bcd534b0",
       "files": [
         {
           "name": "character.toml",
@@ -33,6 +33,11 @@
           "name": "leg.svg",
           "bytes": 271,
           "sha256": "7e3ded3cb43b58d4824c496e0c917683e880d035d83cac051a7aa5343801be4b"
+        },
+        {
+          "name": "moves.toml",
+          "bytes": 3069,
+          "sha256": "db02d310e4f9ce26dcfe908f7faa6d96e35121af5d57c4768d505b11e9bf7ac3"
         }
       ],
       "preview": {
@@ -48,7 +53,7 @@
       "author": "Jascha Wanger (https://jascha.me), after the Go gopher by Renée French",
       "license": "CC-BY-4.0",
       "source": "https://go.dev/blog/gopher",
-      "revision": "54aefafb06ce",
+      "revision": "b116f601858f",
       "files": [
         {
           "name": "character.toml",
@@ -69,6 +74,11 @@
           "name": "head.svg",
           "bytes": 917,
           "sha256": "c2309f605e9b4bc6393587fcbf8a0bdb851cb7dbaeef02f1c067c56f67efc1d3"
+        },
+        {
+          "name": "moves.toml",
+          "bytes": 2937,
+          "sha256": "cb2691bea0c0aed0f6ffd5614183a0dc6189ab5ce54dc5f835dd738fda230611"
         },
         {
           "name": "paw.svg",
@@ -93,7 +103,7 @@
       "description": "A sleepy sloth with long, clawed arms. In no hurry at all, and happiest mid-nap.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "f1407bb8dcc8",
+      "revision": "f59330f35c7d",
       "files": [
         {
           "name": "character.toml",
@@ -114,6 +124,11 @@
           "name": "leg.svg",
           "bytes": 356,
           "sha256": "14e866012d5e50a2e185839d0f890373c185b376bff015caee5c3d78e0d55ecf"
+        },
+        {
+          "name": "moves.toml",
+          "bytes": 1434,
+          "sha256": "95d1a967d53cac7d661a1b34452db8f427e98ed92b27703cf07a1b5be241544a"
         },
         {
           "name": "torso.svg",
@@ -138,7 +153,7 @@
       "description": "A plucky sprout in a clay pot who perks up its leaves and waves eager little vines.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "b0a91f4da621",
+      "revision": "7afd3740b129",
       "files": [
         {
           "name": "character.toml",
@@ -149,6 +164,11 @@
           "name": "leaf.svg",
           "bytes": 627,
           "sha256": "644bfe1dfcca4cb2c1661f784f451a0c12806bfffe201e51c8bfcc4a54385300"
+        },
+        {
+          "name": "moves.toml",
+          "bytes": 2064,
+          "sha256": "f653b27138fa0d3dd15b512d5338fc8d94d7c782b9e12efca93c4ddb61eedf43"
         },
         {
           "name": "pot.svg",
@@ -178,13 +198,58 @@
       }
     },
     {
+      "id": "tobi",
+      "name": "Tobi",
+      "description": "A pint-sized karate kid in an indigo gi who kicks, punches, spins and bows.",
+      "author": "Jascha Wanger (https://jascha.me)",
+      "license": "CC0-1.0",
+      "revision": "654711f3c5d8",
+      "files": [
+        {
+          "name": "character.toml",
+          "bytes": 1963,
+          "sha256": "f383c29eea52ed49b71f2b9f6cf63b945f960930b2cd63bdd214372a58dd5c7d"
+        },
+        {
+          "name": "arm.svg",
+          "bytes": 591,
+          "sha256": "43d0eb4db56a01d61df8bb3e61e17e6aade3b0f2e075977cd1794e5555764ebb"
+        },
+        {
+          "name": "head.svg",
+          "bytes": 930,
+          "sha256": "22a5c0d6d0625bf9de5106c6fcc51613cf3c767828be38cb870c4fcb380651dd"
+        },
+        {
+          "name": "leg.svg",
+          "bytes": 508,
+          "sha256": "4259ae87f4e7c28552c3e230c20b9b629883df4a10acd5e2ca2d85a489f9da91"
+        },
+        {
+          "name": "moves.toml",
+          "bytes": 4285,
+          "sha256": "c76c46667a6ed4548e35c1b01102ab48b602cfeda743528293c5a717484e36d4"
+        },
+        {
+          "name": "torso.svg",
+          "bytes": 1198,
+          "sha256": "8a262461fc76514053ee6df6f88d087810257fb79d65f584b7f461ee7ee412e8"
+        }
+      ],
+      "preview": {
+        "name": "preview.png",
+        "bytes": 10676,
+        "sha256": "281c9c1de9e5738efb8ad9c7164808b52c2c891158461d7783c101c8fc984297"
+      }
+    },
+    {
       "id": "tux",
       "name": "Tux",
       "description": "The Linux penguin. Waddles on orange feet and flaps its flippers.",
       "author": "Jascha Wanger (https://jascha.me), after Tux by Larry Ewing, made with The GIMP",
       "license": "CC0-1.0",
       "source": "https://isc.tamu.edu/~lewing/linux/",
-      "revision": "7983725b3094",
+      "revision": "b58d4ca1675b",
       "files": [
         {
           "name": "character.toml",
@@ -205,6 +270,11 @@
           "name": "head.svg",
           "bytes": 827,
           "sha256": "eb749642bf07988a3db95aa80ab078f3f18670a1d2ec76b8738ebcc1ef16ad60"
+        },
+        {
+          "name": "moves.toml",
+          "bytes": 2758,
+          "sha256": "86230a416493d60ce4da0d6b990c585e9145feceaa50b7f0f99be28f6357f837"
         },
         {
           "name": "torso.svg",
