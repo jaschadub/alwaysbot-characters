@@ -1,0 +1,132 @@
+# SlowPoke, a sleepy sloth. A round furry head with a cream face mask and
+# dark eye patches, long arms with pale claws, and a tuft of hair on top.
+format = 1
+name = "SlowPoke"
+description = "A sleepy sloth with long, clawed arms. In no hurry at all, and happiest mid-nap."
+author = "Jascha Wanger (https://jascha.me)"
+license = "CC0-1.0"
+width = 92
+height = 108
+mirror = true
+sit = "legs-forward"
+
+[colors]
+blush = "#f08c8c"
+
+[face]
+part = "head"
+x = 14
+y = 18
+width = 52
+height = 38
+screen = false
+eyes = "#20140d"
+eye_shape = "round"
+glint = true
+mouth = "#5a3420"
+
+# Parts are drawn in this order: later parts cover earlier ones. The head
+# and what sits in it are always drawn over the body.
+
+[[parts]]
+name = "leg-left"
+role = "leg"
+side = "left"
+image = "leg.svg"
+x = 28
+y = 90
+width = 15
+height = 17
+pivot = [7.5, 2]
+
+[[parts]]
+name = "leg-right"
+role = "leg"
+side = "right"
+image = "leg.svg"
+flip = true
+x = 49
+y = 90
+width = 15
+height = 17
+pivot = [7.5, 2]
+
+[[parts]]
+name = "torso"
+role = "torso"
+image = "torso.svg"
+x = 23
+y = 56
+width = 46
+height = 40
+shadow = true
+
+[[parts]]
+name = "arm-left"
+role = "arm"
+side = "left"
+image = "arm.svg"
+x = 16
+y = 62
+width = 13
+height = 36
+pivot = [6.5, 4]
+shadow = true
+
+[[parts]]
+name = "arm-right"
+role = "arm"
+side = "right"
+image = "arm.svg"
+flip = true
+x = 63
+y = 62
+width = 13
+height = 36
+pivot = [6.5, 4]
+shadow = true
+
+[[parts]]
+name = "head"
+role = "head"
+image = "head.svg"
+x = 6
+y = 6
+width = 80
+height = 66
+pivot = [40, 62]
+shadow = true
+
+[[parts]]
+name = "tuft"
+parent = "head"
+role = "ear"
+side = "left"
+image = "tuft.svg"
+x = 34
+y = -8
+width = 20
+height = 16
+pivot = [10, 15]
+
+[[parts]]
+name = "cheek-left"
+parent = "head"
+role = "cheek"
+x = 14
+y = 48
+width = 9
+height = 5
+fill = "blush"
+radius = "50%"
+
+[[parts]]
+name = "cheek-right"
+parent = "head"
+role = "cheek"
+x = 57
+y = 48
+width = 9
+height = 5
+fill = "blush"
+radius = "50%"

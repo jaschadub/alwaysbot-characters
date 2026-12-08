@@ -40,6 +40,51 @@
         "bytes": 5684,
         "sha256": "58c4ff51ee056a3a5db30bf0fe65b8093d117a02b52fb2d0e16985da242f0010"
       }
+    },
+    {
+      "id": "slowpoke",
+      "name": "SlowPoke",
+      "description": "A sleepy sloth with long, clawed arms. In no hurry at all, and happiest mid-nap.",
+      "author": "Jascha Wanger (https://jascha.me)",
+      "license": "CC0-1.0",
+      "revision": "f1407bb8dcc8",
+      "files": [
+        {
+          "name": "character.toml",
+          "bytes": 1897,
+          "sha256": "2619128eb3c8811df978748abf7b5805d060120c82986a6ff8116c956cc6c266"
+        },
+        {
+          "name": "arm.svg",
+          "bytes": 393,
+          "sha256": "4fa49525d404f63ca377c1e908a74b4a2d686ff4e94d3fb31d46ff265f9535fe"
+        },
+        {
+          "name": "head.svg",
+          "bytes": 955,
+          "sha256": "50c11d6120522ac586d6b618c4a99e0c6cbd6c4ef3acfecb4aac36c177feb098"
+        },
+        {
+          "name": "leg.svg",
+          "bytes": 356,
+          "sha256": "14e866012d5e50a2e185839d0f890373c185b376bff015caee5c3d78e0d55ecf"
+        },
+        {
+          "name": "torso.svg",
+          "bytes": 288,
+          "sha256": "927efa31caab1a1f7dd35735ce5a75beacd6563dd3d30cf6026656cd88a7ef0c"
+        },
+        {
+          "name": "tuft.svg",
+          "bytes": 187,
+          "sha256": "28ca813e2344f713e60951f99f4bdef990ac4c8d6c3e371619612f3b4e35151d"
+        }
+      ],
+      "preview": {
+        "name": "preview.png",
+        "bytes": 9986,
+        "sha256": "4802937990dcb7558129baccd3ffa9901cb726df120f42771ebc2d4fb73a9d59"
+      }
     }
   ]
 }
