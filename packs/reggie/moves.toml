@@ -1,0 +1,190 @@
+# Reggie's own moves, which AlwaysBot plays besides the ones every
+# character has. Each pose says where parts are at a point of the move
+# (`at`, 0 to 1); a part a pose leaves out is at rest there, and every move
+# starts and ends at rest. Turns are degrees, clockwise for the character
+# facing right. Versions of AlwaysBot from before moves ignore this file.
+
+[traits]
+walk_speed = 0.7
+show_off = 1.3
+
+# Lifts his beer, trips over his own boot and sloshes it everywhere. Whoops.
+[[moves]]
+name = "spill"
+seconds = 2.4
+moods = ["surprised"]
+
+[[moves.poses]]
+at = 0.16
+ease = "out"
+parts.arm-right = { turn = -55 }
+parts.can = { turn = 55 }
+parts.head = { turn = -4 }
+
+[[moves.poses]]
+at = 0.3
+ease = "in"
+body = { turn = 9, move = [7, 1] }
+parts.arm-right = { turn = -100 }
+parts.can = { turn = 150 }
+parts.leg-right = { turn = -28 }
+parts.leg-left = { turn = 12 }
+parts.arm-left = { turn = 60 }
+parts.head = { turn = 10, move = [2, 0] }
+parts.splash = { move = [0, 1], scale = [1.6, 1.8] }
+parts.foam = { turn = 20, move = [2, -6] }
+
+[[moves.poses]]
+at = 0.42
+ease = "out"
+body = { turn = 6, move = [6, 0] }
+parts.arm-right = { turn = -110 }
+parts.can = { turn = 170 }
+parts.leg-right = { turn = -18 }
+parts.arm-left = { turn = 70 }
+parts.head = { turn = 8, move = [2, 0] }
+parts.splash = { turn = 10, move = [0, 1], scale = [2.5, 2.5] }
+parts.foam = { turn = 50, move = [6, -12], scale = [0.8, 0.8] }
+
+[[moves.poses]]
+at = 0.56
+body = { turn = 2, move = [3, 0] }
+parts.arm-right = { turn = -80 }
+parts.can = { turn = 120 }
+parts.arm-left = { turn = 40 }
+parts.head = { turn = -6 }
+parts.splash = { turn = 15, move = [0, 1], scale = [2.0, 2.4] }
+parts.foam = { turn = 80, move = [9, -20], scale = [0.6, 0.6] }
+
+[[moves.poses]]
+at = 0.72
+ease = "in-out"
+parts.arm-right = { turn = -40 }
+parts.can = { turn = 40 }
+parts.head = { turn = -10, move = [0, 2] }
+parts.arm-left = { turn = 10 }
+
+[[moves.poses]]
+at = 0.86
+parts.head = { turn = 6, move = [0, 1] }
+
+# Raises his can high for a cheers, then takes a long sip.
+[[moves]]
+name = "cheers"
+seconds = 2.6
+moods = ["happy"]
+
+[[moves.poses]]
+at = 0.18
+ease = "out"
+body = { move = [0, -3] }
+parts.arm-right = { turn = -135 }
+parts.can = { turn = 135 }
+parts.arm-left = { turn = 40 }
+parts.head = { turn = -5 }
+
+[[moves.poses]]
+at = 0.3
+body = { move = [0, 0] }
+parts.arm-right = { turn = -125 }
+parts.can = { turn = 125 }
+parts.arm-left = { turn = 30 }
+parts.head = { turn = -5 }
+
+[[moves.poses]]
+at = 0.42
+ease = "out"
+body = { move = [0, -3] }
+parts.arm-right = { turn = -135 }
+parts.can = { turn = 135 }
+parts.arm-left = { turn = 40 }
+parts.head = { turn = -5 }
+
+[[moves.poses]]
+at = 0.58
+parts.arm-right = { turn = -118 }
+parts.can = { turn = 70 }
+parts.head = { turn = 8, move = [0, -2] }
+
+[[moves.poses]]
+at = 0.8
+ease = "linear"
+parts.arm-right = { turn = -120 }
+parts.can = { turn = 80 }
+parts.head = { turn = 10, move = [0, -2] }
+
+# A happy little two-step, beer held high and steady.
+[[moves]]
+name = "two-step"
+seconds = 2.8
+moods = ["excited"]
+
+[[moves.poses]]
+at = 0.08
+body = { turn = -5, move = [-5, -3] }
+parts.leg-left = { turn = 22 }
+parts.leg-right = { turn = 6 }
+parts.arm-left = { turn = 50 }
+parts.arm-right = { turn = -55 }
+parts.can = { turn = 60 }
+parts.head = { turn = 6 }
+
+[[moves.poses]]
+at = 0.217
+body = { turn = 5, move = [5, -3] }
+parts.leg-left = { turn = -6 }
+parts.leg-right = { turn = -22 }
+parts.arm-left = { turn = 20 }
+parts.arm-right = { turn = -65 }
+parts.can = { turn = 60 }
+parts.head = { turn = -6 }
+
+[[moves.poses]]
+at = 0.353
+body = { turn = -5, move = [-5, -3] }
+parts.leg-left = { turn = 22 }
+parts.leg-right = { turn = 6 }
+parts.arm-left = { turn = 50 }
+parts.arm-right = { turn = -55 }
+parts.can = { turn = 60 }
+parts.head = { turn = 6 }
+
+[[moves.poses]]
+at = 0.49
+body = { turn = 5, move = [5, -3] }
+parts.leg-left = { turn = -6 }
+parts.leg-right = { turn = -22 }
+parts.arm-left = { turn = 20 }
+parts.arm-right = { turn = -65 }
+parts.can = { turn = 60 }
+parts.head = { turn = -6 }
+
+[[moves.poses]]
+at = 0.627
+body = { turn = -5, move = [-5, -3] }
+parts.leg-left = { turn = 22 }
+parts.leg-right = { turn = 6 }
+parts.arm-left = { turn = 50 }
+parts.arm-right = { turn = -55 }
+parts.can = { turn = 60 }
+parts.head = { turn = 6 }
+
+[[moves.poses]]
+at = 0.763
+body = { turn = 5, move = [5, -3] }
+parts.leg-left = { turn = -6 }
+parts.leg-right = { turn = -22 }
+parts.arm-left = { turn = 20 }
+parts.arm-right = { turn = -65 }
+parts.can = { turn = 60 }
+parts.head = { turn = -6 }
+
+[[moves.poses]]
+at = 0.9
+body = { turn = -5, move = [-5, -3] }
+parts.leg-left = { turn = 22 }
+parts.leg-right = { turn = 6 }
+parts.arm-left = { turn = 50 }
+parts.arm-right = { turn = -55 }
+parts.can = { turn = 60 }
+parts.head = { turn = 6 }

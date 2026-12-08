@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 42" width="44" height="42">
+<defs><pattern id="p" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#c8402f"/><rect width="9" height="3" y="3" fill="#8f2a20" opacity="0.8"/><rect width="3" height="9" x="3" fill="#8f2a20" opacity="0.6"/><rect width="1" height="9" x="7.5" fill="#f2d6b8" opacity="0.5"/></pattern></defs>
+<path d="M6 4 Q22 -1 38 4 Q42 6 42.5 12 Q44 26 40 32 Q22 38 4 32 Q0 26 1.5 12 Q2 6 6 4 Z" fill="url(#p)" stroke="#5a1d16" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M15 2.4 L22 10 L29 2.4" fill="#f2b98f" stroke="#5a1d16" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M22 10 L22 33" stroke="#5a1d16" stroke-width="1"/>
+<circle cx="23.6" cy="16" r="0.9" fill="#f4f1e8"/><circle cx="23.6" cy="23" r="0.9" fill="#f4f1e8"/>
+<path d="M3 31 Q22 37.5 41 31 L41 37 Q22 43 3 37 Z" fill="#7a5230" stroke="#3a2614" stroke-width="1.1"/>
+<rect x="17" y="33" width="10" height="6.6" rx="1.6" fill="#e1b64a" stroke="#6b4e12" stroke-width="1"/>
+<path d="M20 36.3 L24 36.3" stroke="#6b4e12" stroke-width="1.1"/>
+</svg>
