@@ -21,3 +21,5 @@ To use Sprig, copy this folder into the directory printed by
 `alwaysbot character folder`, then run `alwaysbot character use sprig`.
 
 License: https://creativecommons.org/publicdomain/zero/1.0/
+
+Its own moves (in `moves.toml`): `bloom` and `sway`. Try `/move` in the chat.

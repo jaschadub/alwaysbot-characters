@@ -10,3 +10,5 @@ white eyes, a tan snout and two front teeth.
 - This drawing is by Jascha Wanger (<https://jascha.me>) for AlwaysBot and
   is an adaptation of that design, shared under the same CC BY 4.0
   licence. Keep the credit to Renée French with any copy or change.
+
+Its own moves (in `moves.toml`): `dig` and `peek`. Try `/move` in the chat.

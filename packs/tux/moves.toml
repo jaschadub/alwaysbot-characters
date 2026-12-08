@@ -1,0 +1,121 @@
+# Tux's own moves, which AlwaysBot plays besides the ones every
+# character has. Each pose says where parts are at a point of the move
+# (`at`, 0 to 1); a part a pose leaves out is at rest there, and every move
+# starts and ends at rest. Turns are degrees, clockwise for the character
+# facing right. Versions of AlwaysBot from before moves ignore this file.
+
+# Flaps its flippers fast, bouncing on its toes.
+[[moves]]
+name = "flap"
+seconds = 1.6
+moods = ["excited", "happy"]
+
+[[moves.poses]]
+at = 0.08
+body = { move = [0, -6] }
+parts.arm-left = { turn = 70 }
+parts.arm-right = { turn = -70 }
+
+[[moves.poses]]
+at = 0.18
+body = { move = [0, 0] }
+parts.arm-left = { turn = 20 }
+parts.arm-right = { turn = -20 }
+
+[[moves.poses]]
+at = 0.28
+body = { move = [0, -6] }
+parts.arm-left = { turn = 70 }
+parts.arm-right = { turn = -70 }
+
+[[moves.poses]]
+at = 0.38
+body = { move = [0, 0] }
+parts.arm-left = { turn = 20 }
+parts.arm-right = { turn = -20 }
+
+[[moves.poses]]
+at = 0.48
+body = { move = [0, -6] }
+parts.arm-left = { turn = 70 }
+parts.arm-right = { turn = -70 }
+
+[[moves.poses]]
+at = 0.58
+body = { move = [0, 0] }
+parts.arm-left = { turn = 20 }
+parts.arm-right = { turn = -20 }
+
+[[moves.poses]]
+at = 0.68
+body = { move = [0, -6] }
+parts.arm-left = { turn = 70 }
+parts.arm-right = { turn = -70 }
+
+[[moves.poses]]
+at = 0.78
+body = { move = [0, 0] }
+parts.arm-left = { turn = 20 }
+parts.arm-right = { turn = -20 }
+
+[[moves.poses]]
+at = 0.88
+body = { move = [0, -6] }
+parts.arm-left = { turn = 70 }
+parts.arm-right = { turn = -70 }
+
+# A hop and a belly flop, flippers wiggling, then back up.
+[[moves]]
+name = "belly-flop"
+seconds = 2.6
+
+[[moves.poses]]
+at = 0.12
+body = { move = [0, 3], scale = [1.05, 0.92] }
+
+[[moves.poses]]
+at = 0.26
+ease = "out"
+body = { move = [0, -20] }
+parts.arm-left = { turn = 60 }
+parts.arm-right = { turn = -60 }
+
+[[moves.poses]]
+at = 0.4
+ease = "in"
+body = { turn = 72, move = [16, -34] }
+parts.arm-left = { turn = 100 }
+parts.arm-right = { turn = -100 }
+parts.leg-left = { turn = -20 }
+parts.leg-right = { turn = -20 }
+
+[[moves.poses]]
+at = 0.5
+body = { turn = 72, move = [19, -34] }
+parts.arm-left = { turn = 130 }
+parts.arm-right = { turn = -130 }
+parts.leg-left = { turn = -30 }
+parts.leg-right = { turn = -10 }
+
+[[moves.poses]]
+at = 0.6
+body = { turn = 72, move = [21, -34] }
+parts.arm-left = { turn = 90 }
+parts.arm-right = { turn = -90 }
+parts.leg-left = { turn = -10 }
+parts.leg-right = { turn = -30 }
+
+[[moves.poses]]
+at = 0.7
+body = { turn = 72, move = [22, -34] }
+parts.arm-left = { turn = 130 }
+parts.arm-right = { turn = -130 }
+parts.leg-left = { turn = -30 }
+parts.leg-right = { turn = -10 }
+
+[[moves.poses]]
+at = 0.86
+ease = "out"
+body = { move = [0, -6] }
+parts.arm-left = { turn = 40 }
+parts.arm-right = { turn = -40 }

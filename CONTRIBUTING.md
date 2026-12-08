@@ -22,8 +22,11 @@ request that adds one folder under `packs/`.
    `character.toml` and in the pack's `README.md`.
 3. **Friendly for everyone.** Nothing hateful, sexual, violent or meant to
    scare. It sits on people's desks.
-4. **Data only.** Only `character.toml`, the pictures it uses, `README.md`,
-   `LICENSE` and `preview.png` may be in the folder.
+   Signature moves too: a kick or a punch into the air is fine, a move
+   aimed at someone is not.
+4. **Data only.** Only `character.toml`, the pictures it uses,
+   `moves.toml` (its own moves, optional), `README.md`, `LICENSE` and
+   `preview.png` may be in the folder.
 5. **A new name.** The folder name is the character's name in AlwaysBot: 1
    to 32 lowercase letters, digits or dashes, not one of the characters that
    ship with AlwaysBot (`robot`, `ferris`, `cat`) and not one already here.

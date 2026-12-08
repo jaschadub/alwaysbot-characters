@@ -12,3 +12,5 @@ white body, orange beak and feet, flippers that flap and wave.
 - Jascha's drawing itself is dedicated to the public domain under
   [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), as is the
   widely used vector Tux by Garrett LeSage (<https://github.com/garrett/Tux>).
+
+Its own moves (in `moves.toml`): `flap` and `belly-flop`. Try `/move` in the chat.
