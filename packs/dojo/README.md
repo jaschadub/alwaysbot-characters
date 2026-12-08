@@ -13,4 +13,4 @@ bows when it is happy, now and then.
 Drawn by Jascha Wanger (https://jascha.me). Released under CC0 1.0: no
 rights reserved.
 
-Needs an AlwaysBot that reads character format 2 (signature moves).
+Its moves are in `moves.toml`; an AlwaysBot from before signature moves shows Dojo without them.

@@ -1,8 +1,8 @@
 # Dojo, a small karate kid in an indigo gi with a black belt and a topknot.
 # An original character in the spirit of kung fu films and arcade fighting
-# games. Besides the moves every character has, Dojo has four of its own:
-# a rising kick, a flurry of punches, a jumping spin kick and a bow.
-format = 2
+# games. Its own moves (a rising kick, a flurry of punches, a jumping spin
+# kick and a bow) are in moves.toml.
+format = 1
 name = "Dojo"
 description = "A pint-sized karate kid in an indigo gi who kicks, punches, spins and bows."
 author = "Jascha Wanger (https://jascha.me)"
@@ -26,10 +26,6 @@ rest_eyes = "#2a2433"
 eye_shape = "round"
 glint = true
 mouth = "#7a2f2a"
-
-[traits]
-walk_speed = 1.1
-show_off = 1.5
 
 # Parts are drawn in this order: later parts cover earlier ones. The head
 # and what sits in it are always drawn over the body.
@@ -127,172 +123,3 @@ width = 8
 height = 4
 fill = "blush"
 radius = "50%"
-
-# ---- Signature moves. Each pose says where parts are at a point of the
-# move (`at`, 0 to 1); a part a pose leaves out is at rest there, and every
-# move starts and ends at rest. Turns are degrees, clockwise for Dojo facing
-# right, so a leg swings forward with a negative turn.
-
-# A rising front kick: chamber, snap the right leg up high, hold, set down.
-[[moves]]
-name = "kick"
-seconds = 1.3
-moods = ["excited"]
-
-[[moves.poses]]
-at = 0.18
-ease = "out"
-body = { turn = -4, move = [-3, 0] }
-parts.leg-right = { turn = -30 }
-parts.arm-right = { turn = -55 }
-parts.arm-left = { turn = 35 }
-
-[[moves.poses]]
-at = 0.36
-ease = "in"
-body = { turn = -15, move = [-7, -3] }
-parts.leg-right = { turn = -100, scale = [1, 1.12] }
-parts.arm-right = { turn = 25 }
-parts.arm-left = { turn = 75 }
-parts.head = { turn = 8 }
-
-[[moves.poses]]
-at = 0.62
-ease = "linear"
-body = { turn = -15, move = [-7, -3] }
-parts.leg-right = { turn = -98, scale = [1, 1.12] }
-parts.arm-right = { turn = 25 }
-parts.arm-left = { turn = 75 }
-parts.head = { turn = 8 }
-
-[[moves.poses]]
-at = 0.82
-body = { turn = -2 }
-parts.leg-right = { turn = -25 }
-parts.arm-right = { turn = -55 }
-parts.arm-left = { turn = 35 }
-
-# A flurry of punches: guard up, three quick straight punches, a last one held.
-[[moves]]
-name = "flurry"
-seconds = 1.5
-moods = ["angry"]
-
-[[moves.poses]]
-at = 0.1
-ease = "out"
-body = { move = [2, 0] }
-parts.arm-left = { turn = 120 }
-parts.arm-right = { turn = -40 }
-
-[[moves.poses]]
-at = 0.2
-ease = "out"
-body = { move = [5, 0], turn = 3 }
-parts.arm-left = { turn = 120 }
-parts.arm-right = { turn = -95, move = [3, 0] }
-
-[[moves.poses]]
-at = 0.31
-ease = "out"
-body = { move = [2, 0] }
-parts.arm-left = { turn = 120 }
-parts.arm-right = { turn = -40 }
-
-[[moves.poses]]
-at = 0.42
-ease = "out"
-body = { move = [5, 0], turn = 3 }
-parts.arm-left = { turn = 120 }
-parts.arm-right = { turn = -95, move = [3, 0] }
-
-[[moves.poses]]
-at = 0.53
-ease = "out"
-body = { move = [2, 0] }
-parts.arm-left = { turn = 120 }
-parts.arm-right = { turn = -40 }
-
-[[moves.poses]]
-at = 0.66
-ease = "in"
-body = { move = [7, 0], turn = 6 }
-parts.arm-left = { turn = 120 }
-parts.arm-right = { turn = -100, move = [4, 0], scale = [1, 1.15] }
-parts.leg-left = { turn = 12 }
-
-[[moves.poses]]
-at = 0.84
-ease = "linear"
-body = { move = [7, 0], turn = 6 }
-parts.arm-left = { turn = 120 }
-parts.arm-right = { turn = -100, move = [4, 0], scale = [1, 1.15] }
-parts.leg-left = { turn = 12 }
-
-# A jumping spin kick: crouch, leap, turn all the way round with the leg out,
-# land with a squash.
-[[moves]]
-name = "whirlwind"
-seconds = 1.6
-
-[[moves.poses]]
-at = 0.16
-ease = "out"
-body = { move = [0, 4], scale = [1.08, 0.9] }
-parts.arm-left = { turn = 40 }
-parts.arm-right = { turn = -40 }
-
-[[moves.poses]]
-at = 0.34
-ease = "out"
-body = { move = [0, -42] }
-parts.leg-right = { turn = -95 }
-parts.leg-left = { turn = 30 }
-parts.arm-left = { turn = 100 }
-parts.arm-right = { turn = -60 }
-
-[[moves.poses]]
-at = 0.46
-ease = "linear"
-body = { move = [0, -48], scale = [-1, 1] }
-parts.leg-right = { turn = -95 }
-parts.leg-left = { turn = 30 }
-parts.arm-left = { turn = 100 }
-parts.arm-right = { turn = -60 }
-
-[[moves.poses]]
-at = 0.58
-ease = "linear"
-body = { move = [0, -42], scale = [1, 1] }
-parts.leg-right = { turn = -95 }
-parts.leg-left = { turn = 30 }
-parts.arm-left = { turn = 100 }
-parts.arm-right = { turn = -60 }
-
-[[moves.poses]]
-at = 0.78
-ease = "in"
-body = { move = [0, 4], scale = [1.1, 0.88] }
-parts.arm-left = { turn = 40 }
-parts.arm-right = { turn = -40 }
-
-# A bow: bend from the belt with the head going down too, hold, straighten.
-[[moves]]
-name = "bow"
-seconds = 1.8
-moods = ["happy"]
-
-[[moves.poses]]
-at = 0.3
-parts.torso = { turn = 16, move = [2, 1] }
-parts.head = { turn = 22, move = [11, 7] }
-parts.arm-left = { turn = 8, move = [6, 3] }
-parts.arm-right = { turn = 8, move = [4, 3] }
-
-[[moves.poses]]
-at = 0.7
-ease = "linear"
-parts.torso = { turn = 16, move = [2, 1] }
-parts.head = { turn = 22, move = [11, 7] }
-parts.arm-left = { turn = 8, move = [6, 3] }
-parts.arm-right = { turn = 8, move = [4, 3] }
