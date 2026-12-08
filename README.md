@@ -4,7 +4,9 @@ The character store for [AlwaysBot](https://github.com/jaschadub/AlwaysBot):
 characters for the pet that people made and shared. Each one is free and
 under an open licence.
 
-**Browse them moving at <https://jaschadub.github.io/alwaysbot-characters/>.**
+Each character's folder under [`packs/`](packs/) has a `preview.png`. A
+gallery page where you can see them move is in [`site/`](site/) and will be
+published later.
 
 ## Adding a character
 

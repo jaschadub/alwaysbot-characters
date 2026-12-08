@@ -122,8 +122,10 @@ jobs:
           git commit -m "Update the character list"
           git push
 
+  # Publishing the gallery waits until Pages is turned on for this
+  # repository; then set the repository variable PAGES to "on".
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.PAGES == 'on'
     needs: sign
     runs-on: ubuntu-latest
     permissions:
