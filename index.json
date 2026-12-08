@@ -133,6 +133,51 @@
       }
     },
     {
+      "id": "sprig",
+      "name": "Sprig",
+      "description": "A plucky sprout in a clay pot who perks up its leaves and waves eager little vines.",
+      "author": "Jascha Wanger (https://jascha.me)",
+      "license": "CC0-1.0",
+      "revision": "b0a91f4da621",
+      "files": [
+        {
+          "name": "character.toml",
+          "bytes": 1931,
+          "sha256": "de59929b95ca008a27436e4351fae0522f627735d4a8b0cd534191a97e6935b1"
+        },
+        {
+          "name": "leaf.svg",
+          "bytes": 627,
+          "sha256": "644bfe1dfcca4cb2c1661f784f451a0c12806bfffe201e51c8bfcc4a54385300"
+        },
+        {
+          "name": "pot.svg",
+          "bytes": 890,
+          "sha256": "712b98d325a9fdf29731a67b298e8c4ba1631a1ee29e090706f924fba9dce325"
+        },
+        {
+          "name": "root.svg",
+          "bytes": 354,
+          "sha256": "f88fa8cdd3e8f5cc5f142530f4a65f93c72b020b200d06f944f62a6a0387bff4"
+        },
+        {
+          "name": "stem.svg",
+          "bytes": 293,
+          "sha256": "f6b23e7d730f7aecd34de6143a886741410af35e2d87748c87197c1c7fc93d28"
+        },
+        {
+          "name": "vine.svg",
+          "bytes": 444,
+          "sha256": "e64bd3c0c52cb93c171ae916a658568a49af7005814577ee75a5cdb34e49ce43"
+        }
+      ],
+      "preview": {
+        "name": "preview.png",
+        "bytes": 12601,
+        "sha256": "56902efc354c20c01f35bafe3d59c7c50f2476cd8ebdbcc3524ec48ecac97ad1"
+      }
+    },
+    {
       "id": "tux",
       "name": "Tux",
       "description": "The Linux penguin. Waddles on orange feet and flaps its flippers.",
