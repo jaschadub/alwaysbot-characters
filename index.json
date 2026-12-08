@@ -48,17 +48,17 @@
       "author": "Jascha Wanger (https://jascha.me), after the Go gopher by Renée French",
       "license": "CC-BY-4.0",
       "source": "https://go.dev/blog/gopher",
-      "revision": "57354b3f5953",
+      "revision": "54aefafb06ce",
       "files": [
         {
           "name": "character.toml",
-          "bytes": 1939,
-          "sha256": "ac772aa37e014089e769be37ff6a9d3144ee9f18b4848238e0ed917e99fb89cd"
+          "bytes": 2050,
+          "sha256": "62c03335f97cc3e447106e5609134d2a7610237711a5a6d3d3e8aa14c01fb72c"
         },
         {
           "name": "ear.svg",
-          "bytes": 184,
-          "sha256": "c8d61531f75a41751f244ea8d53bfc567fc61611708ab94ac1c85ab1410e74b7"
+          "bytes": 218,
+          "sha256": "daa4a79bdbf137529762799de94dd9cb6e5ca55e5939c98b5690b69d2ab64b01"
         },
         {
           "name": "foot.svg",
@@ -67,24 +67,24 @@
         },
         {
           "name": "head.svg",
-          "bytes": 846,
-          "sha256": "19acfd455b5dcc1bf0031be64780e58871cd80d96b02a7bea64d8c9b97877c5b"
+          "bytes": 917,
+          "sha256": "c2309f605e9b4bc6393587fcbf8a0bdb851cb7dbaeef02f1c067c56f67efc1d3"
         },
         {
           "name": "paw.svg",
-          "bytes": 202,
-          "sha256": "79a5b5f48eaf35a48a548f9545d442d187721089fa3e549558b940e8fc91cce4"
+          "bytes": 188,
+          "sha256": "eb5ee614e15d646bf4d592c8fe7f950bcb91f33a0d30b3e928d9f6bb3ca5a407"
         },
         {
           "name": "torso.svg",
-          "bytes": 251,
-          "sha256": "6dc670ba1bcdbfe791d3b4cd9996eda923c5905a56cbc29d5bd3460e8b1ea9a9"
+          "bytes": 348,
+          "sha256": "e94a1330dfff80428d73296470ef36ed7dca7ff07e1c3af859640316d5a32aaa"
         }
       ],
       "preview": {
         "name": "preview.png",
-        "bytes": 9215,
-        "sha256": "16c01f620e93048f602c8e0d06a92908d73fcee8d17d42cce999c99c8be3107f"
+        "bytes": 8116,
+        "sha256": "1689a5b1bf1ca8f38e7485c495cf374f6e2a83d449cc927e4e1d6b22de01e1f8"
       }
     },
     {
@@ -139,38 +139,38 @@
       "author": "Jascha Wanger (https://jascha.me), after Tux by Larry Ewing, made with The GIMP",
       "license": "CC0-1.0",
       "source": "https://isc.tamu.edu/~lewing/linux/",
-      "revision": "67ff7f1f00ec",
+      "revision": "7983725b3094",
       "files": [
         {
           "name": "character.toml",
-          "bytes": 1701,
-          "sha256": "3f48489f6e57948f9a6d33383ad5781e61cd80f42a012dcc54cb4a5a6149cd64"
+          "bytes": 1780,
+          "sha256": "0fce8f7e369248fadca5d91510fe16c8f586c1222178aea868538c58e4bcefc8"
         },
         {
           "name": "flipper.svg",
-          "bytes": 219,
-          "sha256": "90984a0869b3bf46a6280f17cc55630f055b03da721dc894d4c371c3ca94290c"
+          "bytes": 255,
+          "sha256": "537852f00491a44b6d3f3fe144968a9b821c29f08853f605f64d98020fff9e5d"
         },
         {
           "name": "foot.svg",
-          "bytes": 246,
-          "sha256": "4c61e13fbe0d68a020aceb6d45889796373252f0ce127448b200303cfc40ca03"
+          "bytes": 383,
+          "sha256": "e58a2ffc474a3885663006662c9f80e5201c9da196bc1b83132b929def71c0da"
         },
         {
           "name": "head.svg",
-          "bytes": 618,
-          "sha256": "a69ddf968234f78f3062f5f1f86824590a4fc1cd1b87dcd1d4c7ecadcc33dd80"
+          "bytes": 827,
+          "sha256": "eb749642bf07988a3db95aa80ab078f3f18670a1d2ec76b8738ebcc1ef16ad60"
         },
         {
           "name": "torso.svg",
-          "bytes": 372,
-          "sha256": "2bbcfd8ac4285adf2e1a10514dbb3d8c0e4bae7d7c42b25152c3c736cca36016"
+          "bytes": 587,
+          "sha256": "3cc82dbbe751ee10dd67772cf42c7bf9d5b7f48494d33094252e6e71c0f89a41"
         }
       ],
       "preview": {
         "name": "preview.png",
-        "bytes": 9592,
-        "sha256": "28ede7080e45325bce5290e9be8964b4eed32df2403e1b5eb20a173d36c4d296"
+        "bytes": 9428,
+        "sha256": "cc0ffaae45e21c5f2ce480c47f86067850fc3c735b96859d97ef0c7838fb1966"
       }
     }
   ]
