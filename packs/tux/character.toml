@@ -1,0 +1,117 @@
+# Tux, the Linux penguin, drawn afresh in AlwaysBot's flat style after
+# Larry Ewing's original. The beak sits where the bot's mouth opens.
+format = 1
+name = "Tux"
+description = "The Linux penguin. Waddles on orange feet and flaps its flippers."
+author = "Jascha Wanger (https://jascha.me), after Tux by Larry Ewing, made with The GIMP"
+license = "CC0-1.0"
+source = "https://isc.tamu.edu/~lewing/linux/"
+width = 96
+height = 106
+mirror = true
+sit = "legs-forward"
+
+[colors]
+blush = "#ff8fa3"
+
+[face]
+part = "head"
+x = 9
+y = 9
+width = 34
+height = 21
+screen = false
+eyes = "#18181c"
+eye_shape = "round"
+glint = true
+mouth = "#a3550a"
+
+# One pear-shaped penguin: a narrow dome of a head that widens into a big
+# body with a large white belly, flippers at the sides and big feet.
+
+[[parts]]
+name = "leg-left"
+role = "leg"
+side = "left"
+image = "foot.svg"
+flip = true
+x = 16
+y = 91
+width = 28
+height = 15
+pivot = [16, 1]
+
+[[parts]]
+name = "leg-right"
+role = "leg"
+side = "right"
+image = "foot.svg"
+x = 52
+y = 91
+width = 28
+height = 15
+pivot = [12, 1]
+
+[[parts]]
+name = "torso"
+role = "torso"
+image = "torso.svg"
+x = 6
+y = 30
+width = 84
+height = 66
+
+[[parts]]
+name = "arm-left"
+role = "arm"
+side = "left"
+image = "flipper.svg"
+x = 7
+y = 50
+width = 13
+height = 32
+pivot = [9, 3]
+
+[[parts]]
+name = "arm-right"
+role = "arm"
+side = "right"
+image = "flipper.svg"
+flip = true
+x = 76
+y = 50
+width = 13
+height = 32
+pivot = [4, 3]
+
+[[parts]]
+name = "head"
+role = "head"
+image = "head.svg"
+x = 22
+y = 0
+width = 52
+height = 46
+pivot = [26, 44]
+
+[[parts]]
+name = "cheek-left"
+parent = "head"
+role = "cheek"
+x = 9
+y = 27
+width = 5
+height = 3
+fill = "blush"
+radius = "50%"
+
+[[parts]]
+name = "cheek-right"
+parent = "head"
+role = "cheek"
+x = 38
+y = 27
+width = 5
+height = 3
+fill = "blush"
+radius = "50%"

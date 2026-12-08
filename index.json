@@ -42,6 +42,52 @@
       }
     },
     {
+      "id": "gopher",
+      "name": "Gopher",
+      "description": "The Go gopher. Big round eyes, two front teeth and a lot of enthusiasm.",
+      "author": "Jascha Wanger (https://jascha.me), after the Go gopher by Renée French",
+      "license": "CC-BY-4.0",
+      "source": "https://go.dev/blog/gopher",
+      "revision": "57354b3f5953",
+      "files": [
+        {
+          "name": "character.toml",
+          "bytes": 1939,
+          "sha256": "ac772aa37e014089e769be37ff6a9d3144ee9f18b4848238e0ed917e99fb89cd"
+        },
+        {
+          "name": "ear.svg",
+          "bytes": 184,
+          "sha256": "c8d61531f75a41751f244ea8d53bfc567fc61611708ab94ac1c85ab1410e74b7"
+        },
+        {
+          "name": "foot.svg",
+          "bytes": 214,
+          "sha256": "a8fd34685cc25b9a96da38a6c05e875c8d2a3b06374eccfdfc963c5360bfa2ec"
+        },
+        {
+          "name": "head.svg",
+          "bytes": 846,
+          "sha256": "19acfd455b5dcc1bf0031be64780e58871cd80d96b02a7bea64d8c9b97877c5b"
+        },
+        {
+          "name": "paw.svg",
+          "bytes": 202,
+          "sha256": "79a5b5f48eaf35a48a548f9545d442d187721089fa3e549558b940e8fc91cce4"
+        },
+        {
+          "name": "torso.svg",
+          "bytes": 251,
+          "sha256": "6dc670ba1bcdbfe791d3b4cd9996eda923c5905a56cbc29d5bd3460e8b1ea9a9"
+        }
+      ],
+      "preview": {
+        "name": "preview.png",
+        "bytes": 9215,
+        "sha256": "16c01f620e93048f602c8e0d06a92908d73fcee8d17d42cce999c99c8be3107f"
+      }
+    },
+    {
       "id": "slowpoke",
       "name": "SlowPoke",
       "description": "A sleepy sloth with long, clawed arms. In no hurry at all, and happiest mid-nap.",
@@ -84,6 +130,47 @@
         "name": "preview.png",
         "bytes": 9986,
         "sha256": "4802937990dcb7558129baccd3ffa9901cb726df120f42771ebc2d4fb73a9d59"
+      }
+    },
+    {
+      "id": "tux",
+      "name": "Tux",
+      "description": "The Linux penguin. Waddles on orange feet and flaps its flippers.",
+      "author": "Jascha Wanger (https://jascha.me), after Tux by Larry Ewing, made with The GIMP",
+      "license": "CC0-1.0",
+      "source": "https://isc.tamu.edu/~lewing/linux/",
+      "revision": "67ff7f1f00ec",
+      "files": [
+        {
+          "name": "character.toml",
+          "bytes": 1701,
+          "sha256": "3f48489f6e57948f9a6d33383ad5781e61cd80f42a012dcc54cb4a5a6149cd64"
+        },
+        {
+          "name": "flipper.svg",
+          "bytes": 219,
+          "sha256": "90984a0869b3bf46a6280f17cc55630f055b03da721dc894d4c371c3ca94290c"
+        },
+        {
+          "name": "foot.svg",
+          "bytes": 246,
+          "sha256": "4c61e13fbe0d68a020aceb6d45889796373252f0ce127448b200303cfc40ca03"
+        },
+        {
+          "name": "head.svg",
+          "bytes": 618,
+          "sha256": "a69ddf968234f78f3062f5f1f86824590a4fc1cd1b87dcd1d4c7ecadcc33dd80"
+        },
+        {
+          "name": "torso.svg",
+          "bytes": 372,
+          "sha256": "2bbcfd8ac4285adf2e1a10514dbb3d8c0e4bae7d7c42b25152c3c736cca36016"
+        }
+      ],
+      "preview": {
+        "name": "preview.png",
+        "bytes": 9592,
+        "sha256": "28ede7080e45325bce5290e9be8964b4eed32df2403e1b5eb20a173d36c4d296"
       }
     }
   ]

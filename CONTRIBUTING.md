@@ -9,6 +9,14 @@ request that adds one folder under `packs/`.
    share it (and say where it came from in `source`). No characters, mascots,
    logos or names that belong to someone else, and no lookalikes of them,
    even renamed.
+
+   The one exception is an open-source project's mascot whose creator lets
+   anyone use and change it, such as Tux, the Go gopher or Ferris. Draw it
+   afresh rather than copying the original file, use the licence the
+   creator gives (or CC0 for your drawing where the creator's own terms are
+   not a standard licence), put `source` at the creator's own page, and
+   credit them in `author` and the pack's `README.md` exactly as their terms
+   ask. A maintainer checks those terms before merging.
 2. **An open licence.** The store takes `CC0-1.0`, `CC-BY-4.0`,
    `CC-BY-SA-4.0`, `Apache-2.0` and `MIT`. Put the licence's name in
    `character.toml` and in the pack's `README.md`.

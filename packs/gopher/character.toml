@@ -1,0 +1,141 @@
+# The Go gopher, drawn afresh in AlwaysBot's flat style after Renée
+# French's design (CC BY 4.0). Big white eyes, a tan snout and two teeth.
+format = 1
+name = "Gopher"
+description = "The Go gopher. Big round eyes, two front teeth and a lot of enthusiasm."
+author = "Jascha Wanger (https://jascha.me), after the Go gopher by Renée French"
+license = "CC-BY-4.0"
+source = "https://go.dev/blog/gopher"
+width = 84
+height = 112
+mirror = true
+sit = "legs-forward"
+
+[colors]
+blush = "#ff9fb8"
+
+[face]
+part = "head"
+x = -5
+y = 6.5
+width = 70
+height = 37
+screen = false
+eyes = "#1c1c24"
+eye_shape = "round"
+glint = true
+mouth = "#3b2a24"
+
+# One tall rounded body with no neck: big eyes at the top, round ears on
+# the top corners, tiny paws at the sides and small feet.
+
+[[parts]]
+name = "leg-left"
+role = "leg"
+side = "left"
+image = "foot.svg"
+x = 22
+y = 100
+width = 16
+height = 12
+pivot = [8, 1]
+
+[[parts]]
+name = "leg-right"
+role = "leg"
+side = "right"
+image = "foot.svg"
+flip = true
+x = 46
+y = 100
+width = 16
+height = 12
+pivot = [8, 1]
+
+[[parts]]
+name = "torso"
+role = "torso"
+image = "torso.svg"
+x = 12
+y = 40
+width = 60
+height = 62
+
+[[parts]]
+name = "arm-left"
+role = "arm"
+side = "left"
+image = "paw.svg"
+x = 6
+y = 66
+width = 8
+height = 10
+pivot = [6, 1]
+
+[[parts]]
+name = "arm-right"
+role = "arm"
+side = "right"
+image = "paw.svg"
+flip = true
+x = 70
+y = 66
+width = 8
+height = 10
+pivot = [2, 1]
+
+[[parts]]
+name = "head"
+role = "head"
+image = "head.svg"
+x = 12
+y = 4
+width = 60
+height = 54
+pivot = [30, 52]
+
+[[parts]]
+name = "ear-left"
+parent = "head"
+role = "ear"
+side = "left"
+image = "ear.svg"
+x = -5
+y = 0
+width = 16
+height = 16
+pivot = [11, 13]
+
+[[parts]]
+name = "ear-right"
+parent = "head"
+role = "ear"
+side = "right"
+image = "ear.svg"
+x = 49
+y = 0
+width = 16
+height = 16
+pivot = [5, 13]
+
+[[parts]]
+name = "cheek-left"
+parent = "head"
+role = "cheek"
+x = 9
+y = 38
+width = 6
+height = 3.5
+fill = "blush"
+radius = "50%"
+
+[[parts]]
+name = "cheek-right"
+parent = "head"
+role = "cheek"
+x = 45
+y = 38
+width = 6
+height = 3.5
+fill = "blush"
+radius = "50%"
