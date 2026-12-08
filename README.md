@@ -23,8 +23,10 @@ adds or updates anything on its own.
 
 ## How a character stays harmless
 
-A character is data only: a `character.toml` and the pictures it names (SVG,
-PNG or WebP). AlwaysBot never runs anything from it. Before a character is
+A character is data only: a `character.toml`, the pictures it names (SVG,
+PNG or WebP) and optionally a `moves.toml` with its own signature moves,
+which are plain numbers within fixed limits. AlwaysBot never runs anything
+from it. Before a character is
 written to your computer:
 
 - the store's list comes from this repository over HTTPS, and redirects are
@@ -64,7 +66,7 @@ an open licence.
 
 | Path | What it is |
 |---|---|
-| `packs/<name>/` | One character: `character.toml`, its pictures, a `README.md` and an optional `preview.png`. |
+| `packs/<name>/` | One character: `character.toml`, its pictures, an optional `moves.toml` (its own moves), a `README.md` and an optional `preview.png`. |
 | `index.json` | The list AlwaysBot reads. Built by the workflow; do not edit it by hand. |
 | `site/` | The gallery page, built together with the list. |
 | `.github/workflows/store.yml` | Checks every pack, builds the list and the gallery, signs the list. |
