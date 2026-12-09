@@ -2,7 +2,7 @@
 
 The character store for [AlwaysBot](https://github.com/jaschadub/AlwaysBot):
 characters for the pet that people made and shared. Each one is free and
-under an open licence.
+under an open license.
 
 **Browse them moving at <https://characters.alwaysbot.org/>.**
 
@@ -33,10 +33,10 @@ written to your computer:
   not followed;
 - every file must match the size and SHA-256 in that list;
 - the character goes through the same checks as one you make yourself:
-  fixed fields only, colours and sizes checked, SVG files with scripts,
+  fixed fields only, colors and sizes checked, SVG files with scripts,
   event attributes or outside links refused, 256 KB per file and 1 MB per
   character, no links or folders;
-- the name, author and licence must be the ones you were shown.
+- the name, author and license must be the ones you were shown.
 
 A character you made yourself with the same name is never replaced, and
 `remove` only removes characters that came from the store.
@@ -60,7 +60,7 @@ guide in AlwaysBot's
 [`characters/SKILL.md`](https://github.com/jaschadub/AlwaysBot/blob/main/characters/SKILL.md),
 check it with `alwaysbot character check`, and open a pull request that adds
 its folder under `packs/`. Characters must be your own original work under
-an open licence.
+an open license.
 
 ## Layout
 
@@ -71,9 +71,9 @@ an open licence.
 | `site/` | The gallery page, built together with the list. |
 | `.github/workflows/store.yml` | Checks every pack, builds the list and the gallery, signs the list. |
 
-## Licence
+## License
 
-Each character has its own licence and credit, named in its
+Each character has its own license and credit, named in its
 `character.toml` and `README.md`. Everything else here is
 Copyright 2026 Jascha Wanger (<https://jascha.me>) and AlwaysBot
 contributors, under the Apache

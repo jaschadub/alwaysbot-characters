@@ -23,10 +23,9 @@ concurrency:
 
 env:
   CARGO_TERM_COLOR: always
-  # The AlwaysBot source whose checks the store runs. The store commands
-  # are on feat/character-store until it is merged; then use main, and
-  # later each release tag.
-  ALWAYSBOT_REF: feat/character-store
+  # The AlwaysBot source whose checks the store runs: main for now, each
+  # release tag once a release carries the store commands.
+  ALWAYSBOT_REF: main
 
 jobs:
   build:

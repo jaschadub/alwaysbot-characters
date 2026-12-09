@@ -5,20 +5,20 @@ request that adds one folder under `packs/`.
 
 ## Rules
 
-1. **Original work.** Draw it yourself, or use art whose licence lets you
+1. **Original work.** Draw it yourself, or use art whose license lets you
    share it (and say where it came from in `source`). No characters, mascots,
    logos or names that belong to someone else, and no lookalikes of them,
    even renamed.
 
    The one exception is an open-source project's mascot whose creator lets
    anyone use and change it, such as Tux, the Go gopher or Ferris. Draw it
-   afresh rather than copying the original file, use the licence the
+   afresh rather than copying the original file, use the license the
    creator gives (or CC0 for your drawing where the creator's own terms are
-   not a standard licence), put `source` at the creator's own page, and
+   not a standard license), put `source` at the creator's own page, and
    credit them in `author` and the pack's `README.md` exactly as their terms
    ask. A maintainer checks those terms before merging.
-2. **An open licence.** The store takes `CC0-1.0`, `CC-BY-4.0`,
-   `CC-BY-SA-4.0`, `Apache-2.0` and `MIT`. Put the licence's name in
+2. **An open license.** The store takes `CC0-1.0`, `CC-BY-4.0`,
+   `CC-BY-SA-4.0`, `Apache-2.0` and `MIT`. Put the license's name in
    `character.toml` and in the pack's `README.md`.
 3. **Friendly for everyone.** Nothing hateful, sexual, violent or meant to
    scare. It sits on people's desks.
@@ -43,14 +43,14 @@ request that adds one folder under `packs/`.
    alwaysbot character preview packs/<name>
    ```
 
-3. Add a `README.md` in the folder: what it is, who drew it, the licence.
+3. Add a `README.md` in the folder: what it is, who drew it, the license.
    A `preview.png` (the preview page's stage, standing still) is welcome; it
    shows in the app's store list.
 4. Open a pull request that adds only `packs/<name>/`. Do not edit
    `index.json`; the workflow builds it after the merge.
 
 The workflow runs the same checks AlwaysBot runs when it adds a character,
-plus the store's own: licence, stray files, name. A maintainer then looks at
+plus the store's own: license, stray files, name. A maintainer then looks at
 the art itself and merges.
 
 To change a character that is already here, open a pull request from its

@@ -6,7 +6,7 @@ It holds things together.
 
 - Drawn by Jascha Wanger (<https://jascha.me>) for AlwaysBot, as an
   original character.
-- Licence: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- License: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
   Use it, change it, share it, no credit needed.
 
 Its own moves (in `moves.toml`): `clamp` (snaps its handles shut) and `hop`. Try `/move` in the chat.

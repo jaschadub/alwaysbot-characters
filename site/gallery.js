@@ -121,10 +121,10 @@
     var who = document.createElement("b");
     who.textContent = item.author;
     meta.append(who, " · ");
-    var licence = document.createElement("span");
-    licence.className = "licence";
-    licence.textContent = item.license;
-    meta.append(licence);
+    var license = document.createElement("span");
+    license.className = "license";
+    license.textContent = item.license;
+    meta.append(license);
     if (!builtIn) {
       var bytes = item.files.reduce(function (sum, f) { return sum + f.bytes; }, 0);
       meta.append(" · " + kb(bytes));

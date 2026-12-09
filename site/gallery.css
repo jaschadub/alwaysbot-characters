@@ -1,7 +1,7 @@
 /* characters.alwaysbot.org
    The same desk as alwaysbot.org: ink or paper with a dot grid, Bricolage
    Grotesque for headings and JetBrains Mono for what the bot "says". The
-   colours, fonts, bar, theme chooser, footer and back-to-top button come
+   colors, fonts, bar, theme chooser, footer and back-to-top button come
    from alwaysbot.org; the shelves of cards are this page's own. */
 @font-face {
   font-family: "Bricolage";
@@ -23,7 +23,7 @@
   font-display: swap;
 }
 
-/* Colours. Dark is the default; light comes from the system or the chooser. */
+/* Colors. Dark is the default; light comes from the system or the chooser. */
 :root {
   --bg: #121318;
   --dots: #262833;
@@ -363,7 +363,7 @@ h1 {
 .card__about { margin: 6px 0 8px; color: var(--dim); font-size: 0.95rem; line-height: 1.5; flex: 1; }
 .card__meta { margin: 0 0 12px; font-size: 0.72rem; color: var(--dim); line-height: 1.6; }
 .card__meta b { color: var(--text); font-weight: 700; }
-.licence {
+.license {
   display: inline-block;
   padding: 0 7px;
   border-radius: 999px;
