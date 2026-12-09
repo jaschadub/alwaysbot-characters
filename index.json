@@ -386,7 +386,12 @@
           "bytes": 355,
           "sha256": "d3217cb381452346e3804bd9290f8fea4c1cbfae5d371675254a22220bee73a8"
         }
-      ]
+      ],
+      "preview": {
+        "name": "preview.png",
+        "bytes": 11044,
+        "sha256": "26a2a4376233e532fa3551fe033e39a6e6725d43ad34cdc435ac7e3056739e10"
+      }
     }
   ]
 }
