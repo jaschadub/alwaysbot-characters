@@ -98,6 +98,66 @@
       }
     },
     {
+      "id": "reggie",
+      "name": "Reggie",
+      "description": "A big-headed good ol' boy in a trucker cap who ambles about with a beer and spills it now and then.",
+      "author": "Jascha Wanger (https://jascha.me)",
+      "license": "CC0-1.0",
+      "revision": "ae2de11728ce",
+      "files": [
+        {
+          "name": "character.toml",
+          "bytes": 2462,
+          "sha256": "47fc975cd8bc2863293ca81ddcb289000e39401c07d50043b7532d9dd459c7b8"
+        },
+        {
+          "name": "arm.svg",
+          "bytes": 529,
+          "sha256": "fa110cf3b5007707223a026da3017d1df1f5b152315569cdf49e39ad8ef3b312"
+        },
+        {
+          "name": "can.svg",
+          "bytes": 516,
+          "sha256": "54ffd72bef58619b0764fcb3639e6aee0a8186ac20ce7e4c9d9e135ff420252d"
+        },
+        {
+          "name": "foam.svg",
+          "bytes": 373,
+          "sha256": "1452c7128c47d601da684a00cc5dea4d8505bd68010a0e77ad2f4217caf33013"
+        },
+        {
+          "name": "head.svg",
+          "bytes": 1142,
+          "sha256": "d4412f451c3c06548f734ab93ae947e16d2b3d2b93d83e0a9ff01f5e36a89cf3"
+        },
+        {
+          "name": "leg.svg",
+          "bytes": 582,
+          "sha256": "1f0d0029a88abcadf01c4b6f569844d20b9bad9271210e1150bd835ba50d38bd"
+        },
+        {
+          "name": "moves.toml",
+          "bytes": 4713,
+          "sha256": "2d795ae514b70b12cb48f2a26298517ff810d7df56cade871195b0cb9aaaeb86"
+        },
+        {
+          "name": "splash.svg",
+          "bytes": 611,
+          "sha256": "3827452b885cb3a0a903e12e9eb44ac56ccf6a8fe369b588ea97a52472643252"
+        },
+        {
+          "name": "torso.svg",
+          "bytes": 1129,
+          "sha256": "eb6f976f5a1966f34d00bf84c8c3b3b247a3735dc8ecfec912882510a5c9838f"
+        }
+      ],
+      "preview": {
+        "name": "preview.png",
+        "bytes": 13294,
+        "sha256": "5eb11d9dde7e7371b37f2dc96558cf53f0576c5466af49f12dd479c65773c204"
+      }
+    },
+    {
       "id": "slowpoke",
       "name": "SlowPoke",
       "description": "A sleepy sloth with long, clawed arms. In no hurry at all, and happiest mid-nap.",
