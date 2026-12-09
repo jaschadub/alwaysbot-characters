@@ -26,10 +26,15 @@ request that adds one folder under `packs/`.
    aimed at someone is not.
 4. **Data only.** Only `character.toml`, the pictures it uses,
    `moves.toml` (its own moves, optional), `states.toml` (its looks while
-   listening, speaking and working, and floating; optional), `README.md`,
+   listening, speaking and working, and floating; required), `README.md`,
    `LICENSE` and
    `preview.png` may be in the folder.
-5. **A new name.** The folder name is the character's name in AlwaysBot: 1
+5. **Clear states.** Someone glancing at the pet must see whether the bot
+   is listening, speaking or working. `states.toml` needs a look for all
+   three, each different from the others in at least two ways (motion plus
+   shape or color); see "Show what the bot is doing" in the guide. The
+   store's check refuses a pack without all three.
+6. **A new name.** The folder name is the character's name in AlwaysBot: 1
    to 32 lowercase letters, digits or dashes, not one of the characters that
    ship with AlwaysBot (`robot`, `ferris`, `cat`) and not one already here.
 
