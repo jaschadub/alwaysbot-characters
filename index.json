@@ -347,6 +347,46 @@
         "bytes": 9428,
         "sha256": "cc0ffaae45e21c5f2ce480c47f86067850fc3c735b96859d97ef0c7838fb1966"
       }
+    },
+    {
+      "id": "wicklet",
+      "name": "Wicklet",
+      "description": "A brave little candle who keeps its flame steady, even when its knees wobble.",
+      "author": "Jascha Wanger (https://jascha.me)",
+      "license": "CC0-1.0",
+      "revision": "4498e9fe04fc",
+      "files": [
+        {
+          "name": "character.toml",
+          "bytes": 1894,
+          "sha256": "6552c39ffa31d40563b32b504cc32de3459e6bafdd8e8a0ffaa17ec0538eb12c"
+        },
+        {
+          "name": "arm.svg",
+          "bytes": 360,
+          "sha256": "d9a3ece88fb5f2af884c023bb2dd479f3175ee3d68f77085708462a37e4e12d8"
+        },
+        {
+          "name": "candle.svg",
+          "bytes": 985,
+          "sha256": "db1ee0ad2e2bbe1eeeccb82faff125de275db9c3b0c7f5a0f57edbcd81324a9e"
+        },
+        {
+          "name": "ember.svg",
+          "bytes": 165,
+          "sha256": "5820d124a9da62f216eec74d25b53cd626898fae5d7f94fd1a119c2fbf60f3b5"
+        },
+        {
+          "name": "flame.svg",
+          "bytes": 908,
+          "sha256": "9f1036083178c75d4944d7d487b8a13c02d5244f10ae2a62c2a37ab9ef2ef5d1"
+        },
+        {
+          "name": "foot.svg",
+          "bytes": 355,
+          "sha256": "d3217cb381452346e3804bd9290f8fea4c1cbfae5d371675254a22220bee73a8"
+        }
+      ]
     }
   ]
 }
