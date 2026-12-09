@@ -98,6 +98,56 @@
       }
     },
     {
+      "id": "orb",
+      "name": "Orb",
+      "description": "A floating sphere of light with a ring. Mint when it listens, pink when it talks, amber when it works.",
+      "author": "Jascha Wanger (https://jascha.me)",
+      "license": "CC0-1.0",
+      "revision": "18a93b1e24de",
+      "files": [
+        {
+          "name": "character.toml",
+          "bytes": 2175,
+          "sha256": "25ea5ba460fbae24702179d0f7dcd932e08302af225fad7a11ae75a35a16cbdd"
+        },
+        {
+          "name": "moves.toml",
+          "bytes": 2306,
+          "sha256": "8bad8c0ca1d12594641d88fd1ae5194fd7ae5b22f2e2ac0fe9635ff00ea4fb6d"
+        },
+        {
+          "name": "ring-back.svg",
+          "bytes": 498,
+          "sha256": "a43b4b3d0ccf41cff41e4d456ba803bb1ac764b0bcad5bc7776802cb5699f84d"
+        },
+        {
+          "name": "ring-front.svg",
+          "bytes": 611,
+          "sha256": "741639a69ffb40b082033f384a3c02584debcbdd2219b7d68dc08b81c9a2d119"
+        },
+        {
+          "name": "shadow.svg",
+          "bytes": 370,
+          "sha256": "366762aad6c9bbf173cb9df2c35db834dd6c6c55d3bc861d33b6440f1aeffa6a"
+        },
+        {
+          "name": "shine.svg",
+          "bytes": 747,
+          "sha256": "6921e526e60605ffb9f71680c086d6017ed9f1d7db823bc5557e4f4094d02a12"
+        },
+        {
+          "name": "states.toml",
+          "bytes": 6068,
+          "sha256": "12b8bd405c552508ef513cb30c809b770379a59c3cb7e4d0667e4595169c3a41"
+        }
+      ],
+      "preview": {
+        "name": "preview.png",
+        "bytes": 10265,
+        "sha256": "a8a1f0ff9fa8cbfee406eedc2cd4987452deabfced48209809076131e63fd67b"
+      }
+    },
+    {
       "id": "reggie",
       "name": "Reggie",
       "description": "A big-headed good ol' boy in a trucker cap who ambles about with a beer and spills it now and then.",
