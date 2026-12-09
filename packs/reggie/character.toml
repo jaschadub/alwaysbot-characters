@@ -1,0 +1,160 @@
+# Reggie, a big-headed good ol' boy in a trucker cap and a plaid flannel
+# shirt, who ambles around with a can of beer and spills it now and then.
+# An original character; the can carries a made-up star label, no brand.
+# His own moves (a spill, a cheers and a two-step) are in moves.toml.
+format = 1
+name = "Reggie"
+description = "A big-headed good ol' boy in a trucker cap who ambles about with a beer and spills it now and then."
+author = "Jascha Wanger (https://jascha.me)"
+license = "CC0-1.0"
+width = 96
+height = 120
+mirror = true
+sit = "legs-forward"
+
+[colors]
+blush = "#ef7f6c"
+
+[face]
+part = "head"
+x = 17
+y = 33
+width = 36
+height = 22
+screen = false
+rest_eyes = "#2a2433"
+eye_shape = "round"
+glint = true
+mouth = "#7a2f2a"
+
+# Parts are drawn in this order: later parts cover earlier ones. The head
+# and what sits in it are always drawn over the body.
+
+[[parts]]
+name = "arm-left"
+role = "arm"
+side = "left"
+image = "arm.svg"
+flip = true
+x = 17
+y = 58
+width = 13
+height = 30
+pivot = [6.5, 4]
+shadow = true
+
+[[parts]]
+name = "leg-left"
+role = "leg"
+side = "left"
+image = "leg.svg"
+x = 30
+y = 90
+width = 17
+height = 28
+pivot = [7, 3]
+shadow = true
+
+[[parts]]
+name = "leg-right"
+role = "leg"
+side = "right"
+image = "leg.svg"
+x = 49
+y = 90
+width = 17
+height = 28
+pivot = [7, 3]
+shadow = true
+
+[[parts]]
+name = "torso"
+role = "torso"
+image = "torso.svg"
+x = 26
+y = 54
+width = 44
+height = 42
+pivot = [22, 38]
+shadow = true
+
+# The beer hand. The can sits in it, with a head of foam on top; the splash
+# hides under the foam until he spills.
+[[parts]]
+name = "arm-right"
+role = "arm"
+side = "right"
+image = "arm.svg"
+x = 66
+y = 58
+width = 13
+height = 30
+pivot = [6.5, 4]
+shadow = true
+
+[[parts]]
+name = "can"
+parent = "arm-right"
+role = "extra"
+image = "can.svg"
+x = 1
+y = 14
+width = 12
+height = 18
+pivot = [6, 14]
+shadow = true
+
+[[parts]]
+name = "splash"
+parent = "can"
+role = "extra"
+image = "splash.svg"
+x = 2
+y = -5
+width = 8
+height = 8
+pivot = [4, 8]
+
+[[parts]]
+name = "foam"
+parent = "can"
+role = "extra"
+image = "foam.svg"
+x = 0
+y = -6
+width = 12
+height = 10
+pivot = [6, 9]
+
+[[parts]]
+name = "head"
+role = "head"
+image = "head.svg"
+x = 13
+y = 0
+width = 70
+height = 62
+pivot = [35, 60]
+shadow = true
+
+[[parts]]
+name = "cheek-left"
+parent = "head"
+role = "cheek"
+x = 13
+y = 45
+width = 9
+height = 5
+fill = "blush"
+radius = "50%"
+
+[[parts]]
+name = "cheek-right"
+parent = "head"
+role = "cheek"
+x = 48
+y = 45
+width = 9
+height = 5
+fill = "blush"
+radius = "50%"
