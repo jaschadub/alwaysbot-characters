@@ -128,6 +128,10 @@
     if (!builtIn) {
       var bytes = item.files.reduce(function (sum, f) { return sum + f.bytes; }, 0);
       meta.append(" · " + kb(bytes));
+      if (/^\d{4}-\d{2}-\d{2}$/.test(item.added || "")) {
+        var day = new Date(item.added + "T12:00:00");
+        meta.append(" · added " + day.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" }));
+      }
     }
     if (item.source && /^https:\/\//.test(item.source)) {
       meta.append(" · ");
@@ -185,10 +189,34 @@
     })
     .then(function (index) {
       var packs = (index && Array.isArray(index.packs)) ? index.packs : [];
-      packs.sort(function (a, b) { return a.name.localeCompare(b.name); });
+      var cards = {};
       packs.forEach(function (item) {
-        shelf.append(card(item, false));
+        cards[item.id] = card(item, false);
       });
+      // Newest first by the day each joined the store (packs without one
+      // go last), or A to Z. Cards are moved, not redrawn, so the moving
+      // previews keep going.
+      var byName = function (a, b) { return a.name.localeCompare(b.name); };
+      var orders = {
+        name: byName,
+        newest: function (a, b) {
+          return (b.added || "").localeCompare(a.added || "") || byName(a, b);
+        }
+      };
+      var sort = document.getElementById("community-sort");
+      function order(how) {
+        packs.slice().sort(orders[how]).forEach(function (item) {
+          shelf.append(cards[item.id]);
+        });
+        sort.querySelectorAll("button").forEach(function (b) {
+          b.setAttribute("aria-pressed", String(b.dataset.sort === how));
+        });
+      }
+      sort.querySelectorAll("button").forEach(function (b) {
+        b.addEventListener("click", function () { order(b.dataset.sort); });
+      });
+      order("newest");
+      sort.hidden = packs.length < 2;
       count.textContent = packs.length === 0 ? "none yet" : packs.length === 1 ? "1 character" : packs.length + " characters";
       document.getElementById("community-empty").hidden = packs.length > 0;
     })

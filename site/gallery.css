@@ -310,6 +310,18 @@ h1 {
 .shelf__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin-bottom: 28px; }
 .shelf__head h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.05; }
 .count { margin: 0; font-size: 0.8rem; color: var(--dim); }
+.sort { display: flex; gap: 6px; margin-left: auto; font-family: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 0.74rem; }
+.sort button {
+  padding: 4px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--dim);
+  font: inherit;
+  cursor: pointer;
+}
+.sort button:hover { color: var(--text); border-color: var(--text); }
+.sort button[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
 
 .cards {
   list-style: none;
