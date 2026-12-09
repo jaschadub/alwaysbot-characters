@@ -29,7 +29,9 @@ env:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # ubuntu-latest is moving to 26.04, whose image found none of the
+    # packages below (2026-12-09); stay on 24.04 until that settles.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
