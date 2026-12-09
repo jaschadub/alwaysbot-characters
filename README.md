@@ -25,7 +25,7 @@ adds or updates anything on its own.
 
 A character is data only: a `character.toml`, the pictures it names (SVG,
 PNG or WebP), optionally a `moves.toml` with its own signature moves and a
-`states.toml` with its looks while it listens, speaks and works, all plain
+required `states.toml` with its looks while it listens, speaks and works, all plain
 numbers and colors within fixed limits. AlwaysBot never runs anything
 from it. Before a character is
 written to your computer:
