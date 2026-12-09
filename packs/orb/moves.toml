@@ -1,0 +1,93 @@
+# Orb's own moves, besides the ones every character has. Versions of
+# AlwaysBot from before moves ignore this file.
+
+[traits]
+walk_speed = 0.8
+show_off = 1.2
+
+# Splits into three small orbs that shoot out and snap back together.
+[[moves]]
+name = "split"
+seconds = 2.0
+moods = ["excited", "surprised"]
+
+[[moves.poses]]
+at = 0.2
+ease = "out"
+parts.core = { scale = [0.3, 0.3] }
+parts.ring-back = { scale = [0.3, 0.3] }
+parts.ring-front = { scale = [0.3, 0.3] }
+parts.mote-1 = { move = [0, -36], scale = [1.6, 1.6] }
+parts.mote-2 = { move = [31, 20], scale = [1.6, 1.6] }
+parts.mote-3 = { move = [-31, 20], scale = [1.6, 1.6] }
+
+[[moves.poses]]
+at = 0.55
+ease = "linear"
+parts.core = { scale = [0.3, 0.3] }
+parts.ring-back = { scale = [0.3, 0.3] }
+parts.ring-front = { scale = [0.3, 0.3] }
+parts.mote-1 = { move = [0, -37.8], scale = [1.6, 1.6] }
+parts.mote-2 = { move = [32.55, 21], scale = [1.6, 1.6] }
+parts.mote-3 = { move = [-32.55, 21], scale = [1.6, 1.6] }
+
+[[moves.poses]]
+at = 0.7
+ease = "in"
+parts.core = { scale = [1.12, 1.12] }
+parts.ring-back = { scale = [1.15, 1.15] }
+parts.ring-front = { scale = [1.15, 1.15] }
+
+# Rises and flips its ring right over, like a coin.
+[[moves]]
+name = "flip"
+seconds = 1.6
+moods = ["happy"]
+
+[[moves.poses]]
+at = 0.25
+body = { move = [0, -12] }
+parts.ring-back = { turn = 8, scale = [1, 1] }
+parts.ring-front = { turn = 8, scale = [1, 1] }
+
+[[moves.poses]]
+at = 0.45
+body = { move = [0, -16] }
+parts.ring-back = { turn = 8, scale = [1, -1] }
+parts.ring-front = { turn = 8, scale = [1, -1] }
+
+[[moves.poses]]
+at = 0.65
+body = { move = [0, -12] }
+parts.ring-back = { turn = 8, scale = [1, 1] }
+parts.ring-front = { turn = 8, scale = [1, 1] }
+
+# Looks around: the visor slides side to side and the ring tips with it.
+[[moves]]
+name = "scan"
+seconds = 2.2
+moods = ["confused"]
+
+[[moves.poses]]
+at = 0.2
+parts.visor = { move = [-6, 0] }
+parts.ring-back = { turn = 9 }
+parts.ring-front = { turn = 9 }
+
+[[moves.poses]]
+at = 0.4
+parts.visor = { move = [-6, 0] }
+parts.ring-back = { turn = 9 }
+parts.ring-front = { turn = 9 }
+
+[[moves.poses]]
+at = 0.6
+parts.visor = { move = [6, 0] }
+parts.ring-back = { turn = -9 }
+parts.ring-front = { turn = -9 }
+
+[[moves.poses]]
+at = 0.8
+parts.visor = { move = [6, 0] }
+parts.ring-back = { turn = -9 }
+parts.ring-front = { turn = -9 }

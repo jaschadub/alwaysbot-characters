@@ -1,0 +1,191 @@
+# How Orb shows what the bot is doing, so that a glance tells which of the
+# three it is in. Each state loops its poses while it lasts and swaps the
+# core's color; the eyes on the visor follow.
+#
+#   listening  mint: the ring levels out into a wide halo and breathes in.
+#   speaking   pink: the ring pulses out with the voice, the orb bounces.
+#   working    amber: the ring rises into a small crown and wobbles, and
+#              three small orbs circle the big one.
+#
+# Versions of AlwaysBot from before state looks ignore this file: Orb then
+# stands on its own, without floating, and shows the states on its face only.
+
+# It hovers: everything but the shadow drifts up and down.
+[float]
+bob = 4
+seconds = 3.2
+ground = ["shadow"]
+
+[listening]
+seconds = 1.8
+eyes = "#3ee6a8"
+colors = { core = "#3ee6a8" }
+
+[[listening.poses]]
+at = 0
+parts.ring-back = { turn = 8, move = [0, -2], scale = [1.14, 0.62] }
+parts.ring-front = { turn = 8, move = [0, -2], scale = [1.14, 0.62] }
+parts.core = { scale = [1, 1] }
+
+[[listening.poses]]
+at = 0.5
+parts.ring-back = { turn = 8, move = [0, -2], scale = [1.24, 0.5] }
+parts.ring-front = { turn = 8, move = [0, -2], scale = [1.24, 0.5] }
+parts.core = { scale = [1.03, 1.03] }
+
+[[listening.poses]]
+at = 1
+parts.ring-back = { turn = 8, move = [0, -2], scale = [1.14, 0.62] }
+parts.ring-front = { turn = 8, move = [0, -2], scale = [1.14, 0.62] }
+parts.core = { scale = [1, 1] }
+
+[speaking]
+seconds = 0.7
+colors = { core = "#ff8ad8" }
+
+[[speaking.poses]]
+at = 0
+parts.ring-back = { scale = [1, 1] }
+parts.ring-front = { scale = [1, 1] }
+parts.core = { scale = [1, 1] }
+
+[[speaking.poses]]
+at = 0.35
+ease = "out"
+parts.ring-back = { scale = [1.18, 1.18] }
+parts.ring-front = { scale = [1.18, 1.18] }
+parts.core = { scale = [1.05, 0.95] }
+
+[[speaking.poses]]
+at = 0.7
+parts.ring-back = { scale = [1.04, 1.04] }
+parts.ring-front = { scale = [1.04, 1.04] }
+parts.core = { scale = [0.99, 1.01] }
+
+[[speaking.poses]]
+at = 1
+parts.ring-back = { scale = [1, 1] }
+parts.ring-front = { scale = [1, 1] }
+parts.core = { scale = [1, 1] }
+
+[working]
+seconds = 1.6
+eyes = "#ffb547"
+colors = { core = "#ffb547" }
+
+[[working.poses]]
+at = 0
+ease = "linear"
+parts.ring-back = { turn = 8, move = [0, -38], scale = [0.6, 0.6] }
+parts.ring-front = { turn = 8, move = [0, -38], scale = [0.6, 0.6] }
+parts.mote-1 = { move = [0, -37] }
+parts.mote-2 = { move = [32.04, 18.5] }
+parts.mote-3 = { move = [-32.04, 18.5] }
+
+[[working.poses]]
+at = 0.08
+ease = "linear"
+parts.ring-back = { turn = 16.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.ring-front = { turn = 16.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.mote-1 = { move = [18.5, -32.04] }
+parts.mote-2 = { move = [18.5, 32.04] }
+parts.mote-3 = { move = [-37, 0] }
+
+[[working.poses]]
+at = 0.17
+ease = "linear"
+parts.ring-back = { turn = 16.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.ring-front = { turn = 16.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.mote-1 = { move = [32.04, -18.5] }
+parts.mote-2 = { move = [0, 37] }
+parts.mote-3 = { move = [-32.04, -18.5] }
+
+[[working.poses]]
+at = 0.25
+ease = "linear"
+parts.ring-back = { turn = 8, move = [0, -38], scale = [0.6, 0.6] }
+parts.ring-front = { turn = 8, move = [0, -38], scale = [0.6, 0.6] }
+parts.mote-1 = { move = [37, 0] }
+parts.mote-2 = { move = [-18.5, 32.04] }
+parts.mote-3 = { move = [-18.5, -32.04] }
+
+[[working.poses]]
+at = 0.33
+ease = "linear"
+parts.ring-back = { turn = -0.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.ring-front = { turn = -0.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.mote-1 = { move = [32.04, 18.5] }
+parts.mote-2 = { move = [-32.04, 18.5] }
+parts.mote-3 = { move = [0, -37] }
+
+[[working.poses]]
+at = 0.42
+ease = "linear"
+parts.ring-back = { turn = -0.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.ring-front = { turn = -0.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.mote-1 = { move = [18.5, 32.04] }
+parts.mote-2 = { move = [-37, 0] }
+parts.mote-3 = { move = [18.5, -32.04] }
+
+[[working.poses]]
+at = 0.5
+ease = "linear"
+parts.ring-back = { turn = 8, move = [0, -38], scale = [0.6, 0.6] }
+parts.ring-front = { turn = 8, move = [0, -38], scale = [0.6, 0.6] }
+parts.mote-1 = { move = [0, 37] }
+parts.mote-2 = { move = [-32.04, -18.5] }
+parts.mote-3 = { move = [32.04, -18.5] }
+
+[[working.poses]]
+at = 0.58
+ease = "linear"
+parts.ring-back = { turn = 16.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.ring-front = { turn = 16.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.mote-1 = { move = [-18.5, 32.04] }
+parts.mote-2 = { move = [-18.5, -32.04] }
+parts.mote-3 = { move = [37, 0] }
+
+[[working.poses]]
+at = 0.67
+ease = "linear"
+parts.ring-back = { turn = 16.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.ring-front = { turn = 16.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.mote-1 = { move = [-32.04, 18.5] }
+parts.mote-2 = { move = [0, -37] }
+parts.mote-3 = { move = [32.04, 18.5] }
+
+[[working.poses]]
+at = 0.75
+ease = "linear"
+parts.ring-back = { turn = 8, move = [0, -38], scale = [0.6, 0.6] }
+parts.ring-front = { turn = 8, move = [0, -38], scale = [0.6, 0.6] }
+parts.mote-1 = { move = [-37, 0] }
+parts.mote-2 = { move = [18.5, -32.04] }
+parts.mote-3 = { move = [18.5, 32.04] }
+
+[[working.poses]]
+at = 0.83
+ease = "linear"
+parts.ring-back = { turn = -0.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.ring-front = { turn = -0.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.mote-1 = { move = [-32.04, -18.5] }
+parts.mote-2 = { move = [32.04, -18.5] }
+parts.mote-3 = { move = [0, 37] }
+
+[[working.poses]]
+at = 0.92
+ease = "linear"
+parts.ring-back = { turn = -0.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.ring-front = { turn = -0.66, move = [0, -38], scale = [0.6, 0.6] }
+parts.mote-1 = { move = [-18.5, -32.04] }
+parts.mote-2 = { move = [37, 0] }
+parts.mote-3 = { move = [-18.5, 32.04] }
+
+[[working.poses]]
+at = 1
+ease = "linear"
+parts.ring-back = { turn = 8, move = [0, -38], scale = [0.6, 0.6] }
+parts.ring-front = { turn = 8, move = [0, -38], scale = [0.6, 0.6] }
+parts.mote-1 = { move = [0, -37] }
+parts.mote-2 = { move = [32.04, 18.5] }
+parts.mote-3 = { move = [-32.04, 18.5] }
