@@ -1,0 +1,132 @@
+# Orb, a floating sphere of light with a ring around it and a dark visor
+# for a face. It has no legs: it hovers (states.toml) and glides. While the
+# bot listens, speaks or works it changes color and the ring changes shape
+# (states.toml); its own moves are in moves.toml.
+format = 1
+name = "Orb"
+description = "A floating sphere of light with a ring. Mint when it listens, pink when it talks, amber when it works."
+author = "Jascha Wanger (https://jascha.me)"
+license = "CC0-1.0"
+width = 88
+height = 100
+mirror = false
+sit = "crouch"
+crouch = 6
+
+[colors]
+core = "#8f9cff"
+visor = "#11142a"
+mote = "#eef0ff"
+accent = "#8f9cff"
+
+[face]
+part = "visor"
+x = 4
+y = 2
+width = 32
+height = 23
+screen = true
+
+# Parts are drawn in this order: later parts cover earlier ones.
+
+# The shadow stays on the ground while the rest floats.
+[[parts]]
+name = "shadow"
+role = "extra"
+image = "shadow.svg"
+x = 26
+y = 90
+width = 36
+height = 8
+
+# Three small orbs that hide behind the big one until it works or splits.
+[[parts]]
+name = "mote-1"
+role = "extra"
+fill = "mote"
+radius = "50%"
+glow = true
+x = 39.5
+y = 39.5
+width = 9
+height = 9
+
+[[parts]]
+name = "mote-2"
+role = "extra"
+fill = "mote"
+radius = "50%"
+glow = true
+x = 39.5
+y = 39.5
+width = 9
+height = 9
+
+[[parts]]
+name = "mote-3"
+role = "extra"
+fill = "mote"
+radius = "50%"
+glow = true
+x = 39.5
+y = 39.5
+width = 9
+height = 9
+
+# The back half of the ring, behind the orb.
+[[parts]]
+name = "ring-back"
+role = "extra"
+image = "ring-back.svg"
+x = 2
+y = 37
+width = 84
+height = 34
+pivot = [42, 17]
+
+[[parts]]
+name = "core"
+role = "extra"
+fill = "core"
+radius = "50%"
+glow = true
+x = 16
+y = 16
+width = 56
+height = 56
+pivot = [28, 28]
+
+# Light from the top left and a darker rim, over whatever color the core is.
+[[parts]]
+name = "shine"
+parent = "core"
+role = "extra"
+image = "shine.svg"
+x = 0
+y = 0
+width = 56
+height = 56
+
+[[parts]]
+name = "visor"
+parent = "core"
+role = "extra"
+fill = "visor"
+radius = "13px"
+x = 8
+y = 12
+width = 40
+height = 27
+pivot = [20, 13.5]
+edge = true
+
+# The front half of the ring, over the orb.
+[[parts]]
+name = "ring-front"
+role = "extra"
+image = "ring-front.svg"
+x = 2
+y = 37
+width = 84
+height = 34
+pivot = [42, 17]

@@ -25,7 +25,9 @@ request that adds one folder under `packs/`.
    Signature moves too: a kick or a punch into the air is fine, a move
    aimed at someone is not.
 4. **Data only.** Only `character.toml`, the pictures it uses,
-   `moves.toml` (its own moves, optional), `README.md`, `LICENSE` and
+   `moves.toml` (its own moves, optional), `states.toml` (its looks while
+   listening, speaking and working, and floating; optional), `README.md`,
+   `LICENSE` and
    `preview.png` may be in the folder.
 5. **A new name.** The folder name is the character's name in AlwaysBot: 1
    to 32 lowercase letters, digits or dashes, not one of the characters that
