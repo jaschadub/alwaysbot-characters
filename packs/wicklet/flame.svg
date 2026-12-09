@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="47" viewBox="0 0 36 47">
+  <defs>
+    <radialGradient id="warmth">
+      <stop offset="0" stop-color="#ffc052" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#ffc052" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fire" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd06b"/>
+      <stop offset="1" stop-color="#efa044"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="18" cy="24" rx="18" ry="22" fill="url(#warmth)"/>
+  <path d="M18 43Q20 38 17 32" fill="none" stroke="#675039" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M18 36C4 36 5 25 12 17C16 12 20 8 20 3C28 11 24 15 27 21C33 31 27 37 18 36Z" fill="url(#fire)" stroke="#b77a37" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M12 26Q11 21 17 15" fill="none" stroke="#ffe2a0" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,133 @@
+# Wicklet: original SVG artwork; AlwaysBot provides the face and movement.
+format = 1
+name = "Wicklet"
+description = "A brave little candle who keeps its flame steady, even when its knees wobble."
+author = "Jascha Wanger (https://jascha.me)"
+license = "CC0-1.0"
+width = 96
+height = 128
+mirror = true
+sit = "legs-forward"
+
+[colors]
+blush = "#eeb58e"
+
+[face]
+part = "candle"
+x = 6
+y = 28
+width = 44
+height = 32
+screen = false
+eyes = "#4b382a"
+eye_shape = "round"
+glint = true
+mouth = "#896047"
+mouth_shape = "line"
+
+[[parts]]
+name = "foot-left"
+role = "leg"
+side = "left"
+image = "foot.svg"
+flip = true
+x = 28
+y = 106
+width = 18
+height = 22
+pivot = [12, 3]
+edge = true
+
+[[parts]]
+name = "foot-right"
+role = "leg"
+side = "right"
+image = "foot.svg"
+x = 50
+y = 106
+width = 18
+height = 22
+pivot = [6, 3]
+edge = true
+
+[[parts]]
+name = "arm-left"
+role = "arm"
+side = "left"
+image = "arm.svg"
+flip = true
+x = 12
+y = 64
+width = 16
+height = 30
+pivot = [12, 4]
+edge = true
+
+[[parts]]
+name = "arm-right"
+role = "arm"
+side = "right"
+image = "arm.svg"
+x = 68
+y = 64
+width = 16
+height = 30
+pivot = [4, 4]
+edge = true
+
+[[parts]]
+name = "candle"
+role = "head"
+image = "candle.svg"
+x = 20
+y = 40
+width = 56
+height = 72
+pivot = [28, 66]
+shadow = true
+
+# A head-attached ear role gives the flame a gentle dance wobble, keeps
+# the wick attached in climbing and sleeping poses, and lets it droop.
+[[parts]]
+name = "flame"
+parent = "candle"
+role = "ear"
+side = "right"
+image = "flame.svg"
+x = 10
+y = -39
+width = 36
+height = 47
+pivot = [18, 43]
+
+[[parts]]
+name = "ember"
+parent = "flame"
+role = "light"
+image = "ember.svg"
+x = 13
+y = 22
+width = 10
+height = 14
+
+[[parts]]
+name = "cheek-left"
+parent = "candle"
+role = "cheek"
+x = 6
+y = 46
+width = 7
+height = 4
+fill = "blush"
+radius = "50%"
+
+[[parts]]
+name = "cheek-right"
+parent = "candle"
+role = "cheek"
+x = 43
+y = 46
+width = 7
+height = 4
+fill = "blush"
+radius = "50%"
