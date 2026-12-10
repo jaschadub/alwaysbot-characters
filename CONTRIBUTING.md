@@ -54,7 +54,7 @@ request that adds one folder under `packs/`.
    A `preview.png` (the preview page's stage, standing still) is welcome; it
    shows in the app's store list.
 4. Open a pull request that adds only `packs/<name>/`. Do not edit
-   `index.json`; the workflow builds it after the merge.
+   `index.json` or `extras.json`; the workflow builds them after the merge.
 
 The workflow runs the same checks AlwaysBot runs when it adds a character,
 plus the store's own: license, stray files, name. A maintainer then looks at
