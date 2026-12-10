@@ -339,6 +339,67 @@
       "added": "2026-12-08"
     },
     {
+      "id": "tinsel",
+      "name": "Tinsel",
+      "description": "A merry workshop elf with a crooked bell cap, peppermint stockings, and one more present to finish.",
+      "author": "Jascha Wanger (https://jascha.me)",
+      "license": "CC0-1.0",
+      "revision": "fc500bca8ccd",
+      "files": [
+        {
+          "name": "character.toml",
+          "bytes": 2216,
+          "sha256": "c6d925e6730fff39e8f161449a040c8460e1a96f91a15c89ce3e9b1fd9625af7"
+        },
+        {
+          "name": "arm.svg",
+          "bytes": 544,
+          "sha256": "0a9ae38e610bcb5ae5774ed6e6c35dea979004925177614c01c53c22396fdc3c"
+        },
+        {
+          "name": "bell.svg",
+          "bytes": 426,
+          "sha256": "0dbdc6816fea0314d3005e1890c6227ac1837b4058cfdb430f811853d669d29e"
+        },
+        {
+          "name": "coat.svg",
+          "bytes": 789,
+          "sha256": "ffb394810f93003d4fcf354a5b859eb9adb460e119f29a7f88ec8960dbf808a6"
+        },
+        {
+          "name": "ear.svg",
+          "bytes": 275,
+          "sha256": "b37ad64968bd071c96e2e21b70782de077fbb267785e66a7dff7ba538c66bf01"
+        },
+        {
+          "name": "head.svg",
+          "bytes": 972,
+          "sha256": "265771225b56ddb03108dcc5c19a95d0d10fb0e3c75ac65f57c31032d3a97e23"
+        },
+        {
+          "name": "leg.svg",
+          "bytes": 530,
+          "sha256": "1fa7ab47dd2b2664403e419cc9a74a4def510ddaccb7ad3d0b87fd833d6bb287"
+        },
+        {
+          "name": "moves.toml",
+          "bytes": 1644,
+          "sha256": "42d47162c49afcc60810fb98cef0a3ec223a54ab835057fee7df26d713adecaf"
+        },
+        {
+          "name": "states.toml",
+          "bytes": 1523,
+          "sha256": "4eb5a43a34868e30677688f782792da3e20c0338b5d9ce7e27d1e5507647a5b2"
+        }
+      ],
+      "preview": {
+        "name": "preview.png",
+        "bytes": 22646,
+        "sha256": "ce6687f2d02ef442e29fa09dc65ff9c76044fc924e8f01341d0724069b6c873c"
+      },
+      "added": "2026-12-09"
+    },
+    {
       "id": "tobi",
       "name": "Tobi",
       "description": "A pint-sized karate kid in an indigo gi who kicks, punches, spins and bows.",
