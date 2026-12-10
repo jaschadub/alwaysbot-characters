@@ -58,12 +58,12 @@
       "author": "Jascha Wanger (https://jascha.me), after the Go gopher by Renée French",
       "license": "CC-BY-4.0",
       "source": "https://go.dev/blog/gopher",
-      "revision": "80ef24f26750",
+      "revision": "6e10003b9e3f",
       "files": [
         {
           "name": "character.toml",
-          "bytes": 2125,
-          "sha256": "4e96d9aa908a376a085dbf43a47bc9ec50696b1204784e1bc524697bb7b2007e"
+          "bytes": 2258,
+          "sha256": "534221f153cca4290eedd40810532e03978d2888cd6fa77b2f387d2495963798"
         },
         {
           "name": "ear.svg",
