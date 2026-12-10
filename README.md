@@ -45,7 +45,8 @@ A character you made yourself with the same name is never replaced, and
 The list, `index.json`, is built by this repository's workflow from the
 `packs/` folder after review, and signed there with
 [cosign](https://docs.sigstore.dev/) (`index.json.sigstore.json`). To check
-a copy by hand:
+a copy by hand (`extras.json`, with its own `.sigstore.json`, is checked the
+same way):
 
 ```sh
 cosign verify-blob index.json \
@@ -68,7 +69,8 @@ an open license.
 | Path | What it is |
 |---|---|
 | `packs/<name>/` | One character: `character.toml`, its pictures, an optional `moves.toml` (its own moves), an optional `states.toml` (its looks while listening, speaking and working), a `README.md` and an optional `preview.png`. |
-| `index.json` | The list AlwaysBot reads. Built by the workflow; do not edit it by hand. |
+| `index.json` | The list AlwaysBot reads. Built by the workflow; do not edit it by hand. It only ever holds fields every released AlwaysBot knows, so older versions keep working. |
+| `extras.json` | More about each character (the day it joined the store), read by newer AlwaysBots and the gallery. Built by the workflow too. |
 | `site/` | The gallery page, built together with the list. |
 | `.github/workflows/store.yml` | Checks every pack, builds the list and the gallery, signs the list. |
 
