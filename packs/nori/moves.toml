@@ -1,0 +1,169 @@
+# Nori's own moves, read by AlwaysBot versions that have moves; older ones
+# load Nori without them.
+
+[traits]
+walk_speed = 0.9
+show_off = 1.4
+
+# Turns are degrees, clockwise for Nori facing right: a limb that hangs
+# down swings forward with a negative turn. A part a pose leaves out is at
+# rest there, and every move starts and ends at rest.
+
+# A star toss: wind up, fling the paper star high into the air, watch it
+# spin and catch it again. Straight up, never at anyone.
+[[moves]]
+name = "star-toss"
+seconds = 1.8
+moods = ["happy"]
+
+[[moves.poses]]
+at = 0.14
+ease = "out"
+body = { move = [0, 2], scale = [1.04, 0.95] }
+parts.arm-right = { turn = 35 }
+
+[[moves.poses]]
+at = 0.28
+ease = "out"
+body = { move = [0, -4] }
+parts.arm-right = { turn = -150 }
+parts.head = { turn = -6 }
+
+[[moves.poses]]
+at = 0.52
+ease = "out"
+parts.arm-right = { turn = -140 }
+parts.star = { move = [0, 46], turn = 300 }
+parts.head = { turn = -10 }
+
+[[moves.poses]]
+at = 0.76
+ease = "in"
+parts.arm-right = { turn = -150 }
+parts.star = { turn = 360 }
+parts.head = { turn = -6 }
+
+[[moves.poses]]
+at = 0.88
+ease = "out"
+body = { move = [0, 1] }
+parts.arm-right = { turn = -40 }
+parts.star = { turn = 360 }
+
+# Vanish: a crouch, then a puff of smoke swallows Nori; a moment later it
+# pops back out of the smoke, which blows away.
+[[moves]]
+name = "vanish"
+seconds = 2.2
+moods = ["surprised"]
+
+[[moves.poses]]
+at = 0.12
+ease = "out"
+body = { move = [0, 3], scale = [1.06, 0.92] }
+parts.arm-left = { turn = 20 }
+parts.arm-right = { turn = -20 }
+
+[[moves.poses]]
+at = 0.26
+ease = "out"
+parts.smoke = { move = [0, -12], scale = [2.5, 2.5] }
+parts.head = { scale = [0.05, 0.05] }
+parts.torso = { scale = [0.05, 0.05] }
+parts.arm-left = { scale = [0.05, 0.05] }
+parts.arm-right = { scale = [0.05, 0.05] }
+parts.leg-left = { scale = [0.05, 0.05] }
+parts.leg-right = { scale = [0.05, 0.05] }
+parts.ties = { scale = [0.05, 0.05] }
+
+[[moves.poses]]
+at = 0.62
+ease = "linear"
+parts.smoke = { move = [0, -14], scale = [2.3, 2.4], turn = 8 }
+parts.head = { scale = [0.05, 0.05] }
+parts.torso = { scale = [0.05, 0.05] }
+parts.arm-left = { scale = [0.05, 0.05] }
+parts.arm-right = { scale = [0.05, 0.05] }
+parts.leg-left = { scale = [0.05, 0.05] }
+parts.leg-right = { scale = [0.05, 0.05] }
+parts.ties = { scale = [0.05, 0.05] }
+
+[[moves.poses]]
+at = 0.76
+ease = "out"
+body = { move = [0, -6] }
+parts.smoke = { move = [0, -14], scale = [2.4, 2.4] }
+parts.arm-left = { turn = 40 }
+parts.arm-right = { turn = -40 }
+
+[[moves.poses]]
+at = 0.92
+ease = "in"
+parts.smoke = { move = [0, -20], scale = [0.6, 0.6] }
+
+# A sneak: crouched low with hands up, Nori tiptoes a few steps forward,
+# freezes, and tiptoes back.
+[[moves]]
+name = "sneak"
+seconds = 3
+
+[[moves.poses]]
+at = 0.12
+body = { move = [0, 4], scale = [1.03, 0.94] }
+parts.arm-right = { turn = -70 }
+parts.arm-left = { turn = -30 }
+parts.head = { turn = 4 }
+
+[[moves.poses]]
+at = 0.24
+ease = "linear"
+body = { move = [5, 4], scale = [1.03, 0.94] }
+parts.arm-right = { turn = -70 }
+parts.arm-left = { turn = -30 }
+parts.leg-right = { turn = -24 }
+parts.leg-left = { turn = 8 }
+parts.head = { turn = 4 }
+
+[[moves.poses]]
+at = 0.36
+ease = "linear"
+body = { move = [10, 4], scale = [1.03, 0.94] }
+parts.arm-right = { turn = -70 }
+parts.arm-left = { turn = -30 }
+parts.leg-left = { turn = -24 }
+parts.leg-right = { turn = 8 }
+parts.head = { turn = 4 }
+
+[[moves.poses]]
+at = 0.5
+ease = "out"
+body = { move = [12, 3], scale = [1.03, 0.94] }
+parts.arm-right = { turn = -70 }
+parts.arm-left = { turn = -30 }
+parts.head = { turn = -10, move = [0, -1] }
+
+[[moves.poses]]
+at = 0.62
+ease = "linear"
+body = { move = [12, 3], scale = [1.03, 0.94] }
+parts.arm-right = { turn = -70 }
+parts.arm-left = { turn = -30 }
+parts.head = { turn = 10, move = [0, -1] }
+
+[[moves.poses]]
+at = 0.76
+ease = "linear"
+body = { move = [6, 4], scale = [1.03, 0.94] }
+parts.arm-right = { turn = -70 }
+parts.arm-left = { turn = -30 }
+parts.leg-left = { turn = 18 }
+parts.leg-right = { turn = -8 }
+
+[[moves.poses]]
+at = 0.88
+ease = "linear"
+body = { move = [1, 3], scale = [1.03, 0.95] }
+parts.arm-right = { turn = -60 }
+parts.arm-left = { turn = -25 }
+parts.leg-right = { turn = 18 }
+parts.leg-left = { turn = -8 }

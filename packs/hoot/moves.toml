@@ -1,0 +1,131 @@
+# Professor Hoot's own moves, read by AlwaysBot versions that have moves;
+# older ones load the professor without them.
+
+[traits]
+walk_speed = 0.7
+show_off = 1.3
+
+# Turns are degrees, clockwise for the professor facing right: a wing that
+# hangs down swings forward with a negative turn. A part a pose leaves out
+# is at rest there, and every move starts and ends at rest.
+
+# The owl swivel: the head narrows as it turns away, shows the back of the
+# head for a moment, then keeps on going all the way round to the front.
+[[moves]]
+name = "swivel"
+seconds = 2.0
+moods = ["confused", "surprised"]
+
+[[moves.poses]]
+at = 0.18
+ease = "in"
+parts.head = { scale = [0.15, 1], move = [1, -1] }
+
+[[moves.poses]]
+at = 0.32
+ease = "out"
+parts.head = { scale = [-1, 1], move = [0, -1] }
+
+[[moves.poses]]
+at = 0.52
+parts.head = { scale = [-1, 1], turn = 5, move = [0, -1] }
+
+[[moves.poses]]
+at = 0.68
+ease = "in"
+parts.head = { scale = [0.15, 1], move = [-1, -1] }
+
+[[moves.poses]]
+at = 0.82
+ease = "out"
+parts.head = { scale = [1, 1], turn = -5 }
+
+# A nap: the head nods down and forward, the body sinks and the wings
+# droop; it breathes slowly for a while, then wakes with a little start.
+[[moves]]
+name = "nap"
+seconds = 5.0
+moods = ["sleepy"]
+
+[[moves.poses]]
+at = 0.15
+parts.head = { turn = 8, move = [1, 2] }
+body = { move = [0, 1] }
+
+[[moves.poses]]
+at = 0.3
+parts.head = { turn = 16, move = [2, 5] }
+body = { move = [0, 3], scale = [1.03, 0.97] }
+parts.arm-left = { turn = 8, move = [0, 1] }
+parts.arm-right = { turn = -8, move = [0, 1] }
+
+[[moves.poses]]
+at = 0.45
+parts.head = { turn = 13, move = [2, 4] }
+body = { move = [0, 2], scale = [1.02, 0.98] }
+parts.arm-left = { turn = 6, move = [0, 1] }
+parts.arm-right = { turn = -6, move = [0, 1] }
+
+[[moves.poses]]
+at = 0.62
+parts.head = { turn = 17, move = [2, 5] }
+body = { move = [0, 3], scale = [1.03, 0.97] }
+parts.arm-left = { turn = 8, move = [0, 1] }
+parts.arm-right = { turn = -8, move = [0, 1] }
+
+[[moves.poses]]
+at = 0.76
+ease = "linear"
+parts.head = { turn = 17, move = [2, 5] }
+body = { move = [0, 3], scale = [1.03, 0.97] }
+parts.arm-left = { turn = 8, move = [0, 1] }
+parts.arm-right = { turn = -8, move = [0, 1] }
+
+[[moves.poses]]
+at = 0.8
+ease = "out"
+parts.head = { turn = -6, move = [0, -2] }
+body = { move = [0, -6] }
+parts.arm-left = { turn = 45 }
+parts.arm-right = { turn = -45 }
+parts.ear-left = { scale = [1, 1.3] }
+parts.ear-right = { scale = [1, 1.3] }
+
+[[moves.poses]]
+at = 0.9
+ease = "in"
+parts.head = { turn = -3 }
+parts.ear-left = { scale = [1, 1.15] }
+parts.ear-right = { scale = [1, 1.15] }
+
+# A proud hoot: a little dip, then the chest puffs out, the head goes up
+# and the wings spread, held for a beat.
+[[moves]]
+name = "hoot"
+seconds = 1.4
+moods = ["happy"]
+
+[[moves.poses]]
+at = 0.2
+ease = "out"
+body = { move = [0, 1], scale = [1.04, 0.96] }
+
+[[moves.poses]]
+at = 0.4
+ease = "out"
+parts.torso = { scale = [1.16, 1.08] }
+parts.head = { turn = -5, move = [0, -5] }
+parts.arm-left = { turn = 70, move = [-2, -1] }
+parts.arm-right = { turn = -70, move = [2, -1] }
+
+[[moves.poses]]
+at = 0.7
+parts.torso = { scale = [1.16, 1.08] }
+parts.head = { turn = -7, move = [0, -5] }
+parts.arm-left = { turn = 76, move = [-2, -1] }
+parts.arm-right = { turn = -76, move = [2, -1] }
+
+[[moves.poses]]
+at = 0.9
+ease = "in"
+body = { move = [0, 0] }

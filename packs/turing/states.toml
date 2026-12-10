@@ -1,0 +1,86 @@
+# How Turing shows what the bot is doing. AlwaysBot also draws its own signs
+# beside every character (sound arcs while listening, dots while working);
+# these looks add Turing's body language. Versions of AlwaysBot from before
+# state looks ignore this file.
+#
+#   listening  leans in, still, with a hand cupped by his ear.
+#   speaking   bobs and talks with his hands to the beat of the words.
+#   working    holds a strip of machine tape in front of him and reads it,
+#              stepping it along cell by cell with a nod.
+
+[listening]
+seconds = 1.8
+
+[[listening.poses]]
+at = 0
+body = { turn = -3 }
+parts.head = { turn = -8, move = [1, 0] }
+parts.arm-left = { turn = 150, move = [2, -2] }
+
+[[listening.poses]]
+at = 0.5
+body = { turn = -3 }
+parts.head = { turn = -11, move = [1, 0] }
+parts.arm-left = { turn = 156, move = [2, -2] }
+
+[[listening.poses]]
+at = 1
+body = { turn = -3 }
+parts.head = { turn = -8, move = [1, 0] }
+parts.arm-left = { turn = 150, move = [2, -2] }
+
+[speaking]
+seconds = 0.6
+
+[[speaking.poses]]
+at = 0
+
+[[speaking.poses]]
+at = 0.5
+ease = "out"
+body = { move = [0, -1] }
+parts.head = { turn = 3, move = [0, -2] }
+parts.arm-right = { turn = -50 }
+parts.arm-left = { turn = 30 }
+
+[[speaking.poses]]
+at = 1
+
+[working]
+seconds = 1.2
+
+[[working.poses]]
+at = 0
+parts.tape = { move = [2, 39] }
+parts.arm-left = { turn = -26, scale = [1, 0.95] }
+parts.arm-right = { turn = 14, scale = [1, 0.95] }
+parts.head = { turn = 7 }
+
+[[working.poses]]
+at = 0.3
+parts.tape = { move = [2, 39] }
+parts.arm-left = { turn = -26, scale = [1, 0.95] }
+parts.arm-right = { turn = 14, scale = [1, 0.95] }
+parts.head = { turn = 7 }
+
+[[working.poses]]
+at = 0.45
+ease = "out"
+parts.tape = { move = [-2, 39] }
+parts.arm-left = { turn = -14, scale = [1, 0.95] }
+parts.arm-right = { turn = 26, scale = [1, 0.95] }
+parts.head = { turn = 10, move = [0, 1] }
+
+[[working.poses]]
+at = 0.8
+parts.tape = { move = [-2, 39] }
+parts.arm-left = { turn = -14, scale = [1, 0.95] }
+parts.arm-right = { turn = 26, scale = [1, 0.95] }
+parts.head = { turn = 7 }
+
+[[working.poses]]
+at = 1
+parts.tape = { move = [2, 39] }
+parts.arm-left = { turn = -26, scale = [1, 0.95] }
+parts.arm-right = { turn = 14, scale = [1, 0.95] }
+parts.head = { turn = 7 }
