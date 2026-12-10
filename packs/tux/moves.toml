@@ -4,6 +4,11 @@
 # starts and ends at rest. Turns are degrees, clockwise for the character
 # facing right. Versions of AlwaysBot from before moves ignore this file.
 
+# A short-legged waddle, and it likes to show off.
+[traits]
+walk_speed = 0.75
+show_off = 1.0
+
 # Flaps its flippers fast, bouncing on its toes.
 [[moves]]
 name = "flap"

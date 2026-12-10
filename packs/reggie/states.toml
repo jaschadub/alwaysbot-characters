@@ -3,84 +3,115 @@
 # working); these looks add the character's body language. Versions of
 # AlwaysBot from before state looks ignore this file.
 
+# Listening: he cocks his head and cups his free hand by his ear, out to the
+# side of that big head where it shows. Slow and still; the beer stays put.
 [listening]
-seconds = 1.6
+seconds = 1.8
 
 [[listening.poses]]
 at = 0
-body = { turn = -3 }
-parts.head = { turn = -8, move = [1, 0] }
-parts.arm-left = { turn = 150, move = [2, -2] }
+body = { turn = 1.5 }
+parts.head = { turn = 7, move = [1, 0] }
+parts.arm-left = { turn = 148, move = [-1, -3], scale = [1.05, 1.22] }
 
 [[listening.poses]]
 at = 0.5
-body = { turn = -3 }
-parts.head = { turn = -11, move = [1, 0] }
-parts.arm-left = { turn = 156, move = [2, -2] }
+body = { turn = 1.5 }
+parts.head = { turn = 9, move = [1, 0] }
+parts.arm-left = { turn = 152, move = [-1, -3], scale = [1.05, 1.24] }
 
 [[listening.poses]]
 at = 1
-body = { turn = -3 }
-parts.head = { turn = -8, move = [1, 0] }
-parts.arm-left = { turn = 150, move = [2, -2] }
+body = { turn = 1.5 }
+parts.head = { turn = 7, move = [1, 0] }
+parts.arm-left = { turn = 148, move = [-1, -3], scale = [1.05, 1.22] }
 
+# Speaking: he talks with his beer, pointing the can out on every beat (held
+# upright, no spill) while his head bobs and his free hand flaps.
 [speaking]
-seconds = 0.6
+seconds = 0.5
 
 [[speaking.poses]]
 at = 0
-parts.head = { turn = 0, move = [0, 0] }
-parts.arm-right = { turn = 0 }
-parts.arm-left = { turn = 0 }
+parts.head = { turn = -2, move = [0, 0] }
+parts.arm-right = { turn = -20 }
+parts.can = { turn = 20 }
+parts.arm-left = { turn = 12 }
 
 [[speaking.poses]]
-at = 0.5
+at = 0.45
 ease = "out"
 body = { move = [0, -1] }
 parts.head = { turn = 3, move = [0, -2] }
-parts.arm-right = { turn = -20 }
-parts.arm-left = { turn = 25 }
+parts.arm-right = { turn = -62 }
+parts.can = { turn = 62 }
+parts.arm-left = { turn = 30 }
 
 [[speaking.poses]]
 at = 1
-parts.head = { turn = 0, move = [0, 0] }
-parts.arm-right = { turn = 0 }
-parts.arm-left = { turn = 0 }
+parts.head = { turn = -2, move = [0, 0] }
+parts.arm-right = { turn = -20 }
+parts.can = { turn = 20 }
+parts.arm-left = { turn = 12 }
 
+# Working: head tipped the other way, he scratches his head up under the
+# brim of his cap and shifts his weight from boot to boot.
 [working]
-seconds = 1.2
+seconds = 1.0
 
 [[working.poses]]
 at = 0
-body = { turn = -1.5 }
-parts.head = { turn = 7 }
-parts.arm-left = { turn = 130 }
+body = { turn = -1 }
+parts.head = { turn = -7 }
+parts.arm-left = { turn = 154, move = [-2, -4], scale = [1.05, 1.3] }
 parts.leg-right = { turn = 0 }
+
+[[working.poses]]
+at = 0.125
+parts.head = { turn = -7 }
+parts.arm-left = { turn = 162, move = [-2, -5], scale = [1.05, 1.36] }
 
 [[working.poses]]
 at = 0.25
 body = { turn = 0 }
-parts.head = { turn = 8 }
-parts.arm-left = { turn = 138 }
+parts.head = { turn = -8 }
+parts.arm-left = { turn = 154, move = [-2, -4], scale = [1.05, 1.3] }
+parts.leg-right = { turn = -10 }
+
+[[working.poses]]
+at = 0.375
+parts.head = { turn = -8 }
+parts.arm-left = { turn = 162, move = [-2, -5], scale = [1.05, 1.36] }
 parts.leg-right = { turn = -10 }
 
 [[working.poses]]
 at = 0.5
-body = { turn = 1.5 }
-parts.head = { turn = 9 }
-parts.arm-left = { turn = 130 }
+body = { turn = 1 }
+parts.head = { turn = -9 }
+parts.arm-left = { turn = 154, move = [-2, -4], scale = [1.05, 1.3] }
 parts.leg-right = { turn = 0 }
+
+[[working.poses]]
+at = 0.625
+parts.head = { turn = -8 }
+parts.arm-left = { turn = 162, move = [-2, -5], scale = [1.05, 1.36] }
 
 [[working.poses]]
 at = 0.75
 body = { turn = 0 }
-parts.head = { turn = 8 }
-parts.arm-left = { turn = 138 }
+parts.head = { turn = -8 }
+parts.arm-left = { turn = 154, move = [-2, -4], scale = [1.05, 1.3] }
+parts.leg-right = { turn = -10 }
+
+[[working.poses]]
+at = 0.875
+parts.head = { turn = -7 }
+parts.arm-left = { turn = 162, move = [-2, -5], scale = [1.05, 1.36] }
 parts.leg-right = { turn = -10 }
 
 [[working.poses]]
 at = 1
-body = { turn = -1.5 }
-parts.head = { turn = 7 }
-parts.arm-left = { turn = 130 }
+body = { turn = -1 }
+parts.head = { turn = -7 }
+parts.arm-left = { turn = 154, move = [-2, -4], scale = [1.05, 1.3] }
 parts.leg-right = { turn = 0 }

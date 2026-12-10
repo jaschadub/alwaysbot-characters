@@ -10,3 +10,7 @@ It holds things together.
   Use it, change it, share it, no credit needed.
 
 Its own moves (in `moves.toml`): `clamp` (snaps its handles shut) and `hop`. Try `/move` in the chat.
+
+While the bot listens, Bindy perks its handles up and out like ears; while it
+speaks the handles clap together on the beat; while it works they squeeze in
+and out by turns and a foot taps.

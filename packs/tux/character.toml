@@ -13,6 +13,7 @@ sit = "legs-forward"
 
 [colors]
 blush = "#ff8fa3"
+accent = "#f5b51f"   # the beak and feet
 
 [face]
 part = "head"
@@ -60,6 +61,7 @@ x = 6
 y = 30
 width = 84
 height = 66
+shadow = true
 
 [[parts]]
 name = "arm-left"
@@ -71,6 +73,7 @@ y = 50
 width = 13
 height = 32
 pivot = [9, 3]
+shadow = true
 
 [[parts]]
 name = "arm-right"
@@ -83,6 +86,7 @@ y = 50
 width = 13
 height = 32
 pivot = [4, 3]
+shadow = true
 
 [[parts]]
 name = "head"
@@ -93,6 +97,7 @@ y = 0
 width = 52
 height = 46
 pivot = [26, 44]
+shadow = true
 
 [[parts]]
 name = "cheek-left"

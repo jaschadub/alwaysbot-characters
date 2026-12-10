@@ -3,106 +3,136 @@
 # working); these looks add the character's body language. Versions of
 # AlwaysBot from before state looks ignore this file.
 
+# Listening: the head tilts away and one paw slides up the side of the head
+# as if cupping an ear; the ears stand up tall. Slow and still.
 [listening]
-seconds = 1.6
+seconds = 1.8
 
 [[listening.poses]]
 at = 0
-body = { turn = -3 }
-parts.head = { turn = -8, move = [1, 0] }
-parts.ear-left = { scale = [1.08, 1.16] }
-parts.ear-right = { scale = [1.08, 1.16] }
-parts.arm-left = { turn = 150, move = [2, -2] }
+parts.head = { turn = 6, move = [1, 2] }
+parts.ear-left = { turn = -8, scale = [1.04, 1.08] }
+parts.ear-right = { turn = 8, scale = [1.04, 1.08] }
+parts.arm-left = { turn = 168, move = [-1, -23], scale = [1.25, 1.35] }
 
 [[listening.poses]]
 at = 0.5
-body = { turn = -3 }
-parts.head = { turn = -11, move = [1, 0] }
-parts.ear-left = { scale = [1.08, 1.22] }
-parts.ear-right = { scale = [1.08, 1.22] }
-parts.arm-left = { turn = 156, move = [2, -2] }
+parts.head = { turn = 8, move = [1, 2] }
+parts.ear-left = { turn = -11, scale = [1.06, 1.12] }
+parts.ear-right = { turn = 11, scale = [1.06, 1.12] }
+parts.arm-left = { turn = 176, move = [-1, -24], scale = [1.25, 1.35] }
 
 [[listening.poses]]
 at = 1
-body = { turn = -3 }
-parts.head = { turn = -8, move = [1, 0] }
-parts.ear-left = { scale = [1.08, 1.16] }
-parts.ear-right = { scale = [1.08, 1.16] }
-parts.arm-left = { turn = 150, move = [2, -2] }
+parts.head = { turn = 6, move = [1, 2] }
+parts.ear-left = { turn = -8, scale = [1.04, 1.08] }
+parts.ear-right = { turn = 8, scale = [1.04, 1.08] }
+parts.arm-left = { turn = 168, move = [-1, -23], scale = [1.25, 1.35] }
 
+# Speaking: an eager little bounce on every beat, both paws flung out to the
+# sides by turns and the ears flapping with it.
 [speaking]
-seconds = 0.6
+seconds = 0.5
 
 [[speaking.poses]]
 at = 0
-parts.head = { turn = 0, move = [0, 0] }
-parts.ear-left = { turn = 0 }
-parts.ear-right = { turn = 0 }
-parts.arm-right = { turn = 0 }
-parts.arm-left = { turn = 0 }
+body = { move = [0, 0], scale = [1.03, 0.97] }
+parts.head = { turn = -2 }
+parts.ear-left = { turn = 10 }
+parts.ear-right = { turn = -10 }
+parts.arm-left = { turn = 75, scale = [1.15, 1.15] }
+parts.arm-right = { turn = -20 }
+
+[[speaking.poses]]
+at = 0.25
+ease = "out"
+body = { move = [0, -3], scale = [0.98, 1.03] }
+parts.head = { turn = 3 }
+parts.ear-left = { turn = -8 }
+parts.ear-right = { turn = 8 }
+parts.arm-left = { turn = 20 }
+parts.arm-right = { turn = -75, scale = [1.15, 1.15] }
 
 [[speaking.poses]]
 at = 0.5
+body = { move = [0, 0], scale = [1.03, 0.97] }
+parts.head = { turn = -2 }
+parts.ear-left = { turn = 10 }
+parts.ear-right = { turn = -10 }
+parts.arm-left = { turn = 75, scale = [1.15, 1.15] }
+parts.arm-right = { turn = -20 }
+
+[[speaking.poses]]
+at = 0.75
 ease = "out"
-body = { move = [0, -1] }
-parts.head = { turn = 3, move = [0, -2] }
-parts.ear-left = { turn = 6 }
-parts.ear-right = { turn = 6 }
-parts.arm-right = { turn = -45 }
-parts.arm-left = { turn = 25 }
+body = { move = [0, -3], scale = [0.98, 1.03] }
+parts.head = { turn = 3 }
+parts.ear-left = { turn = -8 }
+parts.ear-right = { turn = 8 }
+parts.arm-left = { turn = 20 }
+parts.arm-right = { turn = -75, scale = [1.15, 1.15] }
 
 [[speaking.poses]]
 at = 1
-parts.head = { turn = 0, move = [0, 0] }
-parts.ear-left = { turn = 0 }
-parts.ear-right = { turn = 0 }
-parts.arm-right = { turn = 0 }
-parts.arm-left = { turn = 0 }
+body = { move = [0, 0], scale = [1.03, 0.97] }
+parts.head = { turn = -2 }
+parts.ear-left = { turn = 10 }
+parts.ear-right = { turn = -10 }
+parts.arm-left = { turn = 75, scale = [1.15, 1.15] }
+parts.arm-right = { turn = -20 }
 
+# Working: the head tilts the other way, the paws fidget together over the
+# tummy like a gopher turning something over, a foot taps and the ears
+# swivel back and forth.
 [working]
-seconds = 1.2
+seconds = 1.0
 
 [[working.poses]]
 at = 0
 body = { turn = -1.5 }
-parts.head = { turn = 7 }
-parts.ear-left = { turn = 0 }
-parts.ear-right = { turn = 0 }
-parts.arm-right = { turn = -130 }
+parts.head = { turn = -8 }
+parts.ear-left = { turn = 14 }
+parts.ear-right = { turn = 4 }
+parts.arm-left = { turn = -88, move = [6, -6], scale = [1.25, 1.25] }
+parts.arm-right = { turn = 72, move = [-6, -5], scale = [1.25, 1.25] }
 parts.leg-right = { turn = 0 }
 
 [[working.poses]]
 at = 0.25
 body = { turn = 0 }
-parts.head = { turn = 8 }
-parts.ear-left = { turn = -4 }
-parts.ear-right = { turn = -4 }
-parts.arm-right = { turn = -138 }
-parts.leg-right = { turn = -10 }
+parts.head = { turn = -9 }
+parts.ear-left = { turn = 6 }
+parts.ear-right = { turn = -6 }
+parts.arm-left = { turn = -72, move = [6, -5], scale = [1.25, 1.25] }
+parts.arm-right = { turn = 88, move = [-6, -6], scale = [1.25, 1.25] }
+parts.leg-right = { turn = -14, move = [0, -2] }
 
 [[working.poses]]
 at = 0.5
 body = { turn = 1.5 }
-parts.head = { turn = 9 }
-parts.ear-left = { turn = -8 }
-parts.ear-right = { turn = -8 }
-parts.arm-right = { turn = -130 }
+parts.head = { turn = -10 }
+parts.ear-left = { turn = 14 }
+parts.ear-right = { turn = 4 }
+parts.arm-left = { turn = -88, move = [6, -6], scale = [1.25, 1.25] }
+parts.arm-right = { turn = 72, move = [-6, -5], scale = [1.25, 1.25] }
 parts.leg-right = { turn = 0 }
 
 [[working.poses]]
 at = 0.75
 body = { turn = 0 }
-parts.head = { turn = 8 }
-parts.ear-left = { turn = -4 }
-parts.ear-right = { turn = -4 }
-parts.arm-right = { turn = -138 }
-parts.leg-right = { turn = -10 }
+parts.head = { turn = -9 }
+parts.ear-left = { turn = 6 }
+parts.ear-right = { turn = -6 }
+parts.arm-left = { turn = -72, move = [6, -5], scale = [1.25, 1.25] }
+parts.arm-right = { turn = 88, move = [-6, -6], scale = [1.25, 1.25] }
+parts.leg-right = { turn = -14, move = [0, -2] }
 
 [[working.poses]]
 at = 1
 body = { turn = -1.5 }
-parts.head = { turn = 7 }
-parts.ear-left = { turn = 0 }
-parts.ear-right = { turn = 0 }
-parts.arm-right = { turn = -130 }
+parts.head = { turn = -8 }
+parts.ear-left = { turn = 14 }
+parts.ear-right = { turn = 4 }
+parts.arm-left = { turn = -88, move = [6, -6], scale = [1.25, 1.25] }
+parts.arm-right = { turn = 72, move = [-6, -5], scale = [1.25, 1.25] }
 parts.leg-right = { turn = 0 }

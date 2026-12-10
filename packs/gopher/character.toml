@@ -13,6 +13,7 @@ sit = "legs-forward"
 
 [colors]
 blush = "#ff9fb8"
+accent = "#6ad7e5"               # the chat's color: the gopher's own blue
 
 [face]
 part = "head"

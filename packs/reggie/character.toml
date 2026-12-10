@@ -14,6 +14,7 @@ sit = "legs-forward"
 
 [colors]
 blush = "#ef7f6c"
+accent = "#c8402f"               # the chat's color: his flannel red
 
 [face]
 part = "head"
