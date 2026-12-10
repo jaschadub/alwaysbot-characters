@@ -11,6 +11,7 @@ sit = "legs-forward"
 
 [colors]
 blush = "#eeb58e"
+accent = "#efa044"   # the flame's warm orange
 
 [face]
 part = "candle"

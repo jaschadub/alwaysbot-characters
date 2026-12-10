@@ -14,6 +14,7 @@ sit = "legs-forward"
 
 [colors]
 blush = "#f08a7e"
+accent = "#3d4fa3"               # the chat's color: the indigo of the gi
 
 [face]
 part = "head"

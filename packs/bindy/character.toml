@@ -12,6 +12,7 @@ sit = "legs-forward"
 
 [colors]
 blush = "#ff7a8a"
+accent = "#ffbf2e"               # the chat's color: the clip's sunny yellow
 
 [face]
 part = "head"

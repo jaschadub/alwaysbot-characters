@@ -1,97 +1,117 @@
 # How this character shows what the bot is doing. AlwaysBot also draws its
 # own signs beside every character (sound arcs while listening, dots while
-# working); these looks add the character's body language. Versions of
-# AlwaysBot from before state looks ignore this file.
+# working); these looks add the character's body language, at a sloth's
+# pace. Versions of AlwaysBot from before state looks ignore this file.
 
+# Listening: a long, still lean with a claw up beside its head and the tuft
+# standing tall.
 [listening]
-seconds = 1.6
+seconds = 2.4
 
 [[listening.poses]]
 at = 0
-body = { turn = -3 }
-parts.head = { turn = -8, move = [1, 0] }
-parts.tuft = { scale = [1.08, 1.16] }
-parts.arm-left = { turn = 150, move = [2, -2] }
+body = { turn = 2 }
+parts.head = { turn = 7, move = [1, 0] }
+parts.tuft = { turn = 6, scale = [1.1, 1.3] }
+parts.arm-left = { turn = 122, move = [1, -2] }
 
 [[listening.poses]]
 at = 0.5
-body = { turn = -3 }
-parts.head = { turn = -11, move = [1, 0] }
-parts.tuft = { scale = [1.08, 1.22] }
-parts.arm-left = { turn = 156, move = [2, -2] }
+body = { turn = 2 }
+parts.head = { turn = 9, move = [1, 0] }
+parts.tuft = { turn = 6, scale = [1.1, 1.38] }
+parts.arm-left = { turn = 128, move = [1, -2] }
 
 [[listening.poses]]
 at = 1
-body = { turn = -3 }
-parts.head = { turn = -8, move = [1, 0] }
-parts.tuft = { scale = [1.08, 1.16] }
-parts.arm-left = { turn = 150, move = [2, -2] }
+body = { turn = 2 }
+parts.head = { turn = 7, move = [1, 0] }
+parts.tuft = { turn = 6, scale = [1.1, 1.3] }
+parts.arm-left = { turn = 122, move = [1, -2] }
 
+# Speaking: an unhurried beat, the head nodding and the arms taking turns
+# to gesture.
 [speaking]
-seconds = 0.6
+seconds = 0.9
 
 [[speaking.poses]]
 at = 0
 parts.head = { turn = 0, move = [0, 0] }
 parts.tuft = { turn = 0 }
-parts.arm-right = { turn = 0 }
-parts.arm-left = { turn = 0 }
+parts.arm-right = { turn = -10 }
+parts.arm-left = { turn = 10 }
 
 [[speaking.poses]]
-at = 0.5
-ease = "out"
+at = 0.25
 body = { move = [0, -1] }
 parts.head = { turn = 3, move = [0, -2] }
-parts.tuft = { turn = 6 }
-parts.arm-right = { turn = -45 }
-parts.arm-left = { turn = 25 }
+parts.tuft = { turn = 10 }
+parts.arm-right = { turn = -60 }
+parts.arm-left = { turn = 10 }
+
+[[speaking.poses]]
+at = 0.5
+parts.head = { turn = 0, move = [0, 0] }
+parts.tuft = { turn = 0 }
+parts.arm-right = { turn = -10 }
+parts.arm-left = { turn = 10 }
+
+[[speaking.poses]]
+at = 0.75
+body = { move = [0, -1] }
+parts.head = { turn = -3, move = [0, -2] }
+parts.tuft = { turn = -10 }
+parts.arm-right = { turn = -10 }
+parts.arm-left = { turn = 60 }
 
 [[speaking.poses]]
 at = 1
 parts.head = { turn = 0, move = [0, 0] }
 parts.tuft = { turn = 0 }
-parts.arm-right = { turn = 0 }
-parts.arm-left = { turn = 0 }
+parts.arm-right = { turn = -10 }
+parts.arm-left = { turn = 10 }
 
+# Working: head tipped the other way, a claw slowly scratching up at its
+# head, a foot tapping and a gentle rock.
 [working]
-seconds = 1.2
+seconds = 1.8
 
 [[working.poses]]
 at = 0
 body = { turn = -1.5 }
-parts.head = { turn = 7 }
-parts.tuft = { turn = 0 }
-parts.arm-right = { turn = -130 }
+parts.head = { turn = -8 }
+parts.tuft = { turn = -12 }
+parts.arm-right = { turn = -112, move = [-1, -2] }
 parts.leg-right = { turn = 0 }
 
 [[working.poses]]
 at = 0.25
 body = { turn = 0 }
-parts.head = { turn = 8 }
-parts.tuft = { turn = -4 }
-parts.arm-right = { turn = -138 }
-parts.leg-right = { turn = -10 }
+parts.head = { turn = -9 }
+parts.tuft = { turn = -6 }
+parts.arm-right = { turn = -128, move = [-1, -2] }
+parts.leg-right = { turn = -14 }
 
 [[working.poses]]
 at = 0.5
 body = { turn = 1.5 }
-parts.head = { turn = 9 }
-parts.tuft = { turn = -8 }
-parts.arm-right = { turn = -130 }
+parts.head = { turn = -10 }
+parts.tuft = { turn = -12 }
+parts.arm-right = { turn = -112, move = [-1, -2] }
 parts.leg-right = { turn = 0 }
 
 [[working.poses]]
 at = 0.75
 body = { turn = 0 }
-parts.head = { turn = 8 }
-parts.tuft = { turn = -4 }
-parts.arm-right = { turn = -138 }
-parts.leg-right = { turn = -10 }
+parts.head = { turn = -9 }
+parts.tuft = { turn = -6 }
+parts.arm-right = { turn = -128, move = [-1, -2] }
+parts.leg-right = { turn = -14 }
 
 [[working.poses]]
 at = 1
 body = { turn = -1.5 }
-parts.head = { turn = 7 }
-parts.tuft = { turn = 0 }
-parts.arm-right = { turn = -130 }
+parts.head = { turn = -8 }
+parts.tuft = { turn = -12 }
+parts.arm-right = { turn = -112, move = [-1, -2] }
 parts.leg-right = { turn = 0 }

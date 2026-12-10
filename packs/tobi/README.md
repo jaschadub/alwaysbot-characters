@@ -10,6 +10,10 @@ Tobi has four signature moves of its own: `kick` (a rising front kick),
 its kick. It kicks when it gets excited, throws punches when it is angry and
 bows when it is happy, now and then.
 
+While the bot listens, Tobi cocks its head and cups a hand by its ear; while
+it speaks it talks with its hands; while it works it drops into a focused
+low stance, fist pressed across its chest.
+
 Drawn by Jascha Wanger (https://jascha.me). Released under CC0 1.0: no
 rights reserved.
 

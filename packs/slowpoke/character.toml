@@ -12,6 +12,7 @@ sit = "legs-forward"
 
 [colors]
 blush = "#f08c8c"
+accent = "#8b5d3b"   # its fur brown
 
 [face]
 part = "head"

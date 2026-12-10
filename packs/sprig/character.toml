@@ -11,6 +11,7 @@ sit = "legs-forward"
 
 [colors]
 blush = "#f59c7e"
+accent = "#8fbd58"   # its leaf green
 
 [face]
 part = "pot"

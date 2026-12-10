@@ -3,26 +3,28 @@
 # working); these looks add the character's body language. Versions of
 # AlwaysBot from before state looks ignore this file.
 
+# Listening: head cocked, one hand cupped by the ear out to the side of the
+# head where it shows. Slow and still.
 [listening]
-seconds = 1.6
+seconds = 1.8
 
 [[listening.poses]]
 at = 0
-body = { turn = -3 }
-parts.head = { turn = -8, move = [1, 0] }
-parts.arm-left = { turn = 150, move = [2, -2] }
+body = { turn = 1.5 }
+parts.head = { turn = 7, move = [1, 0] }
+parts.arm-left = { turn = 146, move = [-1, -1], scale = [1.05, 1.1] }
 
 [[listening.poses]]
 at = 0.5
-body = { turn = -3 }
-parts.head = { turn = -11, move = [1, 0] }
-parts.arm-left = { turn = 156, move = [2, -2] }
+body = { turn = 1.5 }
+parts.head = { turn = 9, move = [1, 0] }
+parts.arm-left = { turn = 150, move = [-1, -1], scale = [1.05, 1.12] }
 
 [[listening.poses]]
 at = 1
-body = { turn = -3 }
-parts.head = { turn = -8, move = [1, 0] }
-parts.arm-left = { turn = 150, move = [2, -2] }
+body = { turn = 1.5 }
+parts.head = { turn = 7, move = [1, 0] }
+parts.arm-left = { turn = 146, move = [-1, -1], scale = [1.05, 1.1] }
 
 [speaking]
 seconds = 0.6
@@ -47,40 +49,53 @@ parts.head = { turn = 0, move = [0, 0] }
 parts.arm-right = { turn = 0 }
 parts.arm-left = { turn = 0 }
 
+# Working: a focused low stance, feet planted wide, head tipped the other
+# way, the front fist pressed across the chest and tapping as he thinks; the
+# body sways a little.
 [working]
-seconds = 1.2
+seconds = 1.0
 
 [[working.poses]]
 at = 0
-body = { turn = -1.5 }
-parts.head = { turn = 7 }
-parts.arm-right = { turn = -130 }
-parts.leg-right = { turn = 0 }
+body = { turn = -1.5, move = [0, 2] }
+parts.head = { turn = -8 }
+parts.leg-left = { turn = 12 }
+parts.leg-right = { turn = -12 }
+parts.arm-right = { turn = 46 }
+parts.arm-left = { turn = 14 }
 
 [[working.poses]]
 at = 0.25
-body = { turn = 0 }
-parts.head = { turn = 8 }
-parts.arm-right = { turn = -138 }
-parts.leg-right = { turn = -10 }
+body = { turn = 0, move = [0, 2] }
+parts.head = { turn = -9 }
+parts.leg-left = { turn = 12 }
+parts.leg-right = { turn = -12 }
+parts.arm-right = { turn = 58 }
+parts.arm-left = { turn = 14 }
 
 [[working.poses]]
 at = 0.5
-body = { turn = 1.5 }
-parts.head = { turn = 9 }
-parts.arm-right = { turn = -130 }
-parts.leg-right = { turn = 0 }
+body = { turn = 1.5, move = [0, 2] }
+parts.head = { turn = -8 }
+parts.leg-left = { turn = 12 }
+parts.leg-right = { turn = -12 }
+parts.arm-right = { turn = 46 }
+parts.arm-left = { turn = 14 }
 
 [[working.poses]]
 at = 0.75
-body = { turn = 0 }
-parts.head = { turn = 8 }
-parts.arm-right = { turn = -138 }
-parts.leg-right = { turn = -10 }
+body = { turn = 0, move = [0, 2] }
+parts.head = { turn = -9 }
+parts.leg-left = { turn = 12 }
+parts.leg-right = { turn = -12 }
+parts.arm-right = { turn = 58 }
+parts.arm-left = { turn = 14 }
 
 [[working.poses]]
 at = 1
-body = { turn = -1.5 }
-parts.head = { turn = 7 }
-parts.arm-right = { turn = -130 }
-parts.leg-right = { turn = 0 }
+body = { turn = -1.5, move = [0, 2] }
+parts.head = { turn = -8 }
+parts.leg-left = { turn = 12 }
+parts.leg-right = { turn = -12 }
+parts.arm-right = { turn = 46 }
+parts.arm-left = { turn = 14 }

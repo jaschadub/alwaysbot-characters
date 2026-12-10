@@ -8,28 +8,59 @@
 walk_speed = 0.35
 show_off = 0.6
 
-# A long, slow yawn with both arms up.
+# A big, slow yawn and stretch: breathes in, tips its head back, lifts its
+# arms out wide and sways, then settles with a sleepy nod.
 [[moves]]
 name = "yawn"
-seconds = 4.5
+seconds = 5.2
 moods = ["sleepy"]
 
 [[moves.poses]]
-at = 0.35
-body = { scale = [1, 1.04] }
-parts.arm-left = { turn = 150 }
-parts.arm-right = { turn = -150 }
-parts.head = { turn = -8, move = [0, -3] }
-parts.tuft = { turn = -12 }
+at = 0.12
+body = { scale = [1.02, 0.97] }
+parts.head = { move = [0, 1] }
+parts.arm-left = { turn = 12 }
+parts.arm-right = { turn = -12 }
 
 [[moves.poses]]
-at = 0.7
-ease = "linear"
-body = { scale = [1, 1.04] }
-parts.arm-left = { turn = 155 }
-parts.arm-right = { turn = -155 }
-parts.head = { turn = -10, move = [0, -3] }
-parts.tuft = { turn = -15 }
+at = 0.34
+body = { move = [0, -1], scale = [1, 1.03] }
+parts.head = { turn = -3, move = [0, -4], scale = [1.02, 0.96] }
+parts.tuft = { turn = -10 }
+parts.arm-left = { turn = 70, scale = [1, 0.88] }
+parts.arm-right = { turn = -70, scale = [1, 0.88] }
+
+[[moves.poses]]
+at = 0.5
+ease = "out"
+body = { turn = -3, move = [0, -2], scale = [1, 1.05] }
+parts.head = { turn = -6, move = [0, -6], scale = [1.03, 0.95] }
+parts.tuft = { turn = -18 }
+parts.arm-left = { turn = 124, move = [1, -2], scale = [1, 0.92] }
+parts.arm-right = { turn = -116, move = [-1, -2], scale = [1, 0.92] }
+
+[[moves.poses]]
+at = 0.66
+body = { turn = 3, move = [0, -2], scale = [1, 1.05] }
+parts.head = { turn = 2, move = [0, -6], scale = [1.03, 0.95] }
+parts.tuft = { turn = 10 }
+parts.arm-left = { turn = 116, move = [1, -2], scale = [1, 0.92] }
+parts.arm-right = { turn = -124, move = [-1, -2], scale = [1, 0.92] }
+
+[[moves.poses]]
+at = 0.8
+body = { scale = [1, 1.01] }
+parts.head = { move = [0, -1] }
+parts.arm-left = { turn = 40 }
+parts.arm-right = { turn = -40 }
+
+[[moves.poses]]
+at = 0.91
+body = { scale = [1.01, 0.98] }
+parts.head = { turn = 4, move = [0, 2] }
+parts.tuft = { turn = 8 }
+parts.arm-left = { turn = 4 }
+parts.arm-right = { turn = -4 }
 
 # Waves hello, very, very slowly.
 [[moves]]
