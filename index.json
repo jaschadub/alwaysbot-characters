@@ -49,8 +49,7 @@
         "name": "preview.png",
         "bytes": 5684,
         "sha256": "58c4ff51ee056a3a5db30bf0fe65b8093d117a02b52fb2d0e16985da242f0010"
-      },
-      "added": "2026-12-07"
+      }
     },
     {
       "id": "gopher",
@@ -106,8 +105,7 @@
         "name": "preview.png",
         "bytes": 8116,
         "sha256": "1689a5b1bf1ca8f38e7485c495cf374f6e2a83d449cc927e4e1d6b22de01e1f8"
-      },
-      "added": "2026-12-08"
+      }
     },
     {
       "id": "hoot",
@@ -167,8 +165,7 @@
         "name": "preview.png",
         "bytes": 9724,
         "sha256": "2241238c6069deca623e22fe081f0660af9efca4bb6cb63e90086cf031e9cab7"
-      },
-      "added": "2026-12-10"
+      }
     },
     {
       "id": "nori",
@@ -233,8 +230,7 @@
         "name": "preview.png",
         "bytes": 9422,
         "sha256": "ec5b20016918ab7eed7911b6ae1e61e6c0f06dbf8ad83b07b7af3e3ba2f40957"
-      },
-      "added": "2026-12-10"
+      }
     },
     {
       "id": "octo",
@@ -279,8 +275,7 @@
         "name": "preview.png",
         "bytes": 5838,
         "sha256": "57b0e52419210cc48c59badb185cd2cefe1ffe6ac8cf31ab281a399f4d6971e3"
-      },
-      "added": "2026-12-10"
+      }
     },
     {
       "id": "orb",
@@ -330,8 +325,7 @@
         "name": "preview.png",
         "bytes": 10265,
         "sha256": "a8a1f0ff9fa8cbfee406eedc2cd4987452deabfced48209809076131e63fd67b"
-      },
-      "added": "2026-12-09"
+      }
     },
     {
       "id": "reggie",
@@ -396,8 +390,7 @@
         "name": "preview.png",
         "bytes": 13294,
         "sha256": "5eb11d9dde7e7371b37f2dc96558cf53f0576c5466af49f12dd479c65773c204"
-      },
-      "added": "2026-12-08"
+      }
     },
     {
       "id": "slowpoke",
@@ -452,8 +445,7 @@
         "name": "preview.png",
         "bytes": 9986,
         "sha256": "4802937990dcb7558129baccd3ffa9901cb726df120f42771ebc2d4fb73a9d59"
-      },
-      "added": "2026-12-08"
+      }
     },
     {
       "id": "sprig",
@@ -508,8 +500,7 @@
         "name": "preview.png",
         "bytes": 12601,
         "sha256": "56902efc354c20c01f35bafe3d59c7c50f2476cd8ebdbcc3524ec48ecac97ad1"
-      },
-      "added": "2026-12-08"
+      }
     },
     {
       "id": "tinsel",
@@ -569,8 +560,7 @@
         "name": "preview.png",
         "bytes": 22646,
         "sha256": "ce6687f2d02ef442e29fa09dc65ff9c76044fc924e8f01341d0724069b6c873c"
-      },
-      "added": "2026-12-09"
+      }
     },
     {
       "id": "tobi",
@@ -620,8 +610,7 @@
         "name": "preview.png",
         "bytes": 10676,
         "sha256": "281c9c1de9e5738efb8ad9c7164808b52c2c891158461d7783c101c8fc984297"
-      },
-      "added": "2026-12-08"
+      }
     },
     {
       "id": "turing",
@@ -681,8 +670,7 @@
         "name": "preview.png",
         "bytes": 8562,
         "sha256": "8e71916b010c28aaeeba2c7665fce875b70a3a6c502f2d13add48587fe302c17"
-      },
-      "added": "2026-12-10"
+      }
     },
     {
       "id": "tux",
@@ -733,8 +721,7 @@
         "name": "preview.png",
         "bytes": 9428,
         "sha256": "cc0ffaae45e21c5f2ce480c47f86067850fc3c735b96859d97ef0c7838fb1966"
-      },
-      "added": "2026-12-08"
+      }
     },
     {
       "id": "wicklet",
@@ -789,8 +776,7 @@
         "name": "preview.png",
         "bytes": 11044,
         "sha256": "26a2a4376233e532fa3551fe033e39a6e6725d43ad34cdc435ac7e3056739e10"
-      },
-      "added": "2026-12-08"
+      }
     }
   ]
 }
