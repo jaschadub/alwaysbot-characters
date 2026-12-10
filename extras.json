@@ -2,46 +2,60 @@
   "format": 1,
   "packs": {
     "bindy": {
-      "added": "2026-12-07"
+      "added": "2026-12-07",
+      "popularity": 0
     },
     "gopher": {
-      "added": "2026-12-08"
+      "added": "2026-12-08",
+      "popularity": 0
     },
     "hoot": {
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "popularity": 0
     },
     "nori": {
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "popularity": 0
     },
     "octo": {
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "popularity": 0
     },
     "orb": {
-      "added": "2026-12-09"
+      "added": "2026-12-09",
+      "popularity": 0
     },
     "reggie": {
-      "added": "2026-12-08"
+      "added": "2026-12-08",
+      "popularity": 0
     },
     "slowpoke": {
-      "added": "2026-12-08"
+      "added": "2026-12-08",
+      "popularity": 0
     },
     "sprig": {
-      "added": "2026-12-08"
+      "added": "2026-12-08",
+      "popularity": 0
     },
     "tinsel": {
-      "added": "2026-12-09"
+      "added": "2026-12-09",
+      "popularity": 0
     },
     "tobi": {
-      "added": "2026-12-08"
+      "added": "2026-12-08",
+      "popularity": 0
     },
     "turing": {
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "popularity": 0
     },
     "tux": {
-      "added": "2026-12-08"
+      "added": "2026-12-08",
+      "popularity": 0
     },
     "wicklet": {
-      "added": "2026-12-08"
+      "added": "2026-12-08",
+      "popularity": 0
     }
   }
 }
