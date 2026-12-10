@@ -4,6 +4,9 @@ name: Store
 # reads (index.json) and the gallery page. After a merge to main it signs
 # the list with keyless cosign, commits it, and publishes the gallery to
 # GitHub Pages (custom domain set in the repository's Pages settings).
+# Once a day it also counts the thumbs-up votes on each pack's vote issue
+# (see ranking.json and scripts/popularity.py), so the "popular" order
+# stays current; AlwaysBot itself never counts or reports anything.
 
 on:
   pull_request:
@@ -13,6 +16,8 @@ on:
       - "index.json"
       - "index.json.sigstore.json"
   workflow_dispatch:
+  schedule:
+    - cron: "23 4 * * *"
 
 permissions:
   contents: read
@@ -32,6 +37,10 @@ jobs:
     # ubuntu-latest is moving to 26.04, whose image found none of the
     # packages below (2026-12-09); stay on 24.04 until that settles.
     runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      # Reads the vote issues' reaction counts; nothing is written.
+      issues: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -73,6 +82,15 @@ jobs:
           mkdir -p _site
           cp -r site/. _site/
           alwaysbot/target/release/alwaysbot character index packs --out _site
+
+      - name: Count the votes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -I -m unittest discover -s scripts
+          python3 -I scripts/popularity.py --index _site/index.json \
+            --ranking ranking.json --previous index.json \
+            --repo "$GITHUB_REPOSITORY"
 
       - uses: actions/upload-artifact@v4
         with:
