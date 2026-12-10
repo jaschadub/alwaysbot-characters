@@ -76,6 +76,7 @@
   };
 
   var frames = [];
+  var ISSUES = "https://github.com/jaschadub/alwaysbot-characters/issues/";
 
   function draw(frame) {
     var src = frame.page + "?embed=1&" + ACTS[frame.act] + "&theme=" + look();
@@ -132,6 +133,21 @@
         var day = new Date(item.added + "T12:00:00");
         meta.append(" · added " + day.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" }));
       }
+    }
+    // Votes are thumbs-up reactions on the pack's issue on GitHub, counted
+    // once a day by the store's workflow; the link opens that issue.
+    if (!builtIn && Number.isInteger(item.vote_issue) && item.vote_issue > 0) {
+      var votes = Number.isInteger(item.popularity) && item.popularity > 0 ? item.popularity : 0;
+      meta.append(" · ");
+      var vote = document.createElement("a");
+      vote.href = ISSUES + item.vote_issue;
+      vote.rel = "noopener";
+      vote.textContent = votes === 1 ? "1 vote" : votes + " votes";
+      vote.title = "Vote for " + item.name + " with a thumbs-up on GitHub";
+      meta.append(vote);
+    }
+    if (!builtIn && Number.isInteger(item.featured) && item.featured > 0) {
+      meta.append(" · featured");
     }
     if (item.source && /^https:\/\//.test(item.source)) {
       meta.append(" · ");
@@ -199,19 +215,37 @@
       packs.forEach(function (item) {
         var extra = Object.prototype.hasOwnProperty.call(more, item.id) ? more[item.id] : null;
         if (extra && typeof extra.added === "string") item.added = extra.added;
+        // Votes and featured picks also live in extras.json.
+        if (extra) {
+          ["popularity", "featured", "vote_issue"].forEach(function (key) {
+            if (Number.isInteger(extra[key])) item[key] = extra[key];
+          });
+        }
       });
       var cards = {};
       packs.forEach(function (item) {
         cards[item.id] = card(item, false);
       });
       // Newest first by the day each joined the store (packs without one
-      // go last), or A to Z. Cards are moved, not redrawn, so the moving
-      // previews keep going.
+      // go last), popular (the maintainers' featured picks by rank, then
+      // the most votes), or A to Z. Cards are moved, not redrawn, so the
+      // moving previews keep going.
       var byName = function (a, b) { return a.name.localeCompare(b.name); };
+      var rank = function (item) {
+        return Number.isInteger(item.featured) && item.featured > 0 ? item.featured : Infinity;
+      };
+      var votes = function (item) {
+        return Number.isInteger(item.popularity) && item.popularity > 0 ? item.popularity : 0;
+      };
       var orders = {
         name: byName,
         newest: function (a, b) {
           return (b.added || "").localeCompare(a.added || "") || byName(a, b);
+        },
+        popular: function (a, b) {
+          var ra = rank(a), rb = rank(b);
+          if (ra !== rb) return ra < rb ? -1 : 1;
+          return votes(b) - votes(a) || byName(a, b);
         }
       };
       var sort = document.getElementById("community-sort");

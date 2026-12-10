@@ -64,6 +64,40 @@ To change a character that is already here, open a pull request from its
 author, or with their agreement. Every change makes AlwaysBot offer the
 character as an update; nobody's copy changes until they accept it.
 
+## Votes and the "popular" order
+
+The gallery and AlwaysBot's store list can sort by **popular**. The order
+comes only from what GitHub already shows, counted by this repository's
+workflow; AlwaysBot never counts or reports what anyone adds.
+
+- **Votes.** After a character is merged, a maintainer opens one issue for
+  it (for example "Vote for Tux") and adds its number to `ranking.json`
+  under `votes`. A thumbs-up reaction on that issue is a vote; other
+  reactions and comments do not count. The gallery card links to the issue.
+  A character without a vote issue has 0 votes.
+- **Featured.** Maintainers can feature a character by giving it a rank
+  under `featured` in `ranking.json` (1 comes first). Featured characters
+  lead the popular order; the rest follow by votes, then by name.
+- **Counting.** The workflow runs `scripts/popularity.py` on every push to
+  main and once a day. It reads each vote issue's thumbs-up count through
+  GitHub's REST API with the workflow's read-only token, writes
+  `popularity`, `featured` and `vote_issue` into each pack's entry in
+  `extras.json` (never `index.json`, which older AlwaysBots must still
+  read), and signs both files as usual. If GitHub cannot be reached, a
+  character keeps its last count.
+
+```json
+{
+  "votes": { "tux": 12 },
+  "featured": { "tux": 1 }
+}
+```
+
+Only maintainers change `ranking.json`; a pull request that adds a
+character leaves it alone. Every name in it must be a character in
+`packs/`, and two characters cannot share an issue or a rank, so remove a
+character's lines when the character leaves the store.
+
 ## Reporting a problem
 
 If a character in the store breaks these rules, or you think one is

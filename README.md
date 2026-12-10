@@ -55,6 +55,16 @@ cosign verify-blob index.json \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
 ```
 
+## Popular characters
+
+The gallery and AlwaysBot can show the most popular characters first.
+Popularity is the number of thumbs-up reactions on each character's vote
+issue here on GitHub (the gallery card links to it), plus a few
+characters the maintainers feature. The store's workflow counts the votes
+once a day with GitHub's REST API and writes them into `index.json`;
+AlwaysBot only reads the numbers and never counts or reports what you add.
+See [CONTRIBUTING.md](CONTRIBUTING.md#votes-and-the-popular-order).
+
 ## Sending in a character
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). In short: make a pack with the
@@ -70,9 +80,11 @@ an open license.
 |---|---|
 | `packs/<name>/` | One character: `character.toml`, its pictures, an optional `moves.toml` (its own moves), an optional `states.toml` (its looks while listening, speaking and working), a `README.md` and an optional `preview.png`. |
 | `index.json` | The list AlwaysBot reads. Built by the workflow; do not edit it by hand. It only ever holds fields every released AlwaysBot knows, so older versions keep working. |
-| `extras.json` | More about each character (the day it joined the store), read by newer AlwaysBots and the gallery. Built by the workflow too. |
+| `extras.json` | More about each character (the day it joined the store, its votes and featured rank), read by newer AlwaysBots and the gallery. Built by the workflow too. |
+| `ranking.json` | Which issue holds each character's votes, and the featured picks. Maintainers edit it. |
+| `scripts/popularity.py` | Counts the votes into `extras.json` (tests: `python3 -I -m unittest discover -s scripts`). |
 | `site/` | The gallery page, built together with the list. |
-| `.github/workflows/store.yml` | Checks every pack, builds the list and the gallery, signs the list. |
+| `.github/workflows/store.yml` | Checks every pack, builds the list and the gallery, counts the votes, signs the list. Runs on every push and once a day. |
 
 ## License
 
