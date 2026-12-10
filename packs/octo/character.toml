@@ -1,0 +1,146 @@
+# Octo, a tiny coral octopus who toddles about on its tentacles, climbs
+# windows with its suckers and puffs a little cloud of ink when startled.
+# An original character. Its own moves (an ink puff, a tentacle wiggle and
+# a squish) are in moves.toml.
+format = 1
+name = "Octo"
+description = "A tiny coral octopus who toddles on its tentacles and puffs a cloud of ink when startled."
+author = "Jascha Wanger (https://jascha.me)"
+license = "CC0-1.0"
+width = 88
+height = 90
+mirror = true
+sit = "crouch"
+crouch = 6
+
+[colors]
+blush = "#ff9c9c"
+accent = "#ef6f6a"
+
+[face]
+part = "mantle"
+x = 12
+y = 22
+width = 36
+height = 26
+screen = false
+rest_eyes = "#2a1f33"
+eye_shape = "round"
+glint = true
+mouth = "#6e2233"
+
+# Parts are drawn in this order: later parts cover earlier ones. The mantle
+# (the head) is always drawn over the rest, so the ink waits behind it.
+
+[[parts]]
+name = "ink"
+role = "extra"
+image = "ink.svg"
+x = 30
+y = 24
+width = 28
+height = 22
+pivot = [14, 11]
+
+[[parts]]
+name = "arm-left"
+role = "arm"
+side = "left"
+image = "tentacle.svg"
+flip = true
+x = 12
+y = 40
+width = 14
+height = 38
+pivot = [7, 3]
+
+[[parts]]
+name = "arm-right"
+role = "arm"
+side = "right"
+image = "tentacle.svg"
+x = 62
+y = 40
+width = 14
+height = 38
+pivot = [7, 3]
+
+[[parts]]
+name = "leg-left-outer"
+role = "leg"
+side = "left"
+image = "tentacle.svg"
+flip = true
+x = 24
+y = 46
+width = 14
+height = 42
+pivot = [7, 3]
+
+[[parts]]
+name = "leg-left-inner"
+role = "leg"
+side = "left"
+phase = 0.5
+image = "tentacle.svg"
+flip = true
+x = 33
+y = 47
+width = 14
+height = 41
+pivot = [7, 3]
+
+[[parts]]
+name = "leg-right-inner"
+role = "leg"
+side = "right"
+image = "tentacle.svg"
+x = 41
+y = 47
+width = 14
+height = 41
+pivot = [7, 3]
+
+[[parts]]
+name = "leg-right-outer"
+role = "leg"
+side = "right"
+phase = 0.5
+image = "tentacle.svg"
+x = 50
+y = 46
+width = 14
+height = 42
+pivot = [7, 3]
+
+[[parts]]
+name = "mantle"
+role = "head"
+image = "mantle.svg"
+x = 14
+y = 2
+width = 60
+height = 58
+pivot = [30, 54]
+
+[[parts]]
+name = "cheek-left"
+parent = "mantle"
+role = "cheek"
+x = 10
+y = 40
+width = 8
+height = 4
+fill = "blush"
+radius = "50%"
+
+[[parts]]
+name = "cheek-right"
+parent = "mantle"
+role = "cheek"
+x = 42
+y = 40
+width = 8
+height = 4
+fill = "blush"
+radius = "50%"

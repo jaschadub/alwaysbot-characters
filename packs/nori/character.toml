@@ -1,0 +1,159 @@
+# Nori, a little ninja in a plum hood with an orange headband, who sneaks
+# along on soft feet, vanishes in a puff of smoke and keeps a folded paper
+# star in its hand. An original character. Its own moves (a star toss,
+# a vanish and a sneak) are in moves.toml.
+format = 1
+name = "Nori"
+description = "A little ninja in a plum hood who sneaks about, vanishes in a puff of smoke and tosses a paper star."
+author = "Jascha Wanger (https://jascha.me)"
+license = "CC0-1.0"
+width = 80
+height = 108
+mirror = true
+sit = "legs-forward"
+
+[colors]
+blush = "#f08a7e"
+accent = "#e8553e"
+
+[face]
+part = "head"
+x = 12
+y = 19
+width = 30
+height = 22
+screen = false
+rest_eyes = "#2a2433"
+eye_shape = "round"
+glint = true
+mouth = "#7a2f2a"
+
+# Parts are drawn in this order: later parts cover earlier ones. The head
+# and what sits in it are always drawn over the body. The smoke waits
+# small behind the jacket until Nori vanishes.
+
+[[parts]]
+name = "smoke"
+role = "extra"
+image = "smoke.svg"
+x = 25
+y = 52
+width = 30
+height = 26
+pivot = [15, 13]
+
+[[parts]]
+name = "ties"
+role = "tail"
+image = "ties.svg"
+x = 4
+y = 8
+width = 20
+height = 18
+pivot = [17, 15]
+shadow = true
+
+[[parts]]
+name = "arm-left"
+role = "arm"
+side = "left"
+image = "arm.svg"
+flip = true
+x = 15
+y = 52
+width = 12
+height = 28
+pivot = [6, 4]
+shadow = true
+
+[[parts]]
+name = "leg-left"
+role = "leg"
+side = "left"
+image = "leg.svg"
+x = 25
+y = 82
+width = 15
+height = 26
+pivot = [7, 3]
+shadow = true
+
+[[parts]]
+name = "torso"
+role = "torso"
+image = "torso.svg"
+x = 21
+y = 50
+width = 38
+height = 34
+pivot = [19, 30]
+shadow = true
+
+[[parts]]
+name = "leg-right"
+role = "leg"
+side = "right"
+image = "leg.svg"
+x = 40
+y = 82
+width = 15
+height = 26
+pivot = [7, 3]
+shadow = true
+
+[[parts]]
+name = "arm-right"
+role = "arm"
+side = "right"
+image = "arm.svg"
+x = 53
+y = 52
+width = 12
+height = 28
+pivot = [6, 4]
+shadow = true
+
+[[parts]]
+name = "star"
+parent = "arm-right"
+role = "extra"
+image = "star.svg"
+x = 2
+y = 20
+width = 10
+height = 10
+pivot = [5, 5]
+edge = true
+
+[[parts]]
+name = "head"
+role = "head"
+image = "head.svg"
+x = 13
+y = 2
+width = 54
+height = 50
+pivot = [27, 48]
+shadow = true
+
+[[parts]]
+name = "cheek-left"
+parent = "head"
+role = "cheek"
+x = 12
+y = 33
+width = 7
+height = 4
+fill = "blush"
+radius = "50%"
+
+[[parts]]
+name = "cheek-right"
+parent = "head"
+role = "cheek"
+x = 35
+y = 33
+width = 7
+height = 4
+fill = "blush"
+radius = "50%"

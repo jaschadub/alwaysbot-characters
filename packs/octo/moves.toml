@@ -1,0 +1,141 @@
+# Octo's own moves, read by AlwaysBot versions that have moves; older ones
+# load Octo without them.
+
+[traits]
+walk_speed = 0.8
+show_off = 1.5
+
+# Turns are degrees, clockwise for Octo facing right: a tentacle that hangs
+# down swings forward with a negative turn. A part a pose leaves out is at
+# rest there, and every move starts and ends at rest.
+
+# Startled: Octo squashes, hops up and back and a cloud of ink puffs out
+# from behind it, spreads, then shrinks away.
+[[moves]]
+name = "ink"
+seconds = 1.6
+moods = ["surprised"]
+
+[[moves.poses]]
+at = 0.12
+ease = "out"
+body = { move = [0, 3], scale = [1.1, 0.88] }
+
+[[moves.poses]]
+at = 0.28
+ease = "out"
+body = { move = [6, -14] }
+parts.ink = { move = [-32, 10], scale = [2.1, 1.9] }
+parts.leg-left-outer = { turn = 28 }
+parts.leg-left-inner = { turn = 12 }
+parts.leg-right-inner = { turn = -12 }
+parts.leg-right-outer = { turn = -28 }
+parts.arm-left = { turn = 50 }
+parts.arm-right = { turn = -50 }
+
+[[moves.poses]]
+at = 0.6
+ease = "in-out"
+body = { move = [4, -1] }
+parts.ink = { move = [-40, 12], scale = [2.4, 2.2] }
+
+[[moves.poses]]
+at = 0.88
+ease = "in"
+parts.ink = { move = [-42, 14], scale = [0.15, 0.15] }
+
+[[moves.poses]]
+at = 0.92
+ease = "snap"
+parts.ink = { scale = [0.15, 0.15] }
+
+# A happy wiggle: every tentacle waves, one side and then the other.
+[[moves]]
+name = "tentacle-wave"
+seconds = 1.6
+moods = ["happy", "excited"]
+
+[[moves.poses]]
+at = 0.15
+body = { turn = -4 }
+parts.arm-left = { turn = 110 }
+parts.arm-right = { turn = -40 }
+parts.leg-left-outer = { turn = 22 }
+parts.leg-left-inner = { turn = -15 }
+parts.leg-right-inner = { turn = 15 }
+parts.leg-right-outer = { turn = -22 }
+
+[[moves.poses]]
+at = 0.35
+body = { turn = 4 }
+parts.arm-left = { turn = 40 }
+parts.arm-right = { turn = -110 }
+parts.leg-left-outer = { turn = -10 }
+parts.leg-left-inner = { turn = 18 }
+parts.leg-right-inner = { turn = -18 }
+parts.leg-right-outer = { turn = 10 }
+
+[[moves.poses]]
+at = 0.55
+body = { turn = -4 }
+parts.arm-left = { turn = 110 }
+parts.arm-right = { turn = -40 }
+parts.leg-left-outer = { turn = 22 }
+parts.leg-left-inner = { turn = -15 }
+parts.leg-right-inner = { turn = 15 }
+parts.leg-right-outer = { turn = -22 }
+
+[[moves.poses]]
+at = 0.75
+body = { turn = 4 }
+parts.arm-left = { turn = 40 }
+parts.arm-right = { turn = -110 }
+parts.leg-left-outer = { turn = -10 }
+parts.leg-left-inner = { turn = 18 }
+parts.leg-right-inner = { turn = -18 }
+parts.leg-right-outer = { turn = 10 }
+
+# A squish: Octo flattens out with its tentacles splayed, then springs up
+# tall and lands.
+[[moves]]
+name = "squish"
+seconds = 1.4
+
+[[moves.poses]]
+at = 0.3
+ease = "out"
+body = { move = [0, 7] }
+parts.mantle = { scale = [1.14, 0.84] }
+parts.leg-left-outer = { turn = 62 }
+parts.leg-left-inner = { turn = 30 }
+parts.leg-right-inner = { turn = -30 }
+parts.leg-right-outer = { turn = -62 }
+parts.arm-left = { turn = 80 }
+parts.arm-right = { turn = -80 }
+
+[[moves.poses]]
+at = 0.45
+ease = "linear"
+body = { move = [0, 7] }
+parts.mantle = { scale = [1.14, 0.84] }
+parts.leg-left-outer = { turn = 62 }
+parts.leg-left-inner = { turn = 30 }
+parts.leg-right-inner = { turn = -30 }
+parts.leg-right-outer = { turn = -62 }
+parts.arm-left = { turn = 80 }
+parts.arm-right = { turn = -80 }
+
+[[moves.poses]]
+at = 0.65
+ease = "out"
+body = { move = [0, -24] }
+parts.mantle = { scale = [0.9, 1.12] }
+parts.leg-left-outer = { turn = -6 }
+parts.leg-right-outer = { turn = 6 }
+parts.arm-left = { turn = -8 }
+parts.arm-right = { turn = 8 }
+
+[[moves.poses]]
+at = 0.86
+ease = "in"
+body = { move = [0, 2], scale = [1.08, 0.92] }

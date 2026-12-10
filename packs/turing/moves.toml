@@ -1,0 +1,233 @@
+# Turing's own moves, read by AlwaysBot versions that have moves; older ones
+# load Turing without them.
+
+[traits]
+walk_speed = 1.1
+show_off = 1.2
+
+# Turns are degrees, clockwise for Turing facing right: a leg or arm that
+# hangs down swings forward with a negative turn. A part a pose leaves out is
+# at rest there, and every move starts and ends at rest. The tape and the
+# rotor wait behind the head and come out to his hands.
+
+# Reads a strip of machine tape: he holds it up in front of him and steps it
+# along one cell at a time, nodding at each mark, then a pleased little hop.
+[[moves]]
+name = "tape"
+seconds = 2.4
+moods = ["happy"]
+
+[[moves.poses]]
+at = 0.12
+ease = "out"
+parts.tape = { move = [3, 39] }
+parts.arm-left = { turn = -29, scale = [1, 0.95] }
+parts.arm-right = { turn = 11, scale = [1, 0.95] }
+parts.head = { turn = 4 }
+
+[[moves.poses]]
+at = 0.22
+parts.tape = { move = [3, 39] }
+parts.arm-left = { turn = -29, scale = [1, 0.95] }
+parts.arm-right = { turn = 11, scale = [1, 0.95] }
+parts.head = { turn = 4 }
+
+[[moves.poses]]
+at = 0.28
+ease = "out"
+parts.tape = { move = [0, 39] }
+parts.arm-left = { turn = -20, scale = [1, 0.95] }
+parts.arm-right = { turn = 20, scale = [1, 0.95] }
+parts.head = { turn = 7, move = [0, 1] }
+
+[[moves.poses]]
+at = 0.38
+parts.tape = { move = [0, 39] }
+parts.arm-left = { turn = -20, scale = [1, 0.95] }
+parts.arm-right = { turn = 20, scale = [1, 0.95] }
+parts.head = { turn = 4 }
+
+[[moves.poses]]
+at = 0.44
+ease = "out"
+parts.tape = { move = [-3, 39] }
+parts.arm-left = { turn = -11, scale = [1, 0.95] }
+parts.arm-right = { turn = 29, scale = [1, 0.95] }
+parts.head = { turn = 7, move = [0, 1] }
+
+[[moves.poses]]
+at = 0.54
+parts.tape = { move = [-3, 39] }
+parts.arm-left = { turn = -11, scale = [1, 0.95] }
+parts.arm-right = { turn = 29, scale = [1, 0.95] }
+parts.head = { turn = 4 }
+
+[[moves.poses]]
+at = 0.6
+ease = "out"
+parts.tape = { move = [0, 39] }
+parts.arm-left = { turn = -20, scale = [1, 0.95] }
+parts.arm-right = { turn = 20, scale = [1, 0.95] }
+parts.head = { turn = 7, move = [0, 1] }
+
+[[moves.poses]]
+at = 0.68
+parts.tape = { move = [0, 39] }
+parts.arm-left = { turn = -20, scale = [1, 0.95] }
+parts.arm-right = { turn = 20, scale = [1, 0.95] }
+parts.head = { turn = 4 }
+
+[[moves.poses]]
+at = 0.76
+ease = "out"
+body = { move = [0, -4] }
+parts.tape = { move = [0, 35] }
+parts.arm-left = { turn = -28, scale = [1, 0.8] }
+parts.arm-right = { turn = 28, scale = [1, 0.8] }
+parts.head = { turn = -4 }
+
+[[moves.poses]]
+at = 0.86
+ease = "in"
+parts.tape = { move = [0, 35] }
+parts.arm-left = { turn = -28, scale = [1, 0.8] }
+parts.arm-right = { turn = 28, scale = [1, 0.8] }
+parts.head = { turn = -2 }
+
+# Turns a little cipher rotor: he holds it up by his head and clicks it
+# round a notch at a time, then gives a happy hop when it lines up.
+[[moves]]
+name = "cipher"
+seconds = 1.6
+moods = ["confused"]
+
+[[moves.poses]]
+at = 0.15
+ease = "out"
+parts.arm-right = { turn = -152 }
+parts.rotor = { move = [31, 0] }
+parts.head = { turn = 6 }
+
+[[moves.poses]]
+at = 0.27
+ease = "out"
+parts.arm-right = { turn = -152 }
+parts.rotor = { move = [31, 0], turn = 90 }
+parts.head = { turn = 8 }
+
+[[moves.poses]]
+at = 0.37
+parts.arm-right = { turn = -152 }
+parts.rotor = { move = [31, 0], turn = 90 }
+parts.head = { turn = 6 }
+
+[[moves.poses]]
+at = 0.47
+ease = "out"
+parts.arm-right = { turn = -152 }
+parts.rotor = { move = [31, 0], turn = 180 }
+parts.head = { turn = 8 }
+
+[[moves.poses]]
+at = 0.57
+parts.arm-right = { turn = -152 }
+parts.rotor = { move = [31, 0], turn = 180 }
+parts.head = { turn = 6 }
+
+[[moves.poses]]
+at = 0.67
+ease = "out"
+parts.arm-right = { turn = -152 }
+parts.rotor = { move = [31, 0], turn = 270 }
+parts.head = { turn = 8 }
+
+[[moves.poses]]
+at = 0.76
+ease = "out"
+body = { move = [0, -4] }
+parts.arm-right = { turn = -152 }
+parts.rotor = { move = [31, 0], turn = 360 }
+parts.arm-left = { turn = 40 }
+parts.head = { turn = -5 }
+
+[[moves.poses]]
+at = 0.84
+ease = "snap"
+parts.arm-right = { turn = -152 }
+parts.rotor = { move = [31, 0] }
+parts.head = { turn = -3 }
+
+# A jog in place, as the marathon runner he was: knees up, arms pumping.
+[[moves]]
+name = "run"
+seconds = 1.6
+moods = ["excited"]
+
+[[moves.poses]]
+at = 0.1
+ease = "out"
+body = { move = [0, -3], turn = 3 }
+parts.leg-left = { turn = -32 }
+parts.leg-right = { turn = 12 }
+parts.arm-left = { turn = 40 }
+parts.arm-right = { turn = -48 }
+
+[[moves.poses]]
+at = 0.2
+ease = "in"
+body = { move = [0, 1], turn = 3 }
+parts.leg-left = { turn = -4 }
+parts.leg-right = { turn = 0 }
+
+[[moves.poses]]
+at = 0.3
+ease = "out"
+body = { move = [0, -3], turn = 3 }
+parts.leg-left = { turn = 12 }
+parts.leg-right = { turn = -32 }
+parts.arm-left = { turn = -22, scale = [1, 0.9] }
+parts.arm-right = { turn = 20 }
+
+[[moves.poses]]
+at = 0.4
+ease = "in"
+body = { move = [0, 1], turn = 3 }
+parts.leg-right = { turn = -4 }
+
+[[moves.poses]]
+at = 0.5
+ease = "out"
+body = { move = [0, -3], turn = 3 }
+parts.leg-left = { turn = -32 }
+parts.leg-right = { turn = 12 }
+parts.arm-left = { turn = 40 }
+parts.arm-right = { turn = -48 }
+
+[[moves.poses]]
+at = 0.6
+ease = "in"
+body = { move = [0, 1], turn = 3 }
+parts.leg-left = { turn = -4 }
+
+[[moves.poses]]
+at = 0.7
+ease = "out"
+body = { move = [0, -3], turn = 3 }
+parts.leg-left = { turn = 12 }
+parts.leg-right = { turn = -32 }
+parts.arm-left = { turn = -22, scale = [1, 0.9] }
+parts.arm-right = { turn = 20 }
+
+[[moves.poses]]
+at = 0.8
+ease = "in"
+body = { move = [0, 1], turn = 3 }
+parts.leg-right = { turn = -4 }
+
+[[moves.poses]]
+at = 0.9
+ease = "out"
+body = { move = [0, -2], turn = 1 }
+parts.leg-left = { turn = -16 }
+parts.arm-left = { turn = 20 }
+parts.arm-right = { turn = -24 }
