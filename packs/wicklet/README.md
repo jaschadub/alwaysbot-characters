@@ -22,3 +22,7 @@ To use Wicklet, copy this folder into the directory printed by
 `alwaysbot character folder`, then run `alwaysbot character use wicklet`.
 
 License: https://creativecommons.org/publicdomain/zero/1.0/
+
+Its own moves (in `moves.toml`): `brave-face` (stands tall as its flame grows big
+and steady), `knee-wobble` (knees knock while the flame stays still) and
+`flicker` (the flame dances, then settles). Try `/move` in the chat.

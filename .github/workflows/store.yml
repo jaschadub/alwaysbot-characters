@@ -1,7 +1,8 @@
 name: Store
 
 # Checks every pack with AlwaysBot's own checks, builds the list AlwaysBot
-# reads (index.json) and the gallery page. After a merge to main it signs
+# reads (index.json, plus extras.json for newer versions) and the gallery
+# page. After a merge to main it signs
 # the list with keyless cosign, commits it, and publishes the gallery to
 # GitHub Pages (custom domain set in the repository's Pages settings).
 # Once a day it also counts the thumbs-up votes on each pack's vote issue
@@ -15,6 +16,8 @@ on:
     paths-ignore:
       - "index.json"
       - "index.json.sigstore.json"
+      - "extras.json"
+      - "extras.json.sigstore.json"
   workflow_dispatch:
   schedule:
     - cron: "23 4 * * *"
@@ -52,8 +55,8 @@ jobs:
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
         run: |
-          if git diff --name-only "$BASE" HEAD | grep -E '^index\.json'; then
-            echo "index.json is built after the merge; leave it out of the pull request."
+          if git diff --name-only "$BASE" HEAD | grep -E '^(index|extras)\.json'; then
+            echo "index.json and extras.json are built after the merge; leave them out of the pull request."
             exit 1
           fi
 
@@ -89,13 +92,15 @@ jobs:
         run: |
           python3 -I -m unittest discover -s scripts
           python3 -I scripts/popularity.py --index _site/index.json \
-            --ranking ranking.json --previous index.json \
-            --repo "$GITHUB_REPOSITORY"
+            --extras _site/extras.json --ranking ranking.json \
+            --previous extras.json --repo "$GITHUB_REPOSITORY"
 
       - uses: actions/upload-artifact@v4
         with:
           name: index
-          path: _site/index.json
+          path: |
+            _site/index.json
+            _site/extras.json
           if-no-files-found: error
 
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
@@ -141,19 +146,28 @@ jobs:
             exit 0
           fi
           echo "current=true" >> "$GITHUB_OUTPUT"
-          if cmp -s built/index.json index.json && [ -f index.json.sigstore.json ]; then
+          changed=false
+          for file in index.json extras.json; do
+            # An AlwaysBot from before extras.json builds only the index.
+            [ -f "built/$file" ] || continue
+            if cmp -s "built/$file" "$file" && [ -f "$file.sigstore.json" ]; then
+              continue
+            fi
+            changed=true
+            cp "built/$file" "$file"
+            cosign sign-blob --yes --bundle "$file.sigstore.json" "$file"
+            cosign verify-blob "$file" \
+              --bundle "$file.sigstore.json" \
+              --certificate-identity "$IDENTITY" \
+              --certificate-oidc-issuer https://token.actions.githubusercontent.com
+          done
+          if [ "$changed" = false ]; then
             echo "The list is unchanged."
             exit 0
           fi
-          cp built/index.json index.json
-          cosign sign-blob --yes --bundle index.json.sigstore.json index.json
-          cosign verify-blob index.json \
-            --bundle index.json.sigstore.json \
-            --certificate-identity "$IDENTITY" \
-            --certificate-oidc-issuer https://token.actions.githubusercontent.com
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.json index.json.sigstore.json
+          git add index.json index.json.sigstore.json extras.json extras.json.sigstore.json
           git commit -m "Update the character list"
           if ! git push; then
             if superseded; then

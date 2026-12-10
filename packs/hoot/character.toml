@@ -1,0 +1,164 @@
+# Professor Hoot, a small brown owl in round glasses and a teal bow tie who
+# swivels its head all the way round, dozes off now and then and hoots
+# with its chest puffed out. An original character. Its own moves (the
+# swivel, a nap and a proud hoot) are in moves.toml.
+format = 1
+name = "Professor Hoot"
+description = "A bookish little owl in round glasses who swivels its head all the way round, naps through the day and hoots with pride."
+author = "Jascha Wanger (https://jascha.me)"
+license = "CC0-1.0"
+width = 84
+height = 100
+mirror = true
+sit = "legs-forward"
+
+[colors]
+blush = "#f2a08a"
+accent = "#c9772f"
+
+[face]
+part = "head"
+x = 8
+y = 11
+width = 44
+height = 32
+screen = false
+rest_eyes = "#2a1d17"
+eye_shape = "round"
+glint = true
+mouth = "#b85d1c"
+
+# Parts are drawn in this order: later parts cover earlier ones. The head
+# and what sits in it are always drawn over the body.
+
+[[parts]]
+name = "leg-left"
+role = "leg"
+side = "left"
+image = "leg.svg"
+flip = true
+x = 28
+y = 84
+width = 14
+height = 16
+pivot = [7, 2]
+shadow = true
+
+[[parts]]
+name = "leg-right"
+role = "leg"
+side = "right"
+image = "leg.svg"
+x = 42
+y = 84
+width = 14
+height = 16
+pivot = [7, 2]
+shadow = true
+
+[[parts]]
+name = "torso"
+role = "torso"
+image = "torso.svg"
+x = 20
+y = 44
+width = 44
+height = 46
+pivot = [22, 44]
+shadow = true
+
+[[parts]]
+name = "arm-left"
+role = "arm"
+side = "left"
+image = "wing.svg"
+flip = true
+x = 14
+y = 55
+width = 14
+height = 32
+pivot = [8, 3]
+shadow = true
+
+[[parts]]
+name = "arm-right"
+role = "arm"
+side = "right"
+image = "wing.svg"
+x = 56
+y = 55
+width = 14
+height = 32
+pivot = [6, 3]
+shadow = true
+
+[[parts]]
+name = "head"
+role = "head"
+image = "head.svg"
+x = 12
+y = 7
+width = 60
+height = 52
+pivot = [30, 50]
+shadow = true
+
+[[parts]]
+name = "ear-left"
+parent = "head"
+role = "ear"
+side = "left"
+image = "tuft.svg"
+flip = true
+x = 6
+y = -5
+width = 12
+height = 16
+pivot = [9, 15]
+
+[[parts]]
+name = "ear-right"
+parent = "head"
+role = "ear"
+side = "right"
+image = "tuft.svg"
+x = 42
+y = -5
+width = 12
+height = 16
+pivot = [3, 15]
+
+# The glasses sit over the eyes AlwaysBot draws: two rings with clear
+# centers, so the eyes and every mood show through.
+[[parts]]
+name = "glasses"
+parent = "head"
+role = "extra"
+image = "glasses.svg"
+x = 10
+y = 16.5
+width = 40
+height = 18
+pivot = [20, 9]
+
+[[parts]]
+name = "cheek-left"
+parent = "head"
+role = "cheek"
+x = 8
+y = 35
+width = 8
+height = 4
+fill = "blush"
+radius = "50%"
+
+[[parts]]
+name = "cheek-right"
+parent = "head"
+role = "cheek"
+x = 44
+y = 35
+width = 8
+height = 4
+fill = "blush"
+radius = "50%"

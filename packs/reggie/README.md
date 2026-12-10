@@ -11,6 +11,10 @@ one with `/move spill` in the chat, or just ask Reggie to spill his beer. He
 spills it now and then on his own too, and when he is surprised. He walks a
 little slower than most.
 
+While the bot listens, Reggie cocks his head and cups a hand by his ear;
+while it speaks he talks with his beer, pointing the can on every beat; while
+it works he scratches his head up under his cap.
+
 Drawn by Jascha Wanger (https://jascha.me). Released under CC0 1.0: no
 rights reserved.
 

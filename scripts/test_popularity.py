@@ -76,15 +76,16 @@ class Counting(unittest.TestCase):
 
         logged = []
         found = popularity.rank(
-            index("bee", "orb", "tux", "zed"),
+            ["bee", "orb", "tux", "zed"],
+            {"format": 1, "packs": {"tux": {"added": "2026-12-01", "popularity": 99}}},
             {"tux": 3, "orb": 4, "zed": 9},
             {"bee": 2, "orb": 1},
             fetch,
             {"zed": 5, "tux": 1},
             log=logged.append,
         )
-        by_id = {entry["id"]: entry for entry in found["packs"]}
-        self.assertEqual(by_id["tux"], {"id": "tux", "name": "Tux", "revision": "x", "popularity": 12, "vote_issue": 3})
+        by_id = found["packs"]
+        self.assertEqual(by_id["tux"], {"added": "2026-12-01", "popularity": 12, "vote_issue": 3})
         self.assertEqual(by_id["bee"]["popularity"], 0)
         self.assertEqual(by_id["bee"]["featured"], 2)
         self.assertNotIn("vote_issue", by_id["bee"])
@@ -95,7 +96,7 @@ class Counting(unittest.TestCase):
         self.assertIn("zed", logged[0])
 
     def test_previous_counts_are_read_carefully(self):
-        text = json.dumps({"packs": [{"id": "a", "popularity": 4}, {"id": "b"}, "odd"]})
+        text = json.dumps({"packs": {"a": {"popularity": 4}, "b": {}, "c": "odd", "d": {"popularity": True}}})
         self.assertEqual(popularity.previous_counts(text), {"a": 4})
         self.assertEqual(popularity.previous_counts("garbage"), {})
         self.assertEqual(popularity.previous_counts("[]"), {})
@@ -108,34 +109,39 @@ class CommandLine(unittest.TestCase):
             [sys.executable, "-I", script, *args], cwd=folder, capture_output=True, text=True
         )
 
-    def test_offline_keeps_old_counts_and_writes_the_store_format(self):
+    def test_offline_keeps_old_counts_and_writes_only_extras(self):
         with tempfile.TemporaryDirectory() as folder:
             built = index("orb", "tux")
             built["packs"][0]["description"] = "Glühend"
             with open(os.path.join(folder, "index.json"), "w") as file:
                 json.dump(built, file)
+            with open(os.path.join(folder, "extras.json"), "w") as file:
+                json.dump({"format": 1, "packs": {"orb": {"added": "2026-12-02"}}}, file)
             with open(os.path.join(folder, "old.json"), "w") as file:
-                json.dump({"packs": [{"id": "tux", "popularity": 7}]}, file)
+                json.dump({"packs": {"tux": {"popularity": 7}}}, file)
             with open(os.path.join(folder, "ranking.json"), "w") as file:
                 json.dump({"votes": {"tux": 2}, "featured": {"orb": 1}}, file)
             done = self.run_script(
-                folder, "--offline", "--index", "index.json", "--ranking", "ranking.json",
-                "--previous", "old.json",
+                folder, "--offline", "--index", "index.json", "--extras", "extras.json",
+                "--ranking", "ranking.json", "--previous", "old.json",
             )
             self.assertEqual(done.returncode, 0, done.stderr)
             with open(os.path.join(folder, "index.json"), encoding="utf-8") as file:
+                self.assertEqual(json.load(file), built, "index.json is never changed")
+            with open(os.path.join(folder, "extras.json"), encoding="utf-8") as file:
                 text = file.read()
-            self.assertIn("Glühend", text)
             self.assertTrue(text.endswith("}\n"))
             packs = json.loads(text)["packs"]
-            self.assertEqual(packs[0]["featured"], 1)
-            self.assertEqual(packs[0]["popularity"], 0)
-            self.assertEqual(packs[1]["popularity"], 7)
+            self.assertEqual(packs["orb"]["added"], "2026-12-02")
+            self.assertEqual(packs["orb"]["featured"], 1)
+            self.assertEqual(packs["orb"]["popularity"], 0)
+            self.assertEqual(packs["tux"]["popularity"], 7)
 
             with open(os.path.join(folder, "ranking.json"), "w") as file:
                 json.dump({"votes": {"gone": 2}}, file)
             done = self.run_script(
-                folder, "--offline", "--index", "index.json", "--ranking", "ranking.json"
+                folder, "--offline", "--index", "index.json", "--extras", "extras.json",
+                "--ranking", "ranking.json",
             )
             self.assertEqual(done.returncode, 1)
             self.assertIn("gone", done.stderr)

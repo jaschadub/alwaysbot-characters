@@ -3,87 +3,97 @@
 # working); these looks add the character's body language. Versions of
 # AlwaysBot from before state looks ignore this file.
 
+# Listening: both handles swing up and out like perked ears, standing a
+# little taller, and the clip tilts its head toward you. Slow and still.
 [listening]
-seconds = 1.6
+seconds = 1.8
 
 [[listening.poses]]
 at = 0
-body = { turn = -3 }
-parts.head = { turn = -8, move = [1, 0] }
-parts.handle-left = { turn = -14 }
-parts.handle-right = { turn = -10 }
+parts.head = { turn = -7, move = [1, 0] }
+parts.handle-left = { turn = -28, scale = [1, 1.1] }
+parts.handle-right = { turn = 28, scale = [1, 1.1] }
 
 [[listening.poses]]
 at = 0.5
-body = { turn = -3 }
-parts.head = { turn = -11, move = [1, 0] }
-parts.handle-left = { turn = -20 }
-parts.handle-right = { turn = -10 }
+parts.head = { turn = -9, move = [1, 0] }
+parts.handle-left = { turn = -34, scale = [1, 1.14] }
+parts.handle-right = { turn = 34, scale = [1, 1.14] }
 
 [[listening.poses]]
 at = 1
-body = { turn = -3 }
-parts.head = { turn = -8, move = [1, 0] }
-parts.handle-left = { turn = -14 }
-parts.handle-right = { turn = -10 }
+parts.head = { turn = -7, move = [1, 0] }
+parts.handle-left = { turn = -28, scale = [1, 1.1] }
+parts.handle-right = { turn = 28, scale = [1, 1.1] }
 
+# Speaking: the handles clap together and spring open on every beat while
+# the clip bobs, like someone talking with their hands.
 [speaking]
-seconds = 0.6
+seconds = 0.5
 
 [[speaking.poses]]
 at = 0
+body = { move = [0, 0] }
 parts.head = { turn = 0, move = [0, 0] }
-parts.handle-right = { turn = 0 }
-parts.handle-left = { turn = 0 }
+parts.handle-left = { turn = -14 }
+parts.handle-right = { turn = 14 }
 
 [[speaking.poses]]
-at = 0.5
-ease = "out"
-body = { move = [0, -1] }
-parts.head = { turn = 3, move = [0, -2] }
-parts.handle-right = { turn = 14 }
-parts.handle-left = { turn = -10 }
+at = 0.45
+ease = "in"
+body = { move = [0, -2], scale = [0.98, 1.03] }
+parts.head = { turn = 2, move = [0, -1] }
+parts.handle-left = { turn = 30 }
+parts.handle-right = { turn = -30 }
 
 [[speaking.poses]]
 at = 1
+body = { move = [0, 0] }
 parts.head = { turn = 0, move = [0, 0] }
-parts.handle-right = { turn = 0 }
-parts.handle-left = { turn = 0 }
+parts.handle-left = { turn = -14 }
+parts.handle-right = { turn = 14 }
 
+# Working: the head tilts the other way, the handles squeeze in and out by
+# turns as if worrying at a problem, and a foot taps.
 [working]
-seconds = 1.2
+seconds = 1.0
 
 [[working.poses]]
 at = 0
-body = { turn = -1.5 }
+body = { turn = 1.5 }
 parts.head = { turn = 7 }
-parts.handle-right = { turn = 0 }
-parts.handle-left = { turn = 20 }
+parts.handle-left = { turn = 16 }
+parts.handle-right = { turn = 4 }
+parts.leg-left = { turn = 0 }
 
 [[working.poses]]
 at = 0.25
 body = { turn = 0 }
 parts.head = { turn = 8 }
-parts.handle-right = { turn = -20 }
-parts.handle-left = { turn = 0 }
+parts.handle-left = { turn = 4 }
+parts.handle-right = { turn = -16 }
+parts.leg-left = { turn = 14, move = [0, -2] }
 
 [[working.poses]]
 at = 0.5
-body = { turn = 1.5 }
+body = { turn = -1.5 }
 parts.head = { turn = 9 }
-parts.handle-right = { turn = 0 }
-parts.handle-left = { turn = 20 }
+parts.handle-left = { turn = 16 }
+parts.handle-right = { turn = 4 }
+parts.leg-left = { turn = 0 }
 
 [[working.poses]]
 at = 0.75
 body = { turn = 0 }
 parts.head = { turn = 8 }
-parts.handle-right = { turn = -20 }
-parts.handle-left = { turn = 0 }
+parts.handle-left = { turn = 4 }
+parts.handle-right = { turn = -16 }
+parts.leg-left = { turn = 14, move = [0, -2] }
 
 [[working.poses]]
 at = 1
-body = { turn = -1.5 }
+body = { turn = 1.5 }
 parts.head = { turn = 7 }
-parts.handle-right = { turn = 0 }
-parts.handle-left = { turn = 20 }
+parts.handle-left = { turn = 16 }
+parts.handle-right = { turn = 4 }
+parts.leg-left = { turn = 0 }

@@ -54,7 +54,7 @@ request that adds one folder under `packs/`.
    A `preview.png` (the preview page's stage, standing still) is welcome; it
    shows in the app's store list.
 4. Open a pull request that adds only `packs/<name>/`. Do not edit
-   `index.json`; the workflow builds it after the merge.
+   `index.json` or `extras.json`; the workflow builds them after the merge.
 
 The workflow runs the same checks AlwaysBot runs when it adds a character,
 plus the store's own: license, stray files, name. A maintainer then looks at
@@ -82,7 +82,8 @@ workflow; AlwaysBot never counts or reports what anyone adds.
   main and once a day. It reads each vote issue's thumbs-up count through
   GitHub's REST API with the workflow's read-only token, writes
   `popularity`, `featured` and `vote_issue` into each pack's entry in
-  `index.json`, and signs the list as usual. If GitHub cannot be reached, a
+  `extras.json` (never `index.json`, which older AlwaysBots must still
+  read), and signs both files as usual. If GitHub cannot be reached, a
   character keeps its last count.
 
 ```json

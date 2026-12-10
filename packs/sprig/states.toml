@@ -1,35 +1,42 @@
 # How this character shows what the bot is doing. AlwaysBot also draws its
 # own signs beside every character (sound arcs while listening, dots while
-# working); these looks add the character's body language. Versions of
-# AlwaysBot from before state looks ignore this file.
+# working); these looks add the character's body language, and the leaves
+# do most of it. Versions of AlwaysBot from before state looks ignore this
+# file.
 
+# Listening: leaves perk up high and open wide, the pot tilts in and a vine
+# goes up beside it. Calm and still.
 [listening]
-seconds = 1.6
+seconds = 1.8
 
 [[listening.poses]]
 at = 0
-body = { turn = -3 }
-parts.pot = { turn = -8, move = [1, 0] }
-parts.leaf-left = { scale = [1.08, 1.16] }
-parts.leaf-right = { scale = [1.08, 1.16] }
-parts.vine-left = { turn = 150, move = [2, -2] }
+body = { turn = -2 }
+parts.pot = { turn = -6, move = [-1, 0] }
+parts.stem = { move = [0, -1], scale = [1, 1.1] }
+parts.leaf-left = { turn = -14, move = [0, -1], scale = [1.1, 1.18] }
+parts.leaf-right = { turn = 14, move = [0, -1], scale = [1.1, 1.18] }
+parts.vine-right = { turn = -145, move = [-2, -1] }
 
 [[listening.poses]]
 at = 0.5
-body = { turn = -3 }
-parts.pot = { turn = -11, move = [1, 0] }
-parts.leaf-left = { scale = [1.08, 1.22] }
-parts.leaf-right = { scale = [1.08, 1.22] }
-parts.vine-left = { turn = 156, move = [2, -2] }
+body = { turn = -2 }
+parts.pot = { turn = -7, move = [-1, 0] }
+parts.stem = { move = [0, -1], scale = [1, 1.1] }
+parts.leaf-left = { turn = -17, move = [0, -1], scale = [1.1, 1.22] }
+parts.leaf-right = { turn = 17, move = [0, -1], scale = [1.1, 1.22] }
+parts.vine-right = { turn = -150, move = [-2, -1] }
 
 [[listening.poses]]
 at = 1
-body = { turn = -3 }
-parts.pot = { turn = -8, move = [1, 0] }
-parts.leaf-left = { scale = [1.08, 1.16] }
-parts.leaf-right = { scale = [1.08, 1.16] }
-parts.vine-left = { turn = 150, move = [2, -2] }
+body = { turn = -2 }
+parts.pot = { turn = -6, move = [-1, 0] }
+parts.stem = { move = [0, -1], scale = [1, 1.1] }
+parts.leaf-left = { turn = -14, move = [0, -1], scale = [1.1, 1.18] }
+parts.leaf-right = { turn = 14, move = [0, -1], scale = [1.1, 1.18] }
+parts.vine-right = { turn = -145, move = [-2, -1] }
 
+# Speaking: the leaves flutter on every beat while the vines gesture.
 [speaking]
 seconds = 0.6
 
@@ -38,71 +45,86 @@ at = 0
 parts.pot = { turn = 0, move = [0, 0] }
 parts.leaf-left = { turn = 0 }
 parts.leaf-right = { turn = 0 }
-parts.vine-right = { turn = 0 }
-parts.vine-left = { turn = 0 }
+parts.vine-right = { turn = -15 }
+parts.vine-left = { turn = 15 }
 
 [[speaking.poses]]
-at = 0.5
+at = 0.25
 ease = "out"
 body = { move = [0, -1] }
 parts.pot = { turn = 3, move = [0, -2] }
-parts.leaf-left = { turn = 6 }
-parts.leaf-right = { turn = 6 }
-parts.vine-right = { turn = -45 }
-parts.vine-left = { turn = 25 }
+parts.leaf-left = { turn = -20, scale = [1.05, 1.1] }
+parts.leaf-right = { turn = 6, scale = [1.05, 1.1] }
+parts.vine-right = { turn = -60 }
+parts.vine-left = { turn = 10 }
+
+[[speaking.poses]]
+at = 0.5
+parts.pot = { turn = 0, move = [0, 0] }
+parts.leaf-left = { turn = 0 }
+parts.leaf-right = { turn = 0 }
+parts.vine-right = { turn = -15 }
+parts.vine-left = { turn = 15 }
+
+[[speaking.poses]]
+at = 0.75
+ease = "out"
+body = { move = [0, -1] }
+parts.pot = { turn = -3, move = [0, -2] }
+parts.leaf-left = { turn = -6, scale = [1.05, 1.1] }
+parts.leaf-right = { turn = 20, scale = [1.05, 1.1] }
+parts.vine-right = { turn = -10 }
+parts.vine-left = { turn = 60 }
 
 [[speaking.poses]]
 at = 1
 parts.pot = { turn = 0, move = [0, 0] }
 parts.leaf-left = { turn = 0 }
 parts.leaf-right = { turn = 0 }
-parts.vine-right = { turn = 0 }
-parts.vine-left = { turn = 0 }
+parts.vine-right = { turn = -15 }
+parts.vine-left = { turn = 15 }
 
+# Working: the leaves droop and tilt the other way, a vine taps the pot's
+# rim and a root taps the ground.
 [working]
 seconds = 1.2
 
 [[working.poses]]
 at = 0
-body = { turn = -1.5 }
-parts.pot = { turn = 7 }
-parts.leaf-left = { turn = 0 }
-parts.leaf-right = { turn = 0 }
-parts.vine-right = { turn = -130 }
+parts.pot = { turn = 6, move = [1, 0] }
+parts.leaf-left = { turn = -22, scale = [1, 0.88] }
+parts.leaf-right = { turn = 34, scale = [1, 0.88] }
+parts.vine-left = { turn = 150, move = [2, 0] }
 parts.root-right = { turn = 0 }
 
 [[working.poses]]
 at = 0.25
-body = { turn = 0 }
-parts.pot = { turn = 8 }
-parts.leaf-left = { turn = -4 }
-parts.leaf-right = { turn = -4 }
-parts.vine-right = { turn = -138 }
-parts.root-right = { turn = -10 }
+parts.pot = { turn = 7, move = [1, 0] }
+parts.leaf-left = { turn = -18, scale = [1, 0.88] }
+parts.leaf-right = { turn = 38, scale = [1, 0.88] }
+parts.vine-left = { turn = 136, move = [2, 2] }
+parts.root-right = { turn = -16 }
 
 [[working.poses]]
 at = 0.5
-body = { turn = 1.5 }
-parts.pot = { turn = 9 }
-parts.leaf-left = { turn = -8 }
-parts.leaf-right = { turn = -8 }
-parts.vine-right = { turn = -130 }
+parts.pot = { turn = 6, move = [1, 0] }
+parts.leaf-left = { turn = -22, scale = [1, 0.88] }
+parts.leaf-right = { turn = 34, scale = [1, 0.88] }
+parts.vine-left = { turn = 150, move = [2, 0] }
 parts.root-right = { turn = 0 }
 
 [[working.poses]]
 at = 0.75
-body = { turn = 0 }
-parts.pot = { turn = 8 }
-parts.leaf-left = { turn = -4 }
-parts.leaf-right = { turn = -4 }
-parts.vine-right = { turn = -138 }
-parts.root-right = { turn = -10 }
+parts.pot = { turn = 7, move = [1, 0] }
+parts.leaf-left = { turn = -18, scale = [1, 0.88] }
+parts.leaf-right = { turn = 38, scale = [1, 0.88] }
+parts.vine-left = { turn = 136, move = [2, 2] }
+parts.root-right = { turn = -16 }
 
 [[working.poses]]
 at = 1
-body = { turn = -1.5 }
-parts.pot = { turn = 7 }
-parts.leaf-left = { turn = 0 }
-parts.leaf-right = { turn = 0 }
-parts.vine-right = { turn = -130 }
+parts.pot = { turn = 6, move = [1, 0] }
+parts.leaf-left = { turn = -22, scale = [1, 0.88] }
+parts.leaf-right = { turn = 34, scale = [1, 0.88] }
+parts.vine-left = { turn = 150, move = [2, 0] }
 parts.root-right = { turn = 0 }

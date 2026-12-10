@@ -1,0 +1,84 @@
+# How Octo shows what the bot is doing. AlwaysBot also draws its own signs
+# beside every character (sound arcs while listening, dots while working);
+# these looks add Octo's body language. Versions of AlwaysBot from before
+# state looks ignore this file.
+#
+#   listening  leans in and holds a tentacle up by the side of its head.
+#   speaking   bobs and waves its tentacles to the beat of the words.
+#   working    tilts the other way, taps its chin and drums its feet.
+
+[listening]
+seconds = 1.8
+
+[[listening.poses]]
+at = 0
+body = { turn = -3 }
+parts.mantle = { turn = -8 }
+parts.arm-left = { turn = 150 }
+
+[[listening.poses]]
+at = 0.5
+body = { turn = -3 }
+parts.mantle = { turn = -11 }
+parts.arm-left = { turn = 158 }
+
+[[listening.poses]]
+at = 1
+body = { turn = -3 }
+parts.mantle = { turn = -8 }
+parts.arm-left = { turn = 150 }
+
+[speaking]
+seconds = 0.6
+
+[[speaking.poses]]
+at = 0
+
+[[speaking.poses]]
+at = 0.5
+ease = "out"
+body = { move = [0, -1] }
+parts.mantle = { turn = 3, move = [0, -2] }
+parts.arm-right = { turn = -55 }
+parts.arm-left = { turn = 35 }
+
+[[speaking.poses]]
+at = 1
+
+[working]
+seconds = 1.1
+
+[[working.poses]]
+at = 0
+body = { turn = -1.5 }
+parts.mantle = { turn = 8 }
+parts.arm-right = { turn = -145 }
+parts.leg-right-outer = { turn = 0 }
+parts.leg-left-outer = { turn = 0 }
+
+[[working.poses]]
+at = 0.25
+body = { turn = 0 }
+parts.mantle = { turn = 9 }
+parts.arm-right = { turn = -153 }
+parts.leg-right-outer = { turn = -14 }
+
+[[working.poses]]
+at = 0.5
+body = { turn = 1.5 }
+parts.mantle = { turn = 10 }
+parts.arm-right = { turn = -145 }
+parts.leg-left-outer = { turn = 14 }
+
+[[working.poses]]
+at = 0.75
+body = { turn = 0 }
+parts.mantle = { turn = 9 }
+parts.arm-right = { turn = -153 }
+parts.leg-right-outer = { turn = -14 }
+
+[[working.poses]]
+at = 1
+body = { turn = -1.5 }
+parts.mantle = { turn = 8 }
+parts.arm-right = { turn = -145 }

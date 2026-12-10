@@ -4,6 +4,10 @@
 # starts and ends at rest. Turns are degrees, clockwise for the character
 # facing right. Versions of AlwaysBot from before moves ignore this file.
 
+[traits]
+walk_speed = 1.05               # a brisk little toddle
+show_off = 1.2
+
 # Clamps its handles shut, snap, snap, snap.
 [[moves]]
 name = "clamp"

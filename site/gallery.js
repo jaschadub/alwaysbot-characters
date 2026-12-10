@@ -198,13 +198,30 @@
 
   var shelf = document.getElementById("community-cards");
   var count = document.getElementById("community-count");
+  // index.json holds only what every released AlwaysBot reads; the day
+  // each pack joined lives in extras.json, which the page can go without.
+  var extras = fetch("extras.json", { cache: "no-cache" })
+    .then(function (response) { return response.ok ? response.json() : null; })
+    .catch(function () { return null; });
   fetch("index.json", { cache: "no-cache" })
     .then(function (response) {
       if (!response.ok) throw new Error(response.status);
-      return response.json();
+      return Promise.all([response.json(), extras]);
     })
-    .then(function (index) {
+    .then(function (both) {
+      var index = both[0];
+      var more = (both[1] && both[1].packs && typeof both[1].packs === "object") ? both[1].packs : {};
       var packs = (index && Array.isArray(index.packs)) ? index.packs : [];
+      packs.forEach(function (item) {
+        var extra = Object.prototype.hasOwnProperty.call(more, item.id) ? more[item.id] : null;
+        if (extra && typeof extra.added === "string") item.added = extra.added;
+        // Votes and featured picks also live in extras.json.
+        if (extra) {
+          ["popularity", "featured", "vote_issue"].forEach(function (key) {
+            if (Number.isInteger(extra[key])) item[key] = extra[key];
+          });
+        }
+      });
       var cards = {};
       packs.forEach(function (item) {
         cards[item.id] = card(item, false);

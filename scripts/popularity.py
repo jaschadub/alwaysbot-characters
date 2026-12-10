@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Adds each pack's votes and featured rank to the store's index.json.
+"""Adds each pack's votes and featured rank to the store's extras.json.
 
 Votes are the thumbs-up reactions on the pack's vote issue in this
 repository; ranking.json says which issue belongs to which pack and which
@@ -7,12 +7,17 @@ packs the maintainers feature. The counts come from GitHub's REST API with
 the workflow's own read-only token. AlwaysBot never counts anything: it
 only reads the numbers this writes.
 
+The numbers go into extras.json, never index.json: released AlwaysBots
+refuse fields they do not know in index.json, so it holds only the fields
+every one of them reads.
+
     python3 -I scripts/popularity.py --index _site/index.json \
-        --ranking ranking.json --previous index.json --repo owner/name
+        --extras _site/extras.json --ranking ranking.json \
+        --previous extras.json --repo owner/name
 
 A pack with no vote issue gets 0. When GitHub cannot be asked (no
 network, an error, --offline), a pack keeps the count it had in the
-previous index, so a hiccup never reshuffles the store.
+previous extras.json, so a hiccup never reshuffles the store.
 """
 
 import argparse
@@ -91,22 +96,25 @@ def thumbs_up(issue, repo, number):
 
 
 def previous_counts(text):
-    """Each pack's popularity in the last published index, if any."""
+    """Each pack's popularity in the last published extras.json, if any."""
     try:
-        packs = json.loads(text).get("packs", [])
+        packs = json.loads(text).get("packs", {})
     except (ValueError, AttributeError):
         return {}
     counts = {}
-    for entry in packs if isinstance(packs, list) else []:
+    for pack, entry in packs.items() if isinstance(packs, dict) else []:
         if isinstance(entry, dict) and isinstance(entry.get("popularity"), int):
-            counts[entry.get("id")] = max(0, entry["popularity"])
+            if not isinstance(entry["popularity"], bool):
+                counts[pack] = max(0, entry["popularity"])
     return counts
 
 
-def rank(index, votes, featured, fetch, previous, log=print):
-    """Writes popularity, featured and vote_issue into each pack."""
-    for entry in index["packs"]:
-        pack = entry["id"]
+def rank(ids, extras, votes, featured, fetch, previous, log=print):
+    """Writes popularity, featured and vote_issue for each pack into
+    extras.json's packs (by id), keeping what else is there."""
+    packs = extras.setdefault("packs", {})
+    for pack in ids:
+        entry = packs.setdefault(pack, {})
         for key in ("popularity", "featured", "vote_issue"):
             entry.pop(key, None)
         number = votes.get(pack)
@@ -122,21 +130,28 @@ def rank(index, votes, featured, fetch, previous, log=print):
             entry["featured"] = featured[pack]
         if number is not None:
             entry["vote_issue"] = number
-    return index
+    return extras
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--index", required=True, help="the index.json to add to")
+    parser.add_argument("--index", required=True, help="the built index.json (read only)")
+    parser.add_argument("--extras", required=True, help="the built extras.json to add to")
     parser.add_argument("--ranking", required=True, help="ranking.json")
-    parser.add_argument("--previous", help="the last published index.json")
+    parser.add_argument("--previous", help="the last published extras.json")
     parser.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", ""))
     parser.add_argument("--offline", action="store_true", help="do not ask GitHub")
     args = parser.parse_args(argv)
 
     with open(args.index, encoding="utf-8") as file:
         index = json.load(file)
-    ids = {entry["id"] for entry in index["packs"]}
+    order = [entry["id"] for entry in index["packs"]]
+    ids = set(order)
+    try:
+        with open(args.extras, encoding="utf-8") as file:
+            extras = json.load(file)
+    except FileNotFoundError:
+        extras = {"format": index.get("format", 1), "packs": {}}
     try:
         with open(args.ranking, encoding="utf-8") as file:
             votes, featured = read_ranking(file.read(), ids)
@@ -162,11 +177,11 @@ def main(argv=None):
         def fetch(number):
             return thumbs_up(fetch_issue(args.repo, number, token), args.repo, number)
 
-    rank(index, votes, featured, fetch, previous)
-    with open(args.index, "w", encoding="utf-8") as file:
-        file.write(json.dumps(index, indent=2, ensure_ascii=False) + "\n")
-    voted = sum(1 for entry in index["packs"] if "vote_issue" in entry)
-    print(f"Counted votes for {voted} of {len(index['packs'])} packs.")
+    rank(order, extras, votes, featured, fetch, previous)
+    with open(args.extras, "w", encoding="utf-8") as file:
+        file.write(json.dumps(extras, indent=2, ensure_ascii=False) + "\n")
+    voted = sum(1 for pack in order if "vote_issue" in extras["packs"][pack])
+    print(f"Counted votes for {voted} of {len(order)} packs.")
     return 0
 
 

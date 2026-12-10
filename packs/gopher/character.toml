@@ -13,18 +13,21 @@ sit = "legs-forward"
 
 [colors]
 blush = "#ff9fb8"
+accent = "#6ad7e5"               # the chat's color: the gopher's own blue
 
+# The face is taller than the eyes need so that the mouth AlwaysBot draws
+# lands on the snout under the drawn nose, not on top of it.
 [face]
 part = "head"
 x = -5
-y = 6.5
+y = 4
 width = 70
-height = 37
+height = 44
 screen = false
 eyes = "#1c1c24"
 eye_shape = "round"
 glint = true
-mouth = "#3b2a24"
+mouth = "#6b3a34"
 
 # One tall rounded body with no neck: big eyes at the top, round ears on
 # the top corners, tiny paws at the sides and small feet.

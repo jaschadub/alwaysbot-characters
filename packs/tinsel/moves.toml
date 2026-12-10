@@ -1,0 +1,85 @@
+[traits]
+walk_speed = 0.9
+show_off = 1.15
+
+[[moves]]
+name = "jingle-hop"
+seconds = 1.8
+idle = true
+moods = ["excited"]
+
+[[moves.poses]]
+at = 0.14
+ease = "in"
+body = { move = [0, 3], scale = [1.04, 0.96] }
+parts.arm-left = { turn = -18 }
+parts.arm-right = { turn = 18 }
+
+[[moves.poses]]
+at = 0.34
+ease = "out"
+body = { move = [0, -16], turn = -6 }
+parts.leg-left = { turn = 28 }
+parts.leg-right = { turn = -28 }
+parts.arm-left = { turn = 115 }
+parts.arm-right = { turn = -115 }
+parts.bell = { turn = -24 }
+
+[[moves.poses]]
+at = 0.5
+ease = "in"
+body = { move = [0, 2], scale = [1.04, 0.97] }
+parts.bell = { turn = 24 }
+
+[[moves.poses]]
+at = 0.68
+ease = "out"
+body = { move = [0, -10], turn = 6 }
+parts.leg-left = { turn = -20 }
+parts.leg-right = { turn = 20 }
+parts.arm-left = { turn = 100 }
+parts.arm-right = { turn = -100 }
+parts.bell = { turn = -18 }
+
+[[moves.poses]]
+at = 0.84
+ease = "in"
+body = { move = [0, 2], scale = [1.03, 0.98] }
+parts.bell = { turn = 18 }
+
+[[moves.poses]]
+at = 1
+
+[[moves]]
+name = "ta-da"
+seconds = 2.2
+idle = true
+moods = ["happy"]
+
+[[moves.poses]]
+at = 0.22
+body = { turn = -5, move = [-2, 0] }
+parts.arm-left = { turn = -50 }
+parts.arm-right = { turn = 50 }
+
+[[moves.poses]]
+at = 0.48
+ease = "out"
+body = { move = [0, -4] }
+parts.arm-left = { turn = 100 }
+parts.arm-right = { turn = -100 }
+parts.ear-left = { turn = 10 }
+parts.ear-right = { turn = -10 }
+parts.bell = { turn = 15 }
+
+[[moves.poses]]
+at = 0.7
+body = { move = [0, -4] }
+parts.arm-left = { turn = 100 }
+parts.arm-right = { turn = -100 }
+parts.ear-left = { turn = 10 }
+parts.ear-right = { turn = -10 }
+parts.bell = { turn = -10 }
+
+[[moves.poses]]
+at = 1
