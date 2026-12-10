@@ -1,0 +1,70 @@
+# Distinct gestures, not just color: cup an ear, talk with both hands,
+# or bring the mittens together in a little gift-wrapping rhythm.
+[listening]
+seconds = 2.4
+colors = { button = "#85d9bd" }
+
+[[listening.poses]]
+at = 0
+parts.head = { turn = -5 }
+parts.ear-left = { turn = 16 }
+parts.ear-right = { turn = -16 }
+parts.arm-right = { turn = -145 }
+
+[[listening.poses]]
+at = 0.5
+parts.head = { turn = -7 }
+parts.ear-left = { turn = 20 }
+parts.ear-right = { turn = -20 }
+parts.arm-right = { turn = -151 }
+
+[[listening.poses]]
+at = 1
+parts.head = { turn = -5 }
+parts.ear-left = { turn = 16 }
+parts.ear-right = { turn = -16 }
+parts.arm-right = { turn = -145 }
+
+[speaking]
+seconds = 1.6
+colors = { button = "#f7b1a6" }
+
+[[speaking.poses]]
+at = 0
+parts.arm-left = { turn = 58 }
+parts.arm-right = { turn = -32 }
+parts.head = { turn = -2 }
+
+[[speaking.poses]]
+at = 0.5
+parts.arm-left = { turn = 32 }
+parts.arm-right = { turn = -58 }
+parts.head = { turn = 2 }
+
+[[speaking.poses]]
+at = 1
+parts.arm-left = { turn = 58 }
+parts.arm-right = { turn = -32 }
+parts.head = { turn = -2 }
+
+[working]
+seconds = 1.25
+colors = { button = "#ffe59a" }
+
+[[working.poses]]
+at = 0
+parts.arm-left = { turn = -50 }
+parts.arm-right = { turn = 38 }
+parts.head = { move = [0, 2], turn = 2 }
+
+[[working.poses]]
+at = 0.5
+parts.arm-left = { turn = -38 }
+parts.arm-right = { turn = 50 }
+parts.head = { move = [0, 3], turn = -2 }
+
+[[working.poses]]
+at = 1
+parts.arm-left = { turn = -50 }
+parts.arm-right = { turn = 38 }
+parts.head = { move = [0, 2], turn = 2 }
