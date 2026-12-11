@@ -3,58 +3,156 @@
   "packs": {
     "bindy": {
       "added": "2026-12-07",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 302,
+          "sha256": "d33eaa672602f9106500f85b0970380b8e988cc1352958b7c204ceb651855525"
+        }
+      ],
       "popularity": 0
     },
     "gopher": {
       "added": "2026-12-08",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 286,
+          "sha256": "c1e77b7d2e80611ae4f7d977c4575d85c3199b19f84fd0008dd37e082991cd75"
+        }
+      ],
       "popularity": 0
     },
     "hoot": {
       "added": "2026-12-10",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 291,
+          "sha256": "39691a9b7803a988fcae19765a445b9c86a7eaaa05ba2c787427a209b141c8f2"
+        }
+      ],
       "popularity": 0
     },
     "nori": {
       "added": "2026-12-10",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 295,
+          "sha256": "f5a8fa93ef90130d1d177df8cdd8c49fc6334f35ab6b3c93eb07c04e2a0ab583"
+        }
+      ],
       "popularity": 0
     },
     "octo": {
       "added": "2026-12-10",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 290,
+          "sha256": "2373650f58b331c35f83fe67a5a5b0d59e2c8be748da7dda3c75b6ab1d54b21f"
+        }
+      ],
       "popularity": 0
     },
     "orb": {
       "added": "2026-12-09",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 291,
+          "sha256": "0a5fbc07d6eb2bead10e9f99365e14a5820dd23cce4e4b6ec5dfb8aff6d69309"
+        }
+      ],
       "popularity": 0
     },
     "reggie": {
       "added": "2026-12-08",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 296,
+          "sha256": "e8bf94a29f8868e17d8c1d8f00b8eaa8ca37a3485bdbdd5d7a845c0f45ea2f22"
+        }
+      ],
       "popularity": 0
     },
     "slowpoke": {
       "added": "2026-12-08",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 305,
+          "sha256": "a83b132261707b27b8a2315d901729dd84685f5998bd1bff10f2d85ce99b58cb"
+        }
+      ],
       "popularity": 0
     },
     "sprig": {
       "added": "2026-12-08",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 294,
+          "sha256": "e6ebf436f41bd56525e20955c1b9a9662d1c092cf4400a7995d0fb499cad758f"
+        }
+      ],
       "popularity": 0
     },
     "tinsel": {
       "added": "2026-12-09",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 302,
+          "sha256": "61f44132b3dc4ae4f02bd25a1308a61eb4b250e54520be3cae10bd0b0ef67a16"
+        }
+      ],
       "popularity": 0
     },
     "tobi": {
       "added": "2026-12-08",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 275,
+          "sha256": "db8b455327bab15d3a282e9aebc8de9e22ac65437da53265e5262207d94c9767"
+        }
+      ],
       "popularity": 0
     },
     "turing": {
       "added": "2026-12-10",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 308,
+          "sha256": "f76e0a34309ad36e1a45cbf3b03efa4152446962e646f07d875bd81e02b3bd44"
+        }
+      ],
       "popularity": 0
     },
     "tux": {
       "added": "2026-12-08",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 292,
+          "sha256": "af14ab44fbae862ed990301697fab667d286aba7d99cbae9f182ccbccc11430f"
+        }
+      ],
       "popularity": 0
     },
     "wicklet": {
       "added": "2026-12-08",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 296,
+          "sha256": "a92f94c02318f3aab1f82f4658288487c0bff42dbd12d0485e211aac18f7f60c"
+        }
+      ],
       "popularity": 0
     }
   }

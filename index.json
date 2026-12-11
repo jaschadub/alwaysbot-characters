@@ -7,7 +7,7 @@
       "description": "A sunny yellow binder clip who waves its wire handles and holds things together.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "0c80a7b5e9ae",
+      "revision": "0e68c8db5a7c",
       "files": [
         {
           "name": "character.toml",
@@ -58,7 +58,7 @@
       "author": "Jascha Wanger (https://jascha.me), after the Go gopher by Renée French",
       "license": "CC-BY-4.0",
       "source": "https://go.dev/blog/gopher",
-      "revision": "6e10003b9e3f",
+      "revision": "5a3d45e9424f",
       "files": [
         {
           "name": "character.toml",
@@ -113,7 +113,7 @@
       "description": "A bookish little owl in round glasses who swivels its head all the way round, naps through the day and hoots with pride.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "bebff9fe58e1",
+      "revision": "e712b2367783",
       "files": [
         {
           "name": "character.toml",
@@ -173,7 +173,7 @@
       "description": "A little ninja in a plum hood who sneaks about, vanishes in a puff of smoke and tosses a paper star.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "69d7473746b0",
+      "revision": "4b4077534443",
       "files": [
         {
           "name": "character.toml",
@@ -238,7 +238,7 @@
       "description": "A tiny coral octopus who toddles on its tentacles and puffs a cloud of ink when startled.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "49d7673adec3",
+      "revision": "f7e0ad12c29b",
       "files": [
         {
           "name": "character.toml",
@@ -283,7 +283,7 @@
       "description": "A floating sphere of light with a ring. Mint when it listens, pink when it talks, amber when it works.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "18a93b1e24de",
+      "revision": "66b81daf56a1",
       "files": [
         {
           "name": "character.toml",
@@ -333,7 +333,7 @@
       "description": "A big-headed good ol' boy in a trucker cap who ambles about with a beer and spills it now and then.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "a621bf45aa65",
+      "revision": "01d2c8160988",
       "files": [
         {
           "name": "character.toml",
@@ -398,7 +398,7 @@
       "description": "A sleepy sloth with long, clawed arms. In no hurry at all, and happiest mid-nap.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "ff225fa657bc",
+      "revision": "292bcc868f37",
       "files": [
         {
           "name": "character.toml",
@@ -453,7 +453,7 @@
       "description": "A plucky sprout in a clay pot who perks up its leaves and waves eager little vines.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "838695f8420c",
+      "revision": "5a6cca3e1ab6",
       "files": [
         {
           "name": "character.toml",
@@ -508,7 +508,7 @@
       "description": "A merry workshop elf with a crooked bell cap, peppermint stockings, and one more present to finish.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "fc500bca8ccd",
+      "revision": "e55256214df0",
       "files": [
         {
           "name": "character.toml",
@@ -568,7 +568,7 @@
       "description": "A pint-sized karate kid in an indigo gi who kicks, punches, spins and bows.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "2a9fe5972d5a",
+      "revision": "923403643966",
       "files": [
         {
           "name": "character.toml",
@@ -618,7 +618,7 @@
       "description": "A small tribute to Alan Turing, computing pioneer, in a tweed jacket and tie, who reads machine tape and goes for a run.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "92fd871da957",
+      "revision": "fc827f69bac2",
       "files": [
         {
           "name": "character.toml",
@@ -679,7 +679,7 @@
       "author": "Jascha Wanger (https://jascha.me), after Tux by Larry Ewing, made with The GIMP",
       "license": "CC0-1.0",
       "source": "https://isc.tamu.edu/~lewing/linux/",
-      "revision": "3879d286c32e",
+      "revision": "169309553cc2",
       "files": [
         {
           "name": "character.toml",
@@ -729,7 +729,7 @@
       "description": "A brave little candle who keeps its flame steady, even when its knees wobble.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "4d0c13042f3f",
+      "revision": "51faf11e7f23",
       "files": [
         {
           "name": "character.toml",
