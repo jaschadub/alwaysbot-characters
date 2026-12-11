@@ -141,6 +141,7 @@
       meta.append(" · ");
       var vote = document.createElement("a");
       vote.href = ISSUES + item.vote_issue;
+      vote.target = "_blank";
       vote.rel = "noopener";
       vote.textContent = votes === 1 ? "1 vote" : votes + " votes";
       vote.title = "Vote for " + item.name + " with a thumbs-up on GitHub";
@@ -153,6 +154,7 @@
       meta.append(" · ");
       var from = document.createElement("a");
       from.href = item.source;
+      from.target = "_blank";
       from.rel = "noopener nofollow";
       from.textContent = "art source";
       meta.append(from);
