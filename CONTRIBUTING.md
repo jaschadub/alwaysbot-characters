@@ -25,7 +25,8 @@ request that adds one folder under `packs/`.
    Signature moves too: a kick or a punch into the air is fine, a move
    aimed at someone is not.
 4. **Data only.** Only `character.toml`, the pictures it uses,
-   `moves.toml` (its own moves, optional), `states.toml` (its looks while
+   `moves.toml` (its own moves, optional), `lines.toml` (what it says as
+   it starts one of its moves, optional), `states.toml` (its looks while
    listening, speaking and working, and floating; required), `README.md`,
    `LICENSE` and
    `preview.png` may be in the folder.
