@@ -678,13 +678,13 @@
       "description": "The Linux penguin. Waddles on orange feet and flaps its flippers.",
       "author": "Jascha Wanger (https://jascha.me), after Tux by Larry Ewing, made with The GIMP",
       "license": "CC0-1.0",
-      "source": "https://isc.tamu.edu/~lewing/linux/",
-      "revision": "169309553cc2",
+      "source": "https://www.kernel.org/doc/Documentation/images/COPYING-logo",
+      "revision": "28b178db897d",
       "files": [
         {
           "name": "character.toml",
-          "bytes": 1877,
-          "sha256": "138fb88de648cd6db0e2c5c7d8824c24e4dce8a1d8f11a170c9dcd24f63ffc8b"
+          "bytes": 1902,
+          "sha256": "a7aeca0477310f15258c6377e67b42d6917116d0d69c6764b22c83adbb27ee29"
         },
         {
           "name": "flipper.svg",
