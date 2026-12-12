@@ -453,37 +453,37 @@
       "description": "A plucky sprout in a clay pot who perks up its leaves and waves eager little vines.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "5a6cca3e1ab6",
+      "revision": "ce8c02aa18bf",
       "files": [
         {
           "name": "character.toml",
-          "bytes": 1969,
-          "sha256": "b2c5449f947ed0b3cf082e3df5d684f7d3bdbe6fe0374270a9027956416f2480"
+          "bytes": 1970,
+          "sha256": "8219dc8d40fb0f74e02fd5e0201fb52f349c393a0a5a0a90f45e857a01abed17"
         },
         {
           "name": "leaf.svg",
-          "bytes": 627,
-          "sha256": "644bfe1dfcca4cb2c1661f784f451a0c12806bfffe201e51c8bfcc4a54385300"
+          "bytes": 577,
+          "sha256": "a0f54f17332a3c317fd5dccd2da8eb3dc5a6deeee6b66c62c528c5d760d7a56f"
         },
         {
           "name": "moves.toml",
-          "bytes": 3425,
-          "sha256": "5bc94989c18b584e60b32b98cd0760ea0a5489d8286ccd3535be538531c3dfe4"
+          "bytes": 3337,
+          "sha256": "58ecbb948a1de6b9ba3ecbe6da848a9b7192fae01a6e51f2d2927d3ed49dcd75"
         },
         {
           "name": "pot.svg",
-          "bytes": 890,
-          "sha256": "712b98d325a9fdf29731a67b298e8c4ba1631a1ee29e090706f924fba9dce325"
+          "bytes": 687,
+          "sha256": "2deba688671a06cedd8c2c0a2805d021e3d0023978e1ab4d6262fd0a0c5f9179"
         },
         {
           "name": "root.svg",
-          "bytes": 354,
-          "sha256": "f88fa8cdd3e8f5cc5f142530f4a65f93c72b020b200d06f944f62a6a0387bff4"
+          "bytes": 332,
+          "sha256": "5f346974ff9a1f33f4a0131f4713b0996e8d25c3bc2dd9521b6ab6645b06645d"
         },
         {
           "name": "states.toml",
           "bytes": 4096,
-          "sha256": "319b6888935ceb496a483b052482b6842f42b5fa7e854d86e7ef1154408a21f2"
+          "sha256": "1715b0b6382be0b40585c835da2facbdcd3566b575578dfdf93881d282ed38a8"
         },
         {
           "name": "stem.svg",
@@ -492,14 +492,14 @@
         },
         {
           "name": "vine.svg",
-          "bytes": 444,
-          "sha256": "e64bd3c0c52cb93c171ae916a658568a49af7005814577ee75a5cdb34e49ce43"
+          "bytes": 325,
+          "sha256": "9edbb5d2001969c832961e3db06399d4a918a79e1056f101a30130da11bb24b9"
         }
       ],
       "preview": {
         "name": "preview.png",
-        "bytes": 12601,
-        "sha256": "56902efc354c20c01f35bafe3d59c7c50f2476cd8ebdbcc3524ec48ecac97ad1"
+        "bytes": 17359,
+        "sha256": "40d054f35cbf91f567c36b50ca86de1a5686e380fc7c0f662b612edab11e3e8c"
       }
     },
     {
@@ -508,17 +508,17 @@
       "description": "A merry workshop elf with a crooked bell cap, peppermint stockings, and one more present to finish.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "e55256214df0",
+      "revision": "0d1b37050872",
       "files": [
         {
           "name": "character.toml",
           "bytes": 2216,
-          "sha256": "c6d925e6730fff39e8f161449a040c8460e1a96f91a15c89ce3e9b1fd9625af7"
+          "sha256": "545c2f6846ddf8058d757807b7e09d0a1f74693180747864c0d5f0e089545729"
         },
         {
           "name": "arm.svg",
-          "bytes": 544,
-          "sha256": "0a9ae38e610bcb5ae5774ed6e6c35dea979004925177614c01c53c22396fdc3c"
+          "bytes": 426,
+          "sha256": "b3f57f9bed5bab9077e0147a0459430f198b9b8d2687ef40d4d79bcd5cfee50f"
         },
         {
           "name": "bell.svg",
@@ -527,8 +527,8 @@
         },
         {
           "name": "coat.svg",
-          "bytes": 789,
-          "sha256": "ffb394810f93003d4fcf354a5b859eb9adb460e119f29a7f88ec8960dbf808a6"
+          "bytes": 546,
+          "sha256": "9f4ab8b000dd0da51b4a41c085f38965129aaf04747af5b6b20c7ee78993bc19"
         },
         {
           "name": "ear.svg",
@@ -542,24 +542,24 @@
         },
         {
           "name": "leg.svg",
-          "bytes": 530,
-          "sha256": "1fa7ab47dd2b2664403e419cc9a74a4def510ddaccb7ad3d0b87fd833d6bb287"
+          "bytes": 445,
+          "sha256": "bffe724f3aaff696a14c6a30a4f2585ad4c1ee58a2a675616e14851e3360b584"
         },
         {
           "name": "moves.toml",
-          "bytes": 1644,
-          "sha256": "42d47162c49afcc60810fb98cef0a3ec223a54ab835057fee7df26d713adecaf"
+          "bytes": 1751,
+          "sha256": "034359ddf4099e0a76910a4bd09aed1255a9d456701ba28a0590ab19d4bc2e11"
         },
         {
           "name": "states.toml",
-          "bytes": 1523,
-          "sha256": "4eb5a43a34868e30677688f782792da3e20c0338b5d9ce7e27d1e5507647a5b2"
+          "bytes": 2610,
+          "sha256": "20b95f71f60f91bb8fd98a8132c2d8f1355b9b68df6d5ec87eeb32ffda7c96c1"
         }
       ],
       "preview": {
         "name": "preview.png",
-        "bytes": 22646,
-        "sha256": "ce6687f2d02ef442e29fa09dc65ff9c76044fc924e8f01341d0724069b6c873c"
+        "bytes": 22419,
+        "sha256": "28653f7724d4f29ca263fb72d965847be66204f0fd686b70efcbd91544e7dc3e"
       }
     },
     {
@@ -729,22 +729,22 @@
       "description": "A brave little candle who keeps its flame steady, even when its knees wobble.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "51faf11e7f23",
+      "revision": "aa07aa89ecd9",
       "files": [
         {
           "name": "character.toml",
           "bytes": 1941,
-          "sha256": "eaccd03e5787b890d474a97c3481eddde77ebabea5a89f6fdf438bc67a5a0a8c"
+          "sha256": "b51410938dd3758740f22c90d76dcdc3f4388e6963e49e58e8ec8622b8ec2009"
         },
         {
           "name": "arm.svg",
-          "bytes": 360,
-          "sha256": "d9a3ece88fb5f2af884c023bb2dd479f3175ee3d68f77085708462a37e4e12d8"
+          "bytes": 327,
+          "sha256": "0f30b63f3bfc0445dd9683e0419bf671192e149a2a293a93f90e2aa27e3e6807"
         },
         {
           "name": "candle.svg",
-          "bytes": 985,
-          "sha256": "db1ee0ad2e2bbe1eeeccb82faff125de275db9c3b0c7f5a0f57edbcd81324a9e"
+          "bytes": 798,
+          "sha256": "a4aaa3b0ab32a6c2258ed7fc46c4ce7383c27d757dcc8efc6e6586c6eb0f4bf7"
         },
         {
           "name": "ember.svg",
@@ -758,24 +758,24 @@
         },
         {
           "name": "foot.svg",
-          "bytes": 355,
-          "sha256": "d3217cb381452346e3804bd9290f8fea4c1cbfae5d371675254a22220bee73a8"
+          "bytes": 332,
+          "sha256": "319e7344e896f15fc556a7d134ecebfc62ff8d2bb5a95dcfc7e78263cd76df2d"
         },
         {
           "name": "moves.toml",
-          "bytes": 4544,
-          "sha256": "07c4957ec1487b9404408fed632863c4073057ec9ec571985ae34498f86edab2"
+          "bytes": 4579,
+          "sha256": "3e5b7d0d29a83c2a553b918fc04fed9a4c8119f89722f269d0f57154f825433e"
         },
         {
           "name": "states.toml",
-          "bytes": 3270,
-          "sha256": "035b5050b9bbc97c3e21c4dc0eafd94da9662e66949e920f0f67d52e029342b4"
+          "bytes": 3114,
+          "sha256": "260ffba295dc2fa06756d88fdc7cc5a84ba68bb64aedb2c6fdf98e9fb5281dd1"
         }
       ],
       "preview": {
         "name": "preview.png",
-        "bytes": 11044,
-        "sha256": "26a2a4376233e532fa3551fe033e39a6e6725d43ad34cdc435ac7e3056739e10"
+        "bytes": 15493,
+        "sha256": "cd045b0c9556b09534596bb50dc4a2c6bb791817216fea592eba483cc88e0e04"
       }
     }
   ]
