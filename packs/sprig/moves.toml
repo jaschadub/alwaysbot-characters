@@ -5,11 +5,10 @@
 # facing right. Versions of AlwaysBot from before moves ignore this file.
 
 [traits]
-walk_speed = 0.8
+walk_speed = 0.78
 show_off = 1.1
 
-# Curls up small, then stretches up to the sun: stem up, leaves spread
-# wide and shimmering, vines out to the sides, and a happy bounce.
+# A solid clay pot lifts and settles; only the soft leaves stretch.
 [[moves]]
 name = "bloom"
 seconds = 2.8
@@ -17,45 +16,45 @@ moods = ["happy"]
 
 [[moves.poses]]
 at = 0.16
-body = { move = [0, 2], scale = [1.04, 0.94] }
-parts.leaf-left = { turn = 18, scale = [0.9, 0.85] }
-parts.leaf-right = { turn = -18, scale = [0.9, 0.85] }
+body = { move = [0, 2] }
+parts.leaf-left = { turn = 4, scale = [0.9, 0.85] }
+parts.leaf-right = { turn = -4, scale = [0.9, 0.85] }
 parts.vine-left = { turn = -10 }
 parts.vine-right = { turn = 10 }
 
 [[moves.poses]]
 at = 0.4
 ease = "out"
-body = { move = [0, -3], scale = [1, 1.03] }
-parts.leaf-left = { turn = -38, move = [0, -1], scale = [1.15, 1.15] }
-parts.leaf-right = { turn = 38, move = [0, -1], scale = [1.15, 1.15] }
+body = { move = [0, -4] }
+parts.leaf-left = { turn = -6, move = [0, -1], scale = [1.2, 1.08] }
+parts.leaf-right = { turn = 6, move = [0, -1], scale = [1.12, 1.04] }
 parts.stem = { move = [0, -2], scale = [1, 1.15] }
 parts.vine-left = { turn = 122, move = [2, 0] }
 parts.vine-right = { turn = -122, move = [-2, 0] }
 
 [[moves.poses]]
 at = 0.52
-body = { move = [0, -3], scale = [1, 1.03] }
-parts.leaf-left = { turn = -30, move = [0, -1], scale = [1.15, 1.2] }
-parts.leaf-right = { turn = 40, move = [0, -1], scale = [1.15, 1.2] }
+body = { move = [0, -2] }
+parts.leaf-left = { turn = -3, move = [0, -1], scale = [1.2, 1.1] }
+parts.leaf-right = { turn = 8, move = [0, -1], scale = [1.12, 1.06] }
 parts.stem = { move = [0, -2], scale = [1, 1.15] }
 parts.vine-left = { turn = 130, move = [2, 0] }
 parts.vine-right = { turn = -114, move = [-2, 0] }
 
 [[moves.poses]]
 at = 0.64
-body = { move = [0, -3], scale = [1, 1.03] }
-parts.leaf-left = { turn = -40, move = [0, -1], scale = [1.15, 1.2] }
-parts.leaf-right = { turn = 30, move = [0, -1], scale = [1.15, 1.2] }
+body = { move = [0, 0] }
+parts.leaf-left = { turn = -8, move = [0, -1], scale = [1.2, 1.1] }
+parts.leaf-right = { turn = 3, move = [0, -1], scale = [1.12, 1.06] }
 parts.stem = { move = [0, -2], scale = [1, 1.15] }
 parts.vine-left = { turn = 114, move = [2, 0] }
 parts.vine-right = { turn = -130, move = [-2, 0] }
 
 [[moves.poses]]
 at = 0.76
-body = { move = [0, -3], scale = [1, 1.03] }
-parts.leaf-left = { turn = -38, move = [0, -1], scale = [1.15, 1.15] }
-parts.leaf-right = { turn = 38, move = [0, -1], scale = [1.15, 1.15] }
+body = { move = [0, 0] }
+parts.leaf-left = { turn = -6, move = [0, -1], scale = [1.2, 1.08] }
+parts.leaf-right = { turn = 6, move = [0, -1], scale = [1.12, 1.04] }
 parts.stem = { move = [0, -2], scale = [1, 1.15] }
 parts.vine-left = { turn = 122, move = [2, 0] }
 parts.vine-right = { turn = -122, move = [-2, 0] }
@@ -63,9 +62,17 @@ parts.vine-right = { turn = -122, move = [-2, 0] }
 [[moves.poses]]
 at = 0.88
 ease = "in"
-body = { move = [0, 1], scale = [1.03, 0.96] }
+body = { move = [0, 0] }
 parts.leaf-left = { turn = -8 }
 parts.leaf-right = { turn = 8 }
+
+[[moves.poses]]
+at = 0.95
+parts.leaf-left = { turn = 4 }
+parts.leaf-right = { turn = -5 }
+
+[[moves.poses]]
+at = 1
 
 # Sways in a breeze, leaves fluttering.
 [[moves]]

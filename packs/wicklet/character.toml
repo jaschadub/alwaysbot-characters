@@ -15,10 +15,10 @@ accent = "#efa044"   # the flame's warm orange
 
 [face]
 part = "candle"
-x = 6
-y = 28
-width = 44
-height = 32
+x = 9
+y = 29
+width = 42
+height = 30
 screen = false
 eyes = "#4b382a"
 eye_shape = "round"
@@ -32,11 +32,11 @@ role = "leg"
 side = "left"
 image = "foot.svg"
 flip = true
-x = 28
-y = 106
-width = 18
-height = 22
-pivot = [12, 3]
+x = 23
+y = 108
+width = 24
+height = 20
+pivot = [17, 3]
 edge = true
 
 [[parts]]
@@ -44,11 +44,11 @@ name = "foot-right"
 role = "leg"
 side = "right"
 image = "foot.svg"
-x = 50
-y = 106
-width = 18
-height = 22
-pivot = [6, 3]
+x = 49
+y = 108
+width = 24
+height = 20
+pivot = [7, 3]
 edge = true
 
 [[parts]]
@@ -57,11 +57,11 @@ role = "arm"
 side = "left"
 image = "arm.svg"
 flip = true
-x = 12
-y = 64
-width = 16
-height = 30
-pivot = [12, 4]
+x = 11
+y = 66
+width = 18
+height = 26
+pivot = [14, 4]
 edge = true
 
 [[parts]]
@@ -69,10 +69,10 @@ name = "arm-right"
 role = "arm"
 side = "right"
 image = "arm.svg"
-x = 68
-y = 64
-width = 16
-height = 30
+x = 67
+y = 66
+width = 18
+height = 26
 pivot = [4, 4]
 edge = true
 
@@ -80,11 +80,11 @@ edge = true
 name = "candle"
 role = "head"
 image = "candle.svg"
-x = 20
+x = 18
 y = 40
-width = 56
+width = 60
 height = 72
-pivot = [28, 66]
+pivot = [30, 66]
 shadow = true
 
 # A head-attached ear role gives the flame a gentle dance wobble, keeps
@@ -95,11 +95,11 @@ parent = "candle"
 role = "ear"
 side = "right"
 image = "flame.svg"
-x = 10
-y = -39
+x = 12
+y = -32
 width = 36
-height = 47
-pivot = [18, 43]
+height = 40
+pivot = [18, 36]
 
 [[parts]]
 name = "ember"
@@ -107,15 +107,15 @@ parent = "flame"
 role = "light"
 image = "ember.svg"
 x = 13
-y = 22
+y = 18
 width = 10
-height = 14
+height = 12
 
 [[parts]]
 name = "cheek-left"
 parent = "candle"
 role = "cheek"
-x = 6
+x = 8
 y = 46
 width = 7
 height = 4
@@ -126,7 +126,7 @@ radius = "50%"
 name = "cheek-right"
 parent = "candle"
 role = "cheek"
-x = 43
+x = 45
 y = 46
 width = 7
 height = 4

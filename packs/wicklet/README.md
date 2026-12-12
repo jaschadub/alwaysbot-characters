@@ -10,6 +10,17 @@ amber flame. AlwaysBot draws the face. The flame uses a head-attached ear role
 so it wobbles during dances and stays attached when the candle tilts. Its pale
 inner light gently pulses while asleep.
 
+A broader, uneven wax base, one long drip, shorter arms, and broad feet give
+Wicklet a grounded silhouette. Its slower walk and restrained flame movement
+keep it gentle and slightly cautious. The wax stays solid during `brave-face`;
+the flame grows modestly and settles after the body. Its suggested chat accent
+is warm amber (`#efa044`).
+
+Listening holds a narrow flame steady with a raised hand; speaking uses small
+alternating hand gestures and flame pulses; working combines a hand-to-head
+gesture, foot taps, and a tighter flicker. All three state loops match at their
+endpoints, and the dark face colors remain unchanged.
+
 From the project root:
 
 ```sh
