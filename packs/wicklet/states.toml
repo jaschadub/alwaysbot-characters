@@ -1,10 +1,10 @@
 # How this character shows what the bot is doing. AlwaysBot also draws its
 # own signs beside every character (sound arcs while listening, dots while
 # working); these looks add the character's body language. The flame does
-# most of the talking. Versions of AlwaysBot from before state looks ignore
+# talking. Versions of AlwaysBot from before state looks ignore
 # this file.
 
-# Listening: leans in and holds still, the flame stretched tall and narrow,
+# Listening: leans in and holds still, with a narrow, steady flame and
 # a hand up at the side of its head.
 [listening]
 seconds = 2.0
@@ -12,27 +12,27 @@ seconds = 2.0
 [[listening.poses]]
 at = 0
 body = { turn = -2 }
-parts.candle = { turn = -6, move = [-1, 0] }
-parts.flame = { turn = 4, scale = [0.88, 1.38] }
-parts.arm-right = { turn = -140, move = [-3, -1] }
+parts.candle = { turn = -3 }
+parts.flame = { turn = 5, scale = [0.85, 1.1] }
+parts.arm-right = { turn = -130, move = [-1, 0] }
 
 [[listening.poses]]
 at = 0.5
 body = { turn = -2 }
-parts.candle = { turn = -7, move = [-1, 0] }
-parts.flame = { turn = 4, scale = [0.86, 1.46] }
-parts.arm-right = { turn = -144, move = [-3, -1] }
+parts.candle = { turn = -4 }
+parts.flame = { turn = 6, scale = [0.85, 1.12] }
+parts.arm-right = { turn = -134, move = [-1, 0] }
 
 [[listening.poses]]
 at = 1
 body = { turn = -2 }
-parts.candle = { turn = -6, move = [-1, 0] }
-parts.flame = { turn = 4, scale = [0.88, 1.38] }
-parts.arm-right = { turn = -140, move = [-3, -1] }
+parts.candle = { turn = -3 }
+parts.flame = { turn = 5, scale = [0.85, 1.1] }
+parts.arm-right = { turn = -130, move = [-1, 0] }
 
 # Speaking: the flame flickers up on every beat while the hands talk.
 [speaking]
-seconds = 0.7
+seconds = 0.9
 
 [[speaking.poses]]
 at = 0
@@ -45,9 +45,9 @@ parts.arm-left = { turn = 15 }
 at = 0.25
 ease = "out"
 body = { move = [0, -1] }
-parts.candle = { turn = 3, move = [0, -2] }
-parts.flame = { turn = -12, scale = [1.12, 1.22] }
-parts.arm-right = { turn = -60 }
+parts.candle = { turn = 2, move = [0, -1] }
+parts.flame = { turn = -8, scale = [1.08, 1.1] }
+parts.arm-right = { turn = -48 }
 parts.arm-left = { turn = 10 }
 
 [[speaking.poses]]
@@ -61,10 +61,10 @@ parts.arm-left = { turn = 15 }
 at = 0.75
 ease = "out"
 body = { move = [0, -1] }
-parts.candle = { turn = -3, move = [0, -2] }
-parts.flame = { turn = 12, scale = [1.12, 1.22] }
+parts.candle = { turn = -2, move = [0, -1] }
+parts.flame = { turn = 8, scale = [1.08, 1.1] }
 parts.arm-right = { turn = -10 }
-parts.arm-left = { turn = 60 }
+parts.arm-left = { turn = 48 }
 
 [[speaking.poses]]
 at = 1
@@ -76,39 +76,39 @@ parts.arm-left = { turn = 15 }
 # Working: tilts the other way, the flame wavers from side to side, a hand
 # taps up at its head and a foot taps.
 [working]
-seconds = 1.2
+seconds = 1.35
 
 [[working.poses]]
 at = 0
-parts.candle = { turn = 6, move = [1, 0] }
-parts.flame = { turn = -14, scale = [1.05, 0.92] }
-parts.arm-left = { turn = 135, move = [3, -1] }
+parts.candle = { turn = 3 }
+parts.flame = { turn = -8, scale = [0.88, 0.92] }
+parts.arm-left = { turn = 125, move = [1, 0] }
 parts.foot-right = { turn = 0 }
 
 [[working.poses]]
 at = 0.25
-parts.candle = { turn = 7, move = [1, 0] }
-parts.flame = { turn = -4, scale = [1.05, 0.92] }
-parts.arm-left = { turn = 120, move = [3, -1] }
-parts.foot-right = { turn = -18 }
+parts.candle = { turn = 4 }
+parts.flame = { turn = -2, scale = [0.92, 0.98] }
+parts.arm-left = { turn = 112, move = [1, 0] }
+parts.foot-right = { turn = -12 }
 
 [[working.poses]]
 at = 0.5
-parts.candle = { turn = 6, move = [1, 0] }
-parts.flame = { turn = 10, scale = [1.05, 0.92] }
-parts.arm-left = { turn = 135, move = [3, -1] }
+parts.candle = { turn = 3 }
+parts.flame = { turn = 6, scale = [0.88, 0.92] }
+parts.arm-left = { turn = 125, move = [1, 0] }
 parts.foot-right = { turn = 0 }
 
 [[working.poses]]
 at = 0.75
-parts.candle = { turn = 7, move = [1, 0] }
-parts.flame = { turn = -4, scale = [1.05, 0.92] }
-parts.arm-left = { turn = 120, move = [3, -1] }
-parts.foot-right = { turn = -18 }
+parts.candle = { turn = 4 }
+parts.flame = { turn = -2, scale = [0.92, 0.98] }
+parts.arm-left = { turn = 112, move = [1, 0] }
+parts.foot-right = { turn = -12 }
 
 [[working.poses]]
 at = 1
-parts.candle = { turn = 6, move = [1, 0] }
-parts.flame = { turn = -14, scale = [1.05, 0.92] }
-parts.arm-left = { turn = 135, move = [3, -1] }
+parts.candle = { turn = 3 }
+parts.flame = { turn = -8, scale = [0.88, 0.92] }
+parts.arm-left = { turn = 125, move = [1, 0] }
 parts.foot-right = { turn = 0 }

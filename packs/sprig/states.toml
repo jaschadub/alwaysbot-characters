@@ -38,7 +38,7 @@ parts.vine-right = { turn = -145, move = [-2, -1] }
 
 # Speaking: the leaves flutter on every beat while the vines gesture.
 [speaking]
-seconds = 0.6
+seconds = 0.8
 
 [[speaking.poses]]
 at = 0
@@ -87,7 +87,7 @@ parts.vine-left = { turn = 15 }
 # Working: the leaves droop and tilt the other way, a vine taps the pot's
 # rim and a root taps the ground.
 [working]
-seconds = 1.2
+seconds = 1.3
 
 [[working.poses]]
 at = 0

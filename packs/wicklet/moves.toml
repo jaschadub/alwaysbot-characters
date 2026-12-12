@@ -5,8 +5,8 @@
 # facing right. Versions of AlwaysBot from before moves ignore this file.
 
 [traits]
-walk_speed = 0.85
-show_off = 1.0
+walk_speed = 0.68
+show_off = 0.7
 
 # Takes a breath, stands tall with its chest out, and the flame grows big
 # and steady.
@@ -16,7 +16,7 @@ seconds = 2.6
 
 [[moves.poses]]
 at = 0.16
-body = { move = [0, 2], scale = [1.03, 0.95] }
+body = { move = [0, 2] }
 parts.flame = { scale = [0.9, 0.85] }
 parts.arm-left = { turn = -8 }
 parts.arm-right = { turn = 8 }
@@ -24,8 +24,8 @@ parts.arm-right = { turn = 8 }
 [[moves.poses]]
 at = 0.38
 ease = "out"
-body = { move = [0, -3], scale = [1.03, 1.06] }
-parts.flame = { scale = [1.3, 1.55] }
+body = { move = [0, -2] }
+parts.flame = { scale = [1.15, 1.16] }
 parts.arm-left = { turn = 28 }
 parts.arm-right = { turn = -28 }
 parts.foot-left = { turn = 8 }
@@ -34,12 +34,19 @@ parts.foot-right = { turn = -8 }
 [[moves.poses]]
 at = 0.8
 ease = "linear"
-body = { move = [0, -3], scale = [1.03, 1.06] }
-parts.flame = { scale = [1.34, 1.6] }
+body = { move = [0, -2] }
+parts.flame = { scale = [1.18, 1.18] }
 parts.arm-left = { turn = 30 }
 parts.arm-right = { turn = -30 }
 parts.foot-left = { turn = 8 }
 parts.foot-right = { turn = -8 }
+
+[[moves.poses]]
+at = 0.9
+parts.flame = { turn = -4, scale = [0.96, 1.06] }
+
+[[moves.poses]]
+at = 1
 
 # The knees knock and shake, but the flame stays tall and still.
 [[moves]]
@@ -128,7 +135,7 @@ parts.arm-right = { turn = 12 }
 at = 0.86
 ease = "out"
 body = { move = [0, -2] }
-parts.flame = { scale = [1.15, 1.35] }
+parts.flame = { scale = [1.1, 1.16] }
 parts.arm-left = { turn = 15 }
 parts.arm-right = { turn = -15 }
 

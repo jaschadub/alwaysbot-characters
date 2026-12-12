@@ -1,6 +1,6 @@
 [traits]
-walk_speed = 0.9
-show_off = 1.15
+walk_speed = 1.05
+show_off = 1.1
 
 [[moves]]
 name = "jingle-hop"
@@ -48,6 +48,10 @@ body = { move = [0, 2], scale = [1.03, 0.98] }
 parts.bell = { turn = 18 }
 
 [[moves.poses]]
+at = 0.94
+parts.bell = { turn = -8 }
+
+[[moves.poses]]
 at = 1
 
 [[moves]]
@@ -80,6 +84,10 @@ parts.arm-right = { turn = -100 }
 parts.ear-left = { turn = 10 }
 parts.ear-right = { turn = -10 }
 parts.bell = { turn = -10 }
+
+[[moves.poses]]
+at = 0.87
+parts.bell = { turn = 6 }
 
 [[moves.poses]]
 at = 1

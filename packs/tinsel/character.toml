@@ -82,9 +82,9 @@ image = "arm.svg"
 flip = true
 x = 16
 y = 78
-width = 18
+width = 20
 height = 34
-pivot = [10, 4]
+pivot = [12, 4]
 edge = true
 
 [[parts]]
@@ -92,9 +92,9 @@ name = "arm-right"
 role = "arm"
 side = "right"
 image = "arm.svg"
-x = 70
+x = 68
 y = 78
-width = 18
+width = 20
 height = 34
 pivot = [8, 4]
 edge = true
@@ -138,13 +138,13 @@ pivot = [4, 13]
 [[parts]]
 name = "bell"
 parent = "head"
-role = "light"
+role = "extra"
 image = "bell.svg"
-x = 51
+x = 49
 y = 19
-width = 12
-height = 14
-pivot = [6, 1]
+width = 16
+height = 18
+pivot = [8, 1]
 
 [[parts]]
 name = "cheek-left"
