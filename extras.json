@@ -100,6 +100,17 @@
       ],
       "popularity": 0
     },
+    "symbi": {
+      "added": "2026-12-13",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 137,
+          "sha256": "349ca899831d090f10c3e7193231f6bf289da79f70f570e725730ef01931c96d"
+        }
+      ],
+      "popularity": 0
+    },
     "tinsel": {
       "added": "2026-12-09",
       "files": [

@@ -503,6 +503,77 @@
       }
     },
     {
+      "id": "symbi",
+      "name": "Symbi",
+      "description": "Symbi, the official Symbiont mascot: a friendly green-and-cyan circuit companion with curious antennae.",
+      "author": "Jascha Wanger (https://jascha.me)",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/jaschadub/alwaysbot-characters/tree/main/packs/symbi",
+      "revision": "3e68f5ba65c8",
+      "files": [
+        {
+          "name": "character.toml",
+          "bytes": 2062,
+          "sha256": "3e6b3a41574cc063e52e9b615183d5d400d09b354020e3fc1298f22b6c0b5e3e"
+        },
+        {
+          "name": "antenna-left.svg",
+          "bytes": 270,
+          "sha256": "038a784a2b230f86319ed414eabb1db1d632488c41c2537735201b9e314d103c"
+        },
+        {
+          "name": "antenna-right.svg",
+          "bytes": 271,
+          "sha256": "373427a073df3fc98bc64b9dfe9aa68559a5eb3d1b76c4a254b5a62409ec22d4"
+        },
+        {
+          "name": "arm-left.svg",
+          "bytes": 452,
+          "sha256": "86aa6e2a414ecbf31d69e7214ec36553c8bbc83d453a27348e5626ad6dd29bee"
+        },
+        {
+          "name": "arm-right.svg",
+          "bytes": 265,
+          "sha256": "3a54fb418e8f446bb45f86c269ac30fba9c36f3d57b1b8023b3ebfd65c233a10"
+        },
+        {
+          "name": "head.svg",
+          "bytes": 659,
+          "sha256": "0deab66d20e9a3100ac7bd0274de1ca11ce1e6b20ea196ebdd61d1bd2d57ee4f"
+        },
+        {
+          "name": "leg-left.svg",
+          "bytes": 325,
+          "sha256": "d46437e262b62f36863a59ee66ebb3500bfe2f979e2a914cec3723c3e264fcea"
+        },
+        {
+          "name": "leg-right.svg",
+          "bytes": 325,
+          "sha256": "577cce89bcd4949a01a3013557cc250a321612a54494930575d9849d8ac06b3a"
+        },
+        {
+          "name": "moves.toml",
+          "bytes": 1983,
+          "sha256": "8f7ecd6981b11cb8ee7265df0df86c4b609e5b7ba61ea02e378eb177ed810ed7"
+        },
+        {
+          "name": "states.toml",
+          "bytes": 3126,
+          "sha256": "313f24198862001e70f42b804f4696cfb1f1d1c27f6cc8ac17296a2adf89693c"
+        },
+        {
+          "name": "torso.svg",
+          "bytes": 861,
+          "sha256": "d5b1795b11aea8fe63dba8f26dedec02b53fac6809d080fce131944de07ad87a"
+        }
+      ],
+      "preview": {
+        "name": "preview.png",
+        "bytes": 24933,
+        "sha256": "0a5cc7579c70f722fd0dedd94c7ad0014c15f6ee09da375862321285ff5ca73f"
+      }
+    },
+    {
       "id": "tinsel",
       "name": "Tinsel",
       "description": "A merry workshop elf with a crooked bell cap, peppermint stockings, and one more present to finish.",
