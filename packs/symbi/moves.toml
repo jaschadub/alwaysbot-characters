@@ -1,0 +1,95 @@
+[traits]
+walk_speed = 0.85
+show_off = 0.8
+
+[[moves]]
+name = "signal-hello"
+seconds = 2.0
+moods = ["happy"]
+
+[[moves.poses]]
+at = 0.18
+parts.arm-right = { turn = -100, move = [6, 0] }
+parts.antenna-left = { turn = -10 }
+parts.antenna-right = { turn = 10 }
+
+[[moves.poses]]
+at = 0.32
+parts.arm-right = { turn = -125, move = [6, 0] }
+parts.antenna-left = { turn = 8 }
+parts.antenna-right = { turn = -8 }
+
+[[moves.poses]]
+at = 0.47
+parts.arm-right = { turn = -95, move = [6, 0] }
+parts.antenna-left = { turn = -8 }
+parts.antenna-right = { turn = 8 }
+
+[[moves.poses]]
+at = 0.62
+parts.arm-right = { turn = -125, move = [6, 0] }
+parts.antenna-left = { turn = 6 }
+parts.antenna-right = { turn = -6 }
+
+[[moves.poses]]
+at = 0.78
+parts.arm-right = { turn = -95, move = [6, 0] }
+parts.antenna-left = { turn = -4 }
+parts.antenna-right = { turn = 4 }
+
+[[moves.poses]]
+at = 0.93
+parts.antenna-left = { turn = 2 }
+parts.antenna-right = { turn = -2 }
+
+[[moves.poses]]
+at = 1
+
+[[moves]]
+name = "sync-hop"
+seconds = 1.7
+moods = ["excited"]
+
+[[moves.poses]]
+at = 0.18
+body = { move = [0, 3] }
+parts.arm-left = { turn = -15 }
+parts.arm-right = { turn = 15 }
+parts.antenna-left = { turn = -16 }
+parts.antenna-right = { turn = 16 }
+
+[[moves.poses]]
+at = 0.38
+ease = "out"
+body = { move = [0, -13] }
+parts.arm-left = { turn = 80 }
+parts.arm-right = { turn = -80 }
+parts.leg-left = { turn = 12 }
+parts.leg-right = { turn = -12 }
+parts.antenna-left = { turn = 10 }
+parts.antenna-right = { turn = -10 }
+
+[[moves.poses]]
+at = 0.55
+ease = "in"
+body = { move = [0, 2] }
+parts.arm-left = { turn = 25 }
+parts.arm-right = { turn = -25 }
+parts.antenna-left = { turn = -20 }
+parts.antenna-right = { turn = 20 }
+
+[[moves.poses]]
+at = 0.7
+body = { move = [0, -2] }
+parts.arm-left = { turn = 12 }
+parts.arm-right = { turn = -12 }
+parts.antenna-left = { turn = 8 }
+parts.antenna-right = { turn = -8 }
+
+[[moves.poses]]
+at = 0.86
+parts.antenna-left = { turn = -4 }
+parts.antenna-right = { turn = 4 }
+
+[[moves.poses]]
+at = 1

@@ -1,0 +1,118 @@
+# A calm receiving pose, quick conversational beats, and slower circuit taps.
+# Dark drawn-on eyes stay dark. Each loop closes on its opening pose.
+[listening]
+seconds = 1.8
+
+[[listening.poses]]
+at = 0
+body = { turn = -2 }
+parts.head = { turn = -2 }
+parts.antenna-left = { turn = 7, scale = [1, 1.12] }
+parts.antenna-right = { turn = -7, scale = [1, 1.12] }
+parts.arm-right = { turn = -135, move = [8, 0] }
+
+[[listening.poses]]
+at = 0.5
+body = { turn = -2 }
+parts.head = { turn = -3 }
+parts.antenna-left = { turn = 9, scale = [1, 1.14] }
+parts.antenna-right = { turn = -9, scale = [1, 1.14] }
+parts.arm-right = { turn = -138, move = [8, 0] }
+
+[[listening.poses]]
+at = 1
+body = { turn = -2 }
+parts.head = { turn = -2 }
+parts.antenna-left = { turn = 7, scale = [1, 1.12] }
+parts.antenna-right = { turn = -7, scale = [1, 1.12] }
+parts.arm-right = { turn = -135, move = [8, 0] }
+
+[speaking]
+seconds = 0.7
+
+[[speaking.poses]]
+at = 0
+parts.arm-left = { turn = 18 }
+parts.arm-right = { turn = -18 }
+parts.antenna-left = { turn = -6 }
+parts.antenna-right = { turn = 6 }
+
+[[speaking.poses]]
+at = 0.25
+ease = "out"
+parts.head = { move = [0, -1] }
+parts.arm-left = { turn = 18 }
+parts.arm-right = { turn = -65 }
+parts.antenna-left = { turn = -9 }
+parts.antenna-right = { turn = 3 }
+
+[[speaking.poses]]
+at = 0.5
+parts.arm-left = { turn = 18 }
+parts.arm-right = { turn = -18 }
+parts.antenna-left = { turn = -6 }
+parts.antenna-right = { turn = 6 }
+
+[[speaking.poses]]
+at = 0.75
+ease = "out"
+parts.head = { move = [0, -1] }
+parts.arm-left = { turn = 65 }
+parts.arm-right = { turn = -18 }
+parts.antenna-left = { turn = -3 }
+parts.antenna-right = { turn = 9 }
+
+[[speaking.poses]]
+at = 1
+parts.arm-left = { turn = 18 }
+parts.arm-right = { turn = -18 }
+parts.antenna-left = { turn = -6 }
+parts.antenna-right = { turn = 6 }
+
+[working]
+seconds = 1.2
+
+[[working.poses]]
+at = 0
+parts.head = { turn = 3 }
+parts.antenna-left = { turn = -18, scale = [1, 0.85] }
+parts.antenna-right = { turn = 18, scale = [1, 0.85] }
+parts.arm-left = { turn = -30 }
+parts.arm-right = { turn = 28 }
+parts.leg-right = { turn = 0 }
+
+[[working.poses]]
+at = 0.25
+parts.head = { turn = 4 }
+parts.antenna-left = { turn = -24, scale = [1, 0.85] }
+parts.antenna-right = { turn = 14, scale = [1, 0.85] }
+parts.arm-left = { turn = -42 }
+parts.arm-right = { turn = 24 }
+parts.leg-right = { turn = -10 }
+
+[[working.poses]]
+at = 0.5
+parts.head = { turn = 3 }
+parts.antenna-left = { turn = -18, scale = [1, 0.85] }
+parts.antenna-right = { turn = 18, scale = [1, 0.85] }
+parts.arm-left = { turn = -30 }
+parts.arm-right = { turn = 28 }
+parts.leg-right = { turn = 0 }
+
+[[working.poses]]
+at = 0.75
+parts.head = { turn = 4 }
+parts.antenna-left = { turn = -14, scale = [1, 0.85] }
+parts.antenna-right = { turn = 24, scale = [1, 0.85] }
+parts.arm-left = { turn = -42 }
+parts.arm-right = { turn = 24 }
+parts.leg-right = { turn = -10 }
+
+[[working.poses]]
+at = 1
+parts.head = { turn = 3 }
+parts.antenna-left = { turn = -18, scale = [1, 0.85] }
+parts.antenna-right = { turn = 18, scale = [1, 0.85] }
+parts.arm-left = { turn = -30 }
+parts.arm-right = { turn = 28 }
+parts.leg-right = { turn = 0 }
