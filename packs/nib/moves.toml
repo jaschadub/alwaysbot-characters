@@ -1,0 +1,190 @@
+[traits]
+walk_speed = 1.1
+show_off = 1.2
+
+[[moves]]
+name = "dial-up-shuffle"
+seconds = 3.2
+moods = ["happy", "excited"]
+
+[[moves.poses]]
+at = 0.08
+body = { move = [0, 2], scale = [1.04, 0.96] }
+parts.arm-left = { turn = 65, move = [-4, 0] }
+parts.arm-right = { turn = -65, move = [4, 0] }
+
+[[moves.poses]]
+at = 0.16
+ease = "out"
+body = { turn = -7, move = [-5, -5] }
+parts.head = { turn = 4 }
+parts.arm-left = { turn = 105, move = [-4, 0] }
+parts.arm-right = { turn = -65, move = [4, 0] }
+parts.leg-left = { turn = 45 }
+parts.leg-right = { turn = 8 }
+parts.ear-left = { turn = -12 }
+parts.ear-right = { turn = -12 }
+
+[[moves.poses]]
+at = 0.24
+ease = "in"
+body = { move = [0, 1], scale = [1.04, 0.96] }
+parts.arm-left = { turn = 80, move = [-4, 0] }
+parts.arm-right = { turn = -80, move = [4, 0] }
+parts.ear-left = { turn = -8 }
+parts.ear-right = { turn = 8 }
+
+[[moves.poses]]
+at = 0.32
+ease = "out"
+body = { turn = 7, move = [5, -5] }
+parts.head = { turn = -4 }
+parts.arm-left = { turn = 65, move = [-4, 0] }
+parts.arm-right = { turn = -105, move = [4, 0] }
+parts.leg-left = { turn = -8 }
+parts.leg-right = { turn = -45 }
+parts.ear-left = { turn = 12 }
+parts.ear-right = { turn = 12 }
+
+[[moves.poses]]
+at = 0.4
+ease = "in"
+body = { move = [0, 1], scale = [1.04, 0.96] }
+parts.arm-left = { turn = 80, move = [-4, 0] }
+parts.arm-right = { turn = -80, move = [4, 0] }
+parts.ear-left = { turn = -8 }
+parts.ear-right = { turn = 8 }
+
+[[moves.poses]]
+at = 0.48
+ease = "out"
+body = { turn = -7, move = [-5, -5] }
+parts.head = { turn = 4 }
+parts.arm-left = { turn = 105, move = [-4, 0] }
+parts.arm-right = { turn = -65, move = [4, 0] }
+parts.leg-left = { turn = 45 }
+parts.leg-right = { turn = 8 }
+parts.ear-left = { turn = -12 }
+parts.ear-right = { turn = -12 }
+
+[[moves.poses]]
+at = 0.56
+ease = "in"
+body = { move = [0, 1], scale = [1.04, 0.96] }
+parts.arm-left = { turn = 80, move = [-4, 0] }
+parts.arm-right = { turn = -80, move = [4, 0] }
+parts.ear-left = { turn = -8 }
+parts.ear-right = { turn = 8 }
+
+[[moves.poses]]
+at = 0.64
+ease = "out"
+body = { turn = 7, move = [5, -5] }
+parts.head = { turn = -4 }
+parts.arm-left = { turn = 65, move = [-4, 0] }
+parts.arm-right = { turn = -105, move = [4, 0] }
+parts.leg-left = { turn = -8 }
+parts.leg-right = { turn = -45 }
+parts.ear-left = { turn = 12 }
+parts.ear-right = { turn = 12 }
+
+[[moves.poses]]
+at = 0.72
+ease = "in"
+body = { move = [0, 3], scale = [1.06, 0.94] }
+parts.arm-left = { turn = 35, move = [-4, 0] }
+parts.arm-right = { turn = -35, move = [4, 0] }
+
+[[moves.poses]]
+at = 0.8
+ease = "out"
+body = { move = [0, -12] }
+parts.arm-left = { turn = 120, move = [-4, 0] }
+parts.arm-right = { turn = -120, move = [4, 0] }
+parts.leg-left = { turn = 16 }
+parts.leg-right = { turn = -16 }
+parts.ear-left = { turn = 8 }
+parts.ear-right = { turn = -8 }
+
+[[moves.poses]]
+at = 0.87
+ease = "in"
+body = { move = [0, 2], scale = [1.04, 0.96] }
+parts.arm-left = { turn = 60, move = [-4, 0] }
+parts.arm-right = { turn = -60, move = [4, 0] }
+parts.ear-left = { turn = -12 }
+parts.ear-right = { turn = 12 }
+
+[[moves.poses]]
+at = 0.94
+ease = "out"
+body = { move = [0, -5] }
+parts.arm-left = { turn = 85, move = [-4, 0] }
+parts.arm-right = { turn = -85, move = [4, 0] }
+
+[[moves.poses]]
+at = 1
+ease = "in-out"
+
+
+[[moves]]
+name = "snack-break"
+seconds = 2.2
+moods = ["confused"]
+
+[[moves.poses]]
+at = 0.15
+parts.head = { turn = 1, move = [0, 1] }
+parts.arm-left = { turn = -58, move = [5, 5] }
+parts.arm-right = { turn = 58, move = [-5, 5] }
+parts.ear-left = { turn = -12 }
+parts.ear-right = { turn = 12 }
+
+[[moves.poses]]
+at = 0.3
+parts.head = { turn = -2, move = [0, -1] }
+parts.arm-left = { turn = -58, move = [5, 5] }
+parts.arm-right = { turn = 58, move = [-5, 5] }
+parts.ear-left = { turn = -12 }
+parts.ear-right = { turn = 12 }
+
+[[moves.poses]]
+at = 0.42
+parts.head = { turn = 2, move = [0, 1] }
+parts.arm-left = { turn = -58, move = [5, 5] }
+parts.arm-right = { turn = 58, move = [-5, 5] }
+parts.ear-left = { turn = -12 }
+parts.ear-right = { turn = 12 }
+
+[[moves.poses]]
+at = 0.54
+parts.head = { turn = -2, move = [0, -1] }
+parts.arm-left = { turn = -58, move = [5, 5] }
+parts.arm-right = { turn = 58, move = [-5, 5] }
+parts.ear-left = { turn = -12 }
+parts.ear-right = { turn = 12 }
+
+[[moves.poses]]
+at = 0.66
+parts.head = { turn = 2, move = [0, 1] }
+parts.arm-left = { turn = -58, move = [5, 5] }
+parts.arm-right = { turn = 58, move = [-5, 5] }
+parts.ear-left = { turn = -12 }
+parts.ear-right = { turn = 12 }
+
+[[moves.poses]]
+at = 0.82
+body = { turn = -4 }
+parts.arm-left = { turn = 15 }
+parts.arm-right = { turn = -15 }
+parts.ear-left = { turn = 6 }
+parts.ear-right = { turn = -6 }
+
+[[moves.poses]]
+at = 0.91
+body = { turn = 4 }
+parts.arm-left = { turn = 15 }
+parts.arm-right = { turn = -15 }
+
+[[moves.poses]]
+at = 1
