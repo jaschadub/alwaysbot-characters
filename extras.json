@@ -34,6 +34,17 @@
       ],
       "popularity": 0
     },
+    "nib": {
+      "added": "2026-12-15",
+      "files": [
+        {
+          "name": "lines.toml",
+          "bytes": 114,
+          "sha256": "70155404c0eafee9911749103e5e1371258c96edeac7fd97459f641056b59c2a"
+        }
+      ],
+      "popularity": 0
+    },
     "nori": {
       "added": "2026-12-10",
       "files": [

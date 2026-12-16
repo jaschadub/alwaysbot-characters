@@ -168,6 +168,61 @@
       }
     },
     {
+      "id": "nib",
+      "name": "Nib",
+      "description": "A honey-colored pocket hamster with enormous cheeks, tiny pink paws, and a dial-up-era dance habit.",
+      "author": "Jascha Wanger (https://jascha.me)",
+      "license": "CC0-1.0",
+      "revision": "9f7f28b3c801",
+      "files": [
+        {
+          "name": "character.toml",
+          "bytes": 1679,
+          "sha256": "6a3554331fe2ba6cf59e6f2f7a1ecb006281b61e499aefe883864ad0350ca8bd"
+        },
+        {
+          "name": "arm.svg",
+          "bytes": 431,
+          "sha256": "8b0e1c936bb74495fa7e3c19fd7aba7e0bfdc1e8bc2d0aca0527fac99ecdddea"
+        },
+        {
+          "name": "ear.svg",
+          "bytes": 317,
+          "sha256": "7356bfd1e37313b78a11f72aa217cd9ca261d477367a139f44880b5338ae9280"
+        },
+        {
+          "name": "head.svg",
+          "bytes": 831,
+          "sha256": "369b7cbcae8711f8a702ac05063c7398179f2675b42e4a7ccad5d0d6b428bc85"
+        },
+        {
+          "name": "leg.svg",
+          "bytes": 444,
+          "sha256": "4c6493cc2b78c46383ccf17465940227d6bea5a2f641a682c900c504430699e6"
+        },
+        {
+          "name": "moves.toml",
+          "bytes": 4754,
+          "sha256": "148de0396bf6444abd38a71b0012704e2bdb9948ff154e36095e3770e6ada777"
+        },
+        {
+          "name": "states.toml",
+          "bytes": 3125,
+          "sha256": "73891b513ea38bbfa92e67d3b4aa038f214030a996f34d115fc56a4f23e1ebea"
+        },
+        {
+          "name": "torso.svg",
+          "bytes": 469,
+          "sha256": "5a502cfa9729a87270042e14fef69c594b669070dce9815f58965d6f6fbd72a1"
+        }
+      ],
+      "preview": {
+        "name": "preview.png",
+        "bytes": 22833,
+        "sha256": "65f372bd1cf607180a877686f973b7232cf6590edeb160874e804fce44ae2915"
+      }
+    },
+    {
       "id": "nori",
       "name": "Nori",
       "description": "A little ninja in a plum hood who sneaks about, vanishes in a puff of smoke and tosses a paper star.",
