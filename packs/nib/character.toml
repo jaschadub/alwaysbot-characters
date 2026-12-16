@@ -1,0 +1,126 @@
+# Nib: original SVG artwork and data-only animation poses.
+format = 1
+name = "Nib"
+description = "A honey-colored pocket hamster with enormous cheeks, tiny pink paws, and a dial-up-era dance habit."
+author = "Jascha Wanger (https://jascha.me)"
+license = "CC0-1.0"
+width = 112
+height = 118
+mirror = true
+sit = "crouch"
+crouch = 4
+
+[colors]
+accent = "#d69b47"
+
+[face]
+part = "head"
+x = 22
+y = 20
+width = 52
+height = 38
+screen = false
+eyes = "#352920"
+eye_shape = "round"
+glint = true
+mouth = "#594035"
+mouth_shape = "cat"
+
+[[parts]]
+name = "leg-left"
+role = "leg"
+side = "left"
+image = "leg.svg"
+flip = true
+x = 28
+y = 93
+width = 26
+height = 25
+pivot = [14, 6]
+edge = true
+
+[[parts]]
+name = "leg-right"
+role = "leg"
+side = "right"
+image = "leg.svg"
+x = 58
+y = 93
+width = 26
+height = 25
+pivot = [12, 6]
+edge = true
+
+[[parts]]
+name = "torso"
+role = "torso"
+image = "torso.svg"
+x = 19
+y = 46
+width = 74
+height = 64
+pivot = [37, 57]
+edge = true
+
+[[parts]]
+name = "arm-left"
+role = "arm"
+side = "left"
+image = "arm.svg"
+flip = true
+x = 9
+y = 69
+width = 22
+height = 32
+pivot = [15, 5]
+edge = true
+
+[[parts]]
+name = "arm-right"
+role = "arm"
+side = "right"
+image = "arm.svg"
+x = 81
+y = 69
+width = 22
+height = 32
+pivot = [7, 5]
+edge = true
+
+[[parts]]
+name = "head"
+role = "head"
+image = "head.svg"
+x = 8
+y = 18
+width = 96
+height = 74
+pivot = [48, 65]
+edge = true
+
+[[parts]]
+name = "ear-left"
+parent = "head"
+role = "ear"
+side = "left"
+image = "ear.svg"
+x = 11
+y = -13
+width = 24
+height = 26
+pivot = [16, 22]
+edge = true
+
+[[parts]]
+name = "ear-right"
+parent = "head"
+role = "ear"
+side = "right"
+image = "ear.svg"
+flip = true
+x = 61
+y = -13
+width = 24
+height = 26
+pivot = [8, 22]
+edge = true
