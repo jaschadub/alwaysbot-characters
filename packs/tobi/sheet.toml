@@ -1,0 +1,4 @@
+# How Tobi's Info Sheet looks: a hanging scroll with wooden rods.
+# One of plain, paper, terminal, parchment or scroll. Versions of AlwaysBot
+# from before sheet styles ignore this file.
+style = "scroll"

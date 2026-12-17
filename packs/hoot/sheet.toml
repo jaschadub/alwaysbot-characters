@@ -1,0 +1,4 @@
+# How Professor Hoot's Info Sheet looks: an old letter with a wax seal.
+# One of plain, paper, terminal, parchment or scroll. Versions of AlwaysBot
+# from before sheet styles ignore this file.
+style = "parchment"
