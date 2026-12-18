@@ -27,7 +27,8 @@ request that adds one folder under `packs/`.
 4. **Data only.** Only `character.toml`, the pictures it uses,
    `moves.toml` (its own moves, optional), `lines.toml` (what it says as
    it starts one of its moves, optional), `states.toml` (its looks while
-   listening, speaking and working, and floating; required), `README.md`,
+   listening, speaking and working, and floating; required), `sheet.toml`
+   (the style of its Info Sheet, optional), `README.md`,
    `LICENSE` and
    `preview.png` may be in the folder.
 5. **Clear states.** Someone glancing at the pet must see whether the bot
