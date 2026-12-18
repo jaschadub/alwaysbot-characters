@@ -113,7 +113,7 @@
       "description": "A bookish little owl in round glasses who swivels its head all the way round, naps through the day and hoots with pride.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "e712b2367783",
+      "revision": "297e2dfee310",
       "files": [
         {
           "name": "character.toml",
@@ -694,7 +694,7 @@
       "description": "A pint-sized karate kid in an indigo gi who kicks, punches, spins and bows.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "923403643966",
+      "revision": "c2d771273ee3",
       "files": [
         {
           "name": "character.toml",
