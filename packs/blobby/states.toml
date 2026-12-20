@@ -1,0 +1,72 @@
+# How Blobby shows what the bot is doing. AlwaysBot also draws its own
+# signs beside every character (sound arcs while listening, dots while
+# working); these looks add Blobby's body language. Versions of AlwaysBot
+# from before state looks ignore this file.
+#
+#   listening  leans in with a nub held up by its side, eyes turn mint.
+#   speaking   bounces like jelly to the beat of the words.
+#   working    sways, tapping its chin with the other nub, eyes amber.
+
+[listening]
+seconds = 1.8
+eyes = "#8fedb9"
+
+[[listening.poses]]
+at = 0
+parts.blob = { turn = -6 }
+parts.arm-left = { turn = 145 }
+
+[[listening.poses]]
+at = 0.5
+parts.blob = { turn = -9 }
+parts.arm-left = { turn = 155 }
+
+[[listening.poses]]
+at = 1
+parts.blob = { turn = -6 }
+parts.arm-left = { turn = 145 }
+
+[speaking]
+seconds = 0.6
+
+[[speaking.poses]]
+at = 0
+
+[[speaking.poses]]
+at = 0.5
+ease = "out"
+body = { move = [0, -2], scale = [1.04, 0.97] }
+parts.arm-right = { turn = -50 }
+parts.arm-left = { turn = 30 }
+
+[[speaking.poses]]
+at = 1
+
+[working]
+seconds = 1.2
+eyes = "#ffc861"
+
+[[working.poses]]
+at = 0
+parts.blob = { turn = 5 }
+parts.arm-right = { turn = -140 }
+
+[[working.poses]]
+at = 0.25
+parts.blob = { turn = 6 }
+parts.arm-right = { turn = -152 }
+
+[[working.poses]]
+at = 0.5
+parts.blob = { turn = 3 }
+parts.arm-right = { turn = -140 }
+
+[[working.poses]]
+at = 0.75
+parts.blob = { turn = 6 }
+parts.arm-right = { turn = -152 }
+
+[[working.poses]]
+at = 1
+parts.blob = { turn = 5 }
+parts.arm-right = { turn = -140 }

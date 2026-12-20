@@ -1,0 +1,61 @@
+# Blobby's own moves, read by AlwaysBot versions that have moves; older
+# ones load Blobby without them. Its scenes with the locker are in
+# props.toml.
+
+[traits]
+walk_speed = 0.75
+show_off = 1.2
+
+# A jelly wobble: squash, stretch, squash, settle.
+[[moves]]
+name = "wobble"
+seconds = 1.3
+moods = ["happy", "excited"]
+
+[[moves.poses]]
+at = 0.15
+ease = "out"
+body = { scale = [1.14, 0.88], turn = -3 }
+
+[[moves.poses]]
+at = 0.35
+body = { scale = [0.9, 1.1], turn = 3 }
+parts.arm-left = { turn = 60 }
+parts.arm-right = { turn = -60 }
+
+[[moves.poses]]
+at = 0.55
+body = { scale = [1.08, 0.93], turn = -2 }
+
+[[moves.poses]]
+at = 0.75
+body = { scale = [0.96, 1.04], turn = 1 }
+
+# A melt: it slumps into a puddle, waits, and pulls itself back together.
+[[moves]]
+name = "melt"
+seconds = 2.4
+moods = ["sad"]
+
+[[moves.poses]]
+at = 0.25
+ease = "in"
+body = { scale = [1.45, 0.38] }
+parts.arm-left = { turn = 80 }
+parts.arm-right = { turn = -80 }
+
+[[moves.poses]]
+at = 0.6
+ease = "linear"
+body = { scale = [1.5, 0.34] }
+parts.arm-left = { turn = 85 }
+parts.arm-right = { turn = -85 }
+
+[[moves.poses]]
+at = 0.78
+ease = "out"
+body = { scale = [0.88, 1.16] }
+
+[[moves.poses]]
+at = 0.9
+body = { scale = [1.05, 0.95] }

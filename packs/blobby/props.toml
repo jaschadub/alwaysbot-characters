@@ -1,0 +1,378 @@
+# Blobby's locker and the scenes it plays with it, read by AlwaysBot
+# versions that have props; older ones load Blobby without them.
+#
+# A prop's place is in Blobby's box (84 x 92), or in its parent prop's.
+# The locker stands behind Blobby; its door, with the vents, is in front.
+# The peepers (two eyes for the middle vent) sit in the door, the sleepy
+# "z" above the locker. Every scene keeps the eyes closed and the "z"
+# small until it wants them.
+
+[[props]]
+name = "locker"
+image = "locker.svg"
+layer = "back"
+x = -6
+y = -32
+width = 96
+height = 124
+
+[[props]]
+name = "snore"
+parent = "locker"
+image = "snore.svg"
+x = 68
+y = -22
+width = 24
+height = 26
+pivot = [4, 24]
+
+[[props]]
+name = "door"
+image = "door.svg"
+x = 1
+y = -25
+width = 82
+height = 112
+pivot = [0, 56]
+
+[[props]]
+name = "peepers"
+parent = "door"
+image = "peepers.svg"
+x = 23
+y = 25
+width = 36
+height = 9
+
+[[props]]
+name = "sock"
+image = "sock.svg"
+x = 32
+y = -12
+width = 28
+height = 35
+pivot = [14, 30]
+
+# Going to sleep: into the locker, door shut, eyes in the vent.
+[[scenes]]
+name = "locker-nap"
+when = "sleep"
+seconds = 3.4
+wake_seconds = 1.8
+props = ["locker", "door"]
+
+[[scenes.poses]]
+at = 0
+parts.locker = { move = [-150, 0] }
+parts.door = { move = [-150, 0], scale = [-0.62, 1] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.3
+ease = "out"
+parts.door = { scale = [-0.62, 1] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+parts.blob = { turn = -5 }
+
+[[scenes.poses]]
+at = 0.45
+body = { move = [0, 2], scale = [1.1, 0.88] }
+parts.door = { scale = [-0.62, 1] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.6
+ease = "out"
+body = { move = [0, -18], scale = [0.92, 1.08] }
+parts.door = { scale = [-0.62, 1] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+parts.arm-left = { turn = 130 }
+parts.arm-right = { turn = -130 }
+
+[[scenes.poses]]
+at = 0.72
+ease = "in"
+body = { move = [0, -8], scale = [0.84, 0.84] }
+parts.door = { scale = [-0.62, 1] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.78
+body = { move = [0, -8], scale = [0.84, 0.84] }
+parts.door = { scale = [-0.62, 1] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.9
+ease = "in"
+body = { move = [0, -8], scale = [0.84, 0.84] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.95
+body = { move = [0, -8], scale = [0.84, 0.84] }
+parts.peepers = { scale = [1, 0.15] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 1
+ease = "out"
+body = { move = [0, -8], scale = [0.84, 0.84] }
+parts.snore = { scale = [0, 0] }
+[scenes.sleeping]
+seconds = 6
+
+[[scenes.sleeping.poses]]
+at = 0
+parts.peepers = {}
+parts.snore = { scale = [0, 0] }
+
+[[scenes.sleeping.poses]]
+at = 0.1
+parts.peepers = {}
+parts.snore = { scale = [0, 0] }
+
+[[scenes.sleeping.poses]]
+at = 0.22
+parts.peepers = {}
+parts.snore = { move = [2, -4], scale = [0.6, 0.6] }
+
+[[scenes.sleeping.poses]]
+at = 0.28
+parts.peepers = {}
+parts.snore = { move = [4, -8], scale = [0.8, 0.8] }
+
+[[scenes.sleeping.poses]]
+at = 0.31
+ease = "in"
+parts.peepers = { scale = [1, 0.1] }
+parts.snore = { move = [5, -10], scale = [0.85, 0.85] }
+
+[[scenes.sleeping.poses]]
+at = 0.35
+ease = "out"
+parts.peepers = {}
+parts.snore = { move = [5.5, -12], scale = [0.9, 0.9] }
+
+[[scenes.sleeping.poses]]
+at = 0.42
+parts.peepers = {}
+parts.snore = { move = [6, -14], scale = [1, 1] }
+
+[[scenes.sleeping.poses]]
+at = 0.5
+parts.peepers = { move = [-3, 0] }
+parts.snore = { move = [8, -18], scale = [0.6, 0.6] }
+
+[[scenes.sleeping.poses]]
+at = 0.55
+parts.peepers = { move = [-3, 0] }
+parts.snore = { move = [9, -20], scale = [0, 0] }
+
+[[scenes.sleeping.poses]]
+at = 0.68
+parts.peepers = { move = [-3, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.sleeping.poses]]
+at = 0.75
+parts.peepers = { move = [2, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.sleeping.poses]]
+at = 0.86
+parts.peepers = { move = [2, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.sleeping.poses]]
+at = 0.92
+parts.peepers = {}
+parts.snore = { scale = [0, 0] }
+
+[[scenes.sleeping.poses]]
+at = 1
+parts.peepers = {}
+parts.snore = { scale = [0, 0] }
+# Now and then while you are away: hide and seek in the locker.
+[[scenes]]
+name = "hide-and-seek"
+when = "idle"
+seconds = 6
+props = ["locker", "door"]
+
+[[scenes.poses]]
+at = 0
+parts.locker = { move = [-150, 0] }
+parts.door = { move = [-150, 0], scale = [-0.62, 1] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.12
+ease = "out"
+parts.door = { scale = [-0.62, 1] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.2
+body = { move = [0, 2], scale = [1.1, 0.88] }
+parts.door = { scale = [-0.62, 1] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.28
+ease = "out"
+body = { move = [0, -18], scale = [0.92, 1.08] }
+parts.door = { scale = [-0.62, 1] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+parts.arm-left = { turn = 130 }
+parts.arm-right = { turn = -130 }
+
+[[scenes.poses]]
+at = 0.35
+ease = "in"
+body = { move = [0, -8], scale = [0.84, 0.84] }
+parts.door = { scale = [-0.62, 1] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.42
+ease = "in"
+body = { move = [0, -8], scale = [0.84, 0.84] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.46
+ease = "out"
+body = { move = [0, -8], scale = [0.84, 0.84] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.54
+body = { move = [0, -8], scale = [0.84, 0.84] }
+parts.peepers = { move = [-4, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.62
+body = { move = [0, -8], scale = [0.84, 0.84] }
+parts.peepers = { move = [-4, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.68
+body = { move = [0, -8], scale = [0.84, 0.84] }
+parts.peepers = { move = [4, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.74
+body = { move = [0, -8], scale = [0.84, 0.84] }
+parts.peepers = { move = [4, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.78
+ease = "in"
+body = { move = [0, -8], scale = [0.84, 0.84] }
+parts.door = { turn = -3 }
+parts.peepers = { scale = [1, 0.2] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.82
+ease = "out"
+body = { move = [0, -8], scale = [0.84, 0.84] }
+parts.door = { scale = [-0.62, 1] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.87
+ease = "out"
+body = { move = [0, -20], scale = [1.06, 1.06] }
+parts.door = { scale = [-0.62, 1] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+parts.arm-left = { turn = 150 }
+parts.arm-right = { turn = -150 }
+
+[[scenes.poses]]
+at = 0.92
+ease = "in"
+body = { move = [0, 1], scale = [1.08, 0.92] }
+parts.door = { scale = [-0.62, 1] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 1
+ease = "in"
+parts.locker = { move = [-150, 0] }
+parts.door = { move = [-150, 0], scale = [-0.62, 1] }
+parts.peepers = { scale = [1, 0] }
+parts.snore = { scale = [0, 0] }
+# And a lost sock from somebody's locker lands on its head.
+[[scenes]]
+name = "lost-sock"
+when = "idle"
+seconds = 3.2
+props = ["sock"]
+
+[[scenes.poses]]
+at = 0
+parts.sock = { turn = -30, move = [8, -70] }
+
+[[scenes.poses]]
+at = 0.22
+ease = "in"
+parts.sock = {}
+
+[[scenes.poses]]
+at = 0.27
+ease = "out"
+body = { move = [0, 2], scale = [1.08, 0.9] }
+parts.sock = { move = [0, 4] }
+
+[[scenes.poses]]
+at = 0.4
+parts.sock = { turn = 8 }
+parts.blob = { turn = -6 }
+
+[[scenes.poses]]
+at = 0.52
+body = { turn = 7 }
+parts.sock = { turn = 22, move = [3, 0] }
+
+[[scenes.poses]]
+at = 0.62
+body = { turn = -7 }
+parts.sock = { turn = -18, move = [-3, 0] }
+
+[[scenes.poses]]
+at = 0.72
+ease = "out"
+body = { turn = 9 }
+parts.sock = { turn = 130, move = [34, -34] }
+parts.arm-right = { turn = -120 }
+
+[[scenes.poses]]
+at = 0.86
+ease = "in"
+parts.sock = { turn = 250, move = [70, 10], scale = [0.9, 0.9] }
+
+[[scenes.poses]]
+at = 1
+parts.sock = { turn = 330, move = [90, 70], scale = [0.6, 0.6] }
