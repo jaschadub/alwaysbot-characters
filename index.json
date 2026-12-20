@@ -52,6 +52,46 @@
       }
     },
     {
+      "id": "blobby",
+      "name": "Blobby",
+      "description": "The blob.locker mascot. A purple blob who naps in a mint locker, eyes peeking through the vents.",
+      "author": "Jascha Wanger (https://jascha.me)",
+      "license": "CC0-1.0",
+      "revision": "8ed1b8bf4059",
+      "files": [
+        {
+          "name": "character.toml",
+          "bytes": 1724,
+          "sha256": "1e1b6813d570f5348a72a51ef2290fb9cdcdd9b15e84de1b1ffdb751202173a4"
+        },
+        {
+          "name": "arm.svg",
+          "bytes": 401,
+          "sha256": "7fc2d79a68ef01de673d2185f8df09fa51c589b0730cec5071627197574ae614"
+        },
+        {
+          "name": "blob.svg",
+          "bytes": 705,
+          "sha256": "9e18ed78c5d0b2b9d00c1d2fb766cfaee04ae59835e47fdf5e650f5f6b9b7394"
+        },
+        {
+          "name": "moves.toml",
+          "bytes": 1201,
+          "sha256": "167eb403ae14329ea3b1a787bcfa758206e849663032928c881181c1dc596cfb"
+        },
+        {
+          "name": "states.toml",
+          "bytes": 1486,
+          "sha256": "d3d0b92dcbd6a2f799b1a78c1d3e5ad4f4574d1e13428a326760645f774b71b0"
+        }
+      ],
+      "preview": {
+        "name": "preview.png",
+        "bytes": 2154,
+        "sha256": "d004dc8b4ec1bcbbb914159ae3a78ebe3fe4837c79177e6b52194a7cdcb40c70"
+      }
+    },
+    {
       "id": "gopher",
       "name": "Gopher",
       "description": "The Go gopher. Big round eyes, two front teeth and a lot of enthusiasm.",

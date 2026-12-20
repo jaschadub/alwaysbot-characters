@@ -12,6 +12,47 @@
       ],
       "popularity": 0
     },
+    "blobby": {
+      "added": "2026-12-20",
+      "files": [
+        {
+          "name": "door.svg",
+          "bytes": 978,
+          "sha256": "a52c48629be01baf0da3a8388d9b5efe97941e9d048c8614d39f87b7f0e384d1"
+        },
+        {
+          "name": "lines.toml",
+          "bytes": 291,
+          "sha256": "5ef66a4fc55a7f1ba2d6f45deca3a5d68a707ebb87ff76c7840746f786c74156"
+        },
+        {
+          "name": "locker.svg",
+          "bytes": 492,
+          "sha256": "e77a1d2c6c280c19ee9aa0658a4d75155af94a0d2320ea28ff260f05e88608fc"
+        },
+        {
+          "name": "peepers.svg",
+          "bytes": 414,
+          "sha256": "270a96e405edac3900387478d71bee92c23a21dcee6e8d1eee2b9b736f6217a3"
+        },
+        {
+          "name": "props.toml",
+          "bytes": 8220,
+          "sha256": "c2e540904f6f77b32808adbd8441882deda883ebaa308b9692ef28d388190eb8"
+        },
+        {
+          "name": "snore.svg",
+          "bytes": 623,
+          "sha256": "0b323a33f6a12fac5328cdfc6f94bc988fb88980a0c9af24dd33ebb2fa0387a8"
+        },
+        {
+          "name": "sock.svg",
+          "bytes": 608,
+          "sha256": "96a6273daa0a4d44a8f6386411c83cd271785de7efbf47ef31c137421bfb5e7a"
+        }
+      ],
+      "popularity": 0
+    },
     "gopher": {
       "added": "2026-12-08",
       "files": [
