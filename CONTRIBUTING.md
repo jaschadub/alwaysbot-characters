@@ -23,12 +23,14 @@ request that adds one folder under `packs/`.
 3. **Friendly for everyone.** Nothing hateful, sexual, violent or meant to
    scare. It sits on people's desks.
    Signature moves too: a kick or a punch into the air is fine, a move
-   aimed at someone is not.
+   aimed at someone is not. The same goes for scenes with props.
 4. **Data only.** Only `character.toml`, the pictures it uses,
    `moves.toml` (its own moves, optional), `lines.toml` (what it says as
    it starts one of its moves, optional), `states.toml` (its looks while
    listening, speaking and working, and floating; required), `sheet.toml`
-   (the style of its Info Sheet, optional), `README.md`,
+   (the style of its Info Sheet, optional), `props.toml` (props and the
+   short scenes it plays with them, optional) with the pictures it names,
+   `README.md`,
    `LICENSE` and
    `preview.png` may be in the folder.
 5. **Clear states.** Someone glancing at the pet must see whether the bot

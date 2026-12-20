@@ -26,7 +26,9 @@ adds or updates anything on its own.
 A character is data only: a `character.toml`, the pictures it names (SVG,
 PNG or WebP), optionally a `moves.toml` with its own signature moves and a
 `lines.toml` with the short lines it announces them with, a `sheet.toml`
-naming the style of its Info Sheet, and a
+naming the style of its Info Sheet, a `props.toml` with props it brings
+into short scenes (such as a locker it climbs into to sleep) and their
+pictures, and a
 required `states.toml` with its looks while it listens, speaks and works, all plain
 numbers and colors within fixed limits. AlwaysBot never runs anything
 from it. Before a character is
@@ -80,7 +82,7 @@ an open license.
 
 | Path | What it is |
 |---|---|
-| `packs/<name>/` | One character: `character.toml`, its pictures, an optional `moves.toml` (its own moves), an optional `lines.toml` (what it says as it starts one), an optional `sheet.toml` (its Info Sheet's style), a `states.toml` (its looks while listening, speaking and working, required in the store), a `README.md` and an optional `preview.png`. |
+| `packs/<name>/` | One character: `character.toml`, its pictures, an optional `moves.toml` (its own moves), an optional `lines.toml` (what it says as it starts one), an optional `sheet.toml` (its Info Sheet's style), an optional `props.toml` (props and scenes with them), a `states.toml` (its looks while listening, speaking and working, required in the store), a `README.md` and an optional `preview.png`. |
 | `index.json` | The list AlwaysBot reads. Built by the workflow; do not edit it by hand. It only ever holds fields every released AlwaysBot knows, so older versions keep working. |
 | `extras.json` | More about each character (the day it joined the store, its votes and featured rank), read by newer AlwaysBots and the gallery. Built by the workflow too. |
 | `ranking.json` | Which issue holds each character's votes, and the featured picks. Maintainers edit it. |

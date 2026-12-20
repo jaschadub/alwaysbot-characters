@@ -1,0 +1,92 @@
+# Blobby, the blob.locker mascot: a purple blob with big round eyes who
+# lives in a mint locker. Drawn for AlwaysBot after the blob.locker logo.
+# Its moves are in moves.toml, its looks while it listens, speaks and
+# works in states.toml, and its locker in props.toml: it climbs in to
+# sleep, with only its eyes showing through the vents.
+format = 1
+name = "Blobby"
+description = "The blob.locker mascot. A purple blob who naps in a mint locker, eyes peeking through the vents."
+author = "Jascha Wanger (https://jascha.me)"
+license = "CC0-1.0"
+width = 84
+height = 92
+mirror = true
+sit = "crouch"
+crouch = 3
+
+[colors]
+blush = "#ff8fd0"
+accent = "#8f2bff"               # the chat's color: Blobby's purple
+
+# Cream eyes with dark pupils, as on the locker logo; moods still color
+# them.
+[face]
+part = "blob"
+x = 11
+y = 13
+width = 54
+height = 39
+screen = false
+rest_eyes = "#fbf3dc"
+eye_shape = "round"
+pupils = true
+glint = true
+mouth = "#2a0a52"
+
+# Two little nubs of arms behind a body that is all blob: the body carries
+# the face, so it has the head's role and bobs as Blobby glides along.
+
+[[parts]]
+name = "arm-left"
+role = "arm"
+side = "left"
+image = "arm.svg"
+flip = true
+x = 3
+y = 44
+width = 16
+height = 20
+pivot = [8, 3]
+
+[[parts]]
+name = "arm-right"
+role = "arm"
+side = "right"
+image = "arm.svg"
+x = 65
+y = 44
+width = 16
+height = 20
+pivot = [8, 3]
+
+[[parts]]
+name = "blob"
+role = "head"
+image = "blob.svg"
+x = 4
+y = 12
+width = 76
+height = 80
+pivot = [38, 76]
+
+[[parts]]
+name = "cheek-left"
+parent = "blob"
+role = "cheek"
+x = 9
+y = 42
+width = 9
+height = 4
+fill = "blush"
+radius = "50%"
+
+[[parts]]
+name = "cheek-right"
+parent = "blob"
+role = "cheek"
+x = 58
+y = 42
+width = 9
+height = 4
+fill = "blush"
+radius = "50%"
