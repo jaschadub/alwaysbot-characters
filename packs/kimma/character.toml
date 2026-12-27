@@ -1,0 +1,174 @@
+# KimmA, a young race driver: a mop of dark curls, a black, silver and teal
+# race suit with made-up patches, and a sky blue helmet with green, white and
+# red sweeps, number 12. Drawn afresh in simple shapes, with no team or
+# sponsor marks. His own moves are in moves.toml and his scenes with the
+# helmet and the car in props.toml.
+format = 1
+name = "KimmA"
+description = "A young race driver with a mop of curls who puts his helmet on, lights up the tires and lifts the trophy."
+author = "Jascha Wanger (https://jascha.me)"
+license = "CC0-1.0"
+width = 86
+height = 116
+mirror = true
+sit = "legs-forward"
+
+[colors]
+blush = "#ec907c"
+accent = "#00a19b"               # the chat's color: the teal of the suit
+
+[face]
+part = "head"
+x = 16
+y = 29
+width = 32
+height = 23
+screen = false
+rest_eyes = "#2a2433"
+eye_shape = "round"
+glint = true
+mouth = "#7a2f2a"
+
+# Parts are drawn in this order: later parts cover earlier ones. The head
+# is always drawn over the rest.
+
+[[parts]]
+name = "leg-left"
+role = "leg"
+side = "left"
+image = "leg.svg"
+x = 28
+y = 90
+width = 16
+height = 26
+pivot = [7, 3]
+shadow = true
+
+[[parts]]
+name = "leg-right"
+role = "leg"
+side = "right"
+image = "leg.svg"
+x = 44
+y = 90
+width = 16
+height = 26
+pivot = [7, 3]
+shadow = true
+
+[[parts]]
+name = "torso"
+role = "torso"
+image = "torso.svg"
+x = 24
+y = 56
+width = 38
+height = 36
+pivot = [19, 33]
+shadow = true
+
+[[parts]]
+name = "arm-left"
+role = "arm"
+side = "left"
+image = "arm.svg"
+flip = true
+x = 17
+y = 58
+width = 12
+height = 30
+pivot = [6, 4]
+shadow = true
+
+# His helmet, carried in his left hand. It goes away while he wears it or
+# needs both hands.
+[[parts]]
+name = "helmet-held"
+parent = "arm-left"
+role = "extra"
+image = "helmet-held.svg"
+x = -9
+y = 20
+width = 27
+height = 25
+pivot = [13, 4]
+shadow = true
+
+[[parts]]
+name = "arm-right"
+role = "arm"
+side = "right"
+image = "arm.svg"
+x = 57
+y = 58
+width = 12
+height = 30
+pivot = [6, 4]
+shadow = true
+
+# The trophy, the bottle and its fizz wait behind his head until a move
+# brings them out.
+[[parts]]
+name = "trophy"
+role = "extra"
+image = "trophy.svg"
+x = 30
+y = 14
+width = 26
+height = 34
+pivot = [13, 30]
+edge = true
+
+[[parts]]
+name = "fizz"
+role = "extra"
+image = "fizz.svg"
+x = 28
+y = 12
+width = 30
+height = 34
+pivot = [15, 33]
+
+[[parts]]
+name = "bottle"
+role = "extra"
+image = "bottle.svg"
+x = 38
+y = 16
+width = 10
+height = 28
+pivot = [5, 24]
+edge = true
+
+[[parts]]
+name = "head"
+role = "head"
+image = "head.svg"
+x = 11
+y = 0
+width = 64
+height = 58
+pivot = [32, 55]
+shadow = true
+
+[[parts]]
+name = "cheek-left"
+parent = "head"
+role = "cheek"
+x = 15
+y = 44
+width = 8
+height = 4
+fill = "blush"
+radius = "50%"
+
+[[parts]]
+name = "cheek-right"
+parent = "head"
+role = "cheek"
+x = 41
+y = 44
+width = 8
+height = 4
+fill = "blush"
+radius = "50%"

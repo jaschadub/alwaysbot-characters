@@ -1,0 +1,657 @@
+# KimmA's helmet and car and the scenes he plays with them, read by
+# AlwaysBot versions that have props; older ones load him without them.
+#
+# A prop's place is in his box (86 x 116), or in its parent prop's. The
+# helmet's place is on his head, turning about the same point; it starts in
+# his hand, where the small one he carries (a part) steps aside for it.
+
+[[props]]
+name = "car"
+image = "car.svg"
+x = -10
+y = 66
+width = 132
+height = 48
+pivot = [66, 46]
+
+[[props]]
+name = "wheel-rear"
+image = "wheel.svg"
+parent = "car"
+x = 14
+y = 20
+width = 30
+height = 30
+
+[[props]]
+name = "wheel-front"
+image = "wheel.svg"
+parent = "car"
+x = 92
+y = 20
+width = 30
+height = 30
+
+[[props]]
+name = "smoke"
+image = "smoke.svg"
+x = -52
+y = 68
+width = 72
+height = 48
+pivot = [62, 44]
+
+[[props]]
+name = "wheel-gun"
+image = "wheel-gun.svg"
+flip = true
+x = 70
+y = 84
+width = 22
+height = 20
+
+[[props]]
+name = "helmet"
+image = "helmet.svg"
+x = 9
+y = -5
+width = 68
+height = 64
+pivot = [34, 60]
+
+[[props]]
+name = "visor"
+image = "visor.svg"
+parent = "helmet"
+x = 8
+y = 21
+width = 52
+height = 32
+pivot = [26, 4]
+
+[[props]]
+name = "helmet-side"
+image = "helmet-side.svg"
+x = 9
+y = -5
+width = 68
+height = 64
+pivot = [34, 60]
+
+# Helmet on: up from his hand, over the curls, visor down, a nod and a wave,
+# then off again.
+[[scenes]]
+name = "helmet"
+when = "idle"
+seconds = 6
+props = ["helmet"]
+
+[[scenes.poses]]
+at = 0
+parts.helmet = { move = [-21.5, 46.7], scale = [0.4, 0.4] }
+parts.visor = {}
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.1
+ease = "out"
+parts.helmet = { move = [0, 58], scale = [0.6, 0.6] }
+parts.visor = {}
+parts.arm-left = { turn = -35 }
+parts.arm-right = { turn = 35 }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.17
+parts.helmet = { move = [0, 58], scale = [0.6, 0.6] }
+parts.visor = { move = [0, -9], scale = [1, 0.3] }
+parts.arm-left = { turn = -35 }
+parts.arm-right = { turn = 35 }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.29
+parts.helmet = { turn = 0, move = [0, -46], scale = [1, 1] }
+parts.visor = { move = [0, -9], scale = [1, 0.3] }
+parts.arm-left = { turn = 150, scale = [1, 1.35] }
+parts.arm-right = { turn = -150, scale = [1, 1.35] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.38
+ease = "in"
+parts.helmet = { move = [0, 0], scale = [1, 1] }
+parts.visor = { move = [0, -9], scale = [1, 0.3] }
+parts.arm-left = { turn = 150, scale = [1, 1.35] }
+parts.arm-right = { turn = -150, scale = [1, 1.35] }
+parts.head = { move = [0, 0], scale = [0.96, 0.96] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.41
+ease = "out"
+parts.helmet = { move = [0, 1], scale = [1.04, 0.96] }
+parts.visor = { move = [0, -9], scale = [1, 0.3] }
+parts.head = { move = [0, 1], scale = [0.96, 0.96] }
+body = {}
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.5
+parts.helmet = {}
+parts.visor = { move = [0, -9], scale = [1, 0.3] }
+parts.head = { scale = [0.96, 0.96] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.54
+ease = "in"
+parts.helmet = {}
+parts.visor = {}
+parts.head = { scale = [0.96, 0.96] }
+parts.arm-right = { turn = -150, scale = [1, 1.3] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.6
+ease = "out"
+parts.helmet = { turn = -6 }
+parts.visor = {}
+parts.head = { turn = -6, scale = [0.96, 0.96] }
+parts.arm-right = { turn = -115, scale = [1, 1.15] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.66
+parts.helmet = { turn = 6 }
+parts.visor = {}
+parts.head = { turn = 6, scale = [0.96, 0.96] }
+parts.arm-right = { turn = -100, scale = [1, 1.15] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.72
+parts.helmet = { turn = -4 }
+parts.visor = {}
+parts.head = { turn = -4, scale = [0.96, 0.96] }
+parts.arm-right = { turn = -115, scale = [1, 1.15] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.78
+parts.helmet = {}
+parts.visor = { move = [0, -9], scale = [1, 0.3] }
+parts.head = { scale = [0.96, 0.96] }
+parts.arm-right = { turn = -150, scale = [1, 1.3] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.86
+parts.helmet = { move = [0, -46] }
+parts.visor = { move = [0, -9], scale = [1, 0.3] }
+parts.arm-left = { turn = 150, scale = [1, 1.35] }
+parts.arm-right = { turn = -150, scale = [1, 1.35] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.94
+parts.helmet = { move = [0, 58], scale = [0.6, 0.6] }
+parts.visor = {}
+parts.arm-left = { turn = -35 }
+parts.arm-right = { turn = 35 }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 1
+parts.helmet = { move = [-21.5, 46.7], scale = [0.4, 0.4] }
+parts.visor = {}
+parts.helmet-held = { scale = [0, 0] }
+
+# Burnout: the car rolls in, he hops in, sits low facing the
+# way it drives, lights up the rear tires and shoots off, then hops back out.
+[[scenes]]
+name = "burnout"
+when = "idle"
+seconds = 8
+props = ["car", "smoke", "helmet", "helmet-side"]
+
+[[scenes.poses]]
+at = 0
+parts.car = { move = [-160, 0] }
+parts.wheel-rear = { turn = -360 }
+parts.wheel-front = { turn = -360 }
+parts.visor = {}
+parts.helmet = { move = [-21.5, 46.7], scale = [0.4, 0.4] }
+parts.helmet-side = { move = [-21.5, 46.7], scale = [0, 1] }
+parts.smoke = { scale = [0, 0] }
+parts.head = { scale = [1, 1] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.1
+parts.car = { move = [-90, 0] }
+parts.wheel-rear = { turn = -200 }
+parts.wheel-front = { turn = -200 }
+parts.visor = { move = [0, -9], scale = [1, 0.3] }
+parts.helmet = { move = [0, -46] }
+parts.helmet-side = { move = [0, -46], scale = [0, 1] }
+parts.smoke = { scale = [0, 0] }
+parts.head = { scale = [1, 1] }
+parts.arm-left = { turn = 150, scale = [1, 1.35] }
+parts.arm-right = { turn = -150, scale = [1, 1.35] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.16
+ease = "in"
+parts.car = {}
+parts.wheel-rear = { turn = 0 }
+parts.wheel-front = { turn = 0 }
+parts.visor = { move = [0, -9], scale = [1, 0.3] }
+parts.helmet = {}
+parts.helmet-side = { move = [0, 0], scale = [0, 1] }
+parts.smoke = { scale = [0, 0] }
+parts.head = { scale = [0.96, 0.96] }
+parts.arm-left = { turn = 150, scale = [1, 1.35] }
+parts.arm-right = { turn = -150, scale = [1, 1.35] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.2
+ease = "out"
+parts.car = {}
+parts.wheel-rear = { turn = 0 }
+parts.wheel-front = { turn = 0 }
+parts.visor = {}
+parts.helmet = { move = [0, -26] }
+parts.helmet-side = { move = [0, -26], scale = [0, 1] }
+parts.smoke = { scale = [0, 0] }
+parts.head = { scale = [0.96, 0.96] }
+parts.arm-left = { turn = 120 }
+parts.arm-right = { turn = -120 }
+parts.helmet-held = { scale = [0, 0] }
+body = { move = [0, -26] }
+
+[[scenes.poses]]
+at = 0.25
+ease = "in"
+parts.car = { turn = 0, move = [0, 0] }
+parts.wheel-rear = { turn = 0 }
+parts.wheel-front = { turn = 0 }
+parts.visor = {}
+parts.helmet = { turn = 0, move = [0, 17], scale = [0, 1] }
+parts.helmet-side = { turn = 0, move = [0, 17] }
+parts.smoke = { scale = [0, 0] }
+body = { move = [0, 8], scale = [0.62, 0.85] }
+parts.head = { scale = [0.7, 0.7] }
+parts.leg-left = { scale = [1, 0] }
+parts.leg-right = { scale = [1, 0] }
+parts.arm-left = { turn = -62 }
+parts.arm-right = { turn = -62 }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.29
+parts.car = { turn = 0, move = [0, 0] }
+parts.wheel-rear = { turn = -360 }
+parts.wheel-front = { turn = 0 }
+parts.visor = {}
+parts.helmet = { turn = 0, move = [0, 17], scale = [0, 1] }
+parts.helmet-side = { turn = 0, move = [0, 17] }
+parts.smoke = { scale = [0, 0] }
+body = { move = [0, 8], scale = [0.62, 0.85] }
+parts.head = { scale = [0.7, 0.7] }
+parts.leg-left = { scale = [1, 0] }
+parts.leg-right = { scale = [1, 0] }
+parts.arm-left = { turn = -62 }
+parts.arm-right = { turn = -62 }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.4
+ease = "linear"
+parts.car = { turn = -1, move = [1, 0] }
+parts.wheel-rear = { turn = 360 }
+parts.wheel-front = { turn = 0 }
+parts.visor = {}
+parts.helmet = { turn = -3, move = [1, 17], scale = [0, 1] }
+parts.helmet-side = { turn = -3, move = [1, 17] }
+parts.smoke = { turn = 0, move = [0, 0], scale = [0.7, 0.7] }
+body = { move = [1, 8], scale = [0.62, 0.85] }
+parts.head = { scale = [0.7, 0.7] }
+parts.leg-left = { scale = [1, 0] }
+parts.leg-right = { scale = [1, 0] }
+parts.arm-left = { turn = -62 }
+parts.arm-right = { turn = -62 }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.41
+ease = "snap"
+parts.car = { turn = -1, move = [1, 0] }
+parts.wheel-rear = { turn = -360 }
+parts.wheel-front = { turn = 0 }
+parts.visor = {}
+parts.helmet = { turn = -3, move = [1, 17], scale = [0, 1] }
+parts.helmet-side = { turn = -3, move = [1, 17] }
+parts.smoke = { turn = 0, move = [0, 0], scale = [0.7, 0.7] }
+body = { move = [1, 8], scale = [0.62, 0.85] }
+parts.head = { scale = [0.7, 0.7] }
+parts.leg-left = { scale = [1, 0] }
+parts.leg-right = { scale = [1, 0] }
+parts.arm-left = { turn = -62 }
+parts.arm-right = { turn = -62 }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.52
+ease = "linear"
+parts.car = { turn = 0.5, move = [-1, 0] }
+parts.wheel-rear = { turn = 360 }
+parts.wheel-front = { turn = 0 }
+parts.visor = {}
+parts.helmet = { turn = 2, move = [-1, 17], scale = [0, 1] }
+parts.helmet-side = { turn = 2, move = [-1, 17] }
+parts.smoke = { turn = 4, move = [-6, -2], scale = [1.1, 1.1] }
+body = { move = [-1, 8], scale = [0.62, 0.85] }
+parts.head = { scale = [0.7, 0.7] }
+parts.leg-left = { scale = [1, 0] }
+parts.leg-right = { scale = [1, 0] }
+parts.arm-left = { turn = -62 }
+parts.arm-right = { turn = -62 }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.53
+ease = "snap"
+parts.car = { turn = 0.5, move = [-1, 0] }
+parts.wheel-rear = { turn = -360 }
+parts.wheel-front = { turn = 0 }
+parts.visor = {}
+parts.helmet = { turn = 2, move = [-1, 17], scale = [0, 1] }
+parts.helmet-side = { turn = 2, move = [-1, 17] }
+parts.smoke = { turn = 4, move = [-6, -2], scale = [1.1, 1.1] }
+body = { move = [-1, 8], scale = [0.62, 0.85] }
+parts.head = { scale = [0.7, 0.7] }
+parts.leg-left = { scale = [1, 0] }
+parts.leg-right = { scale = [1, 0] }
+parts.arm-left = { turn = -62 }
+parts.arm-right = { turn = -62 }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.64
+ease = "linear"
+parts.car = { turn = -1, move = [1, 0] }
+parts.wheel-rear = { turn = 360 }
+parts.wheel-front = { turn = 0 }
+parts.visor = {}
+parts.helmet = { turn = -3, move = [1, 17], scale = [0, 1] }
+parts.helmet-side = { turn = -3, move = [1, 17] }
+parts.smoke = { turn = 8, move = [-14, -6], scale = [1.45, 1.45] }
+body = { move = [1, 8], scale = [0.62, 0.85] }
+parts.head = { scale = [0.7, 0.7] }
+parts.leg-left = { scale = [1, 0] }
+parts.leg-right = { scale = [1, 0] }
+parts.arm-left = { turn = -62 }
+parts.arm-right = { turn = -62 }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.71
+ease = "in"
+parts.car = { turn = -4, move = [50, 0] }
+parts.wheel-rear = { turn = 360 }
+parts.wheel-front = { turn = 360 }
+parts.visor = {}
+parts.helmet = { turn = -9, move = [50, 17], scale = [0, 1] }
+parts.helmet-side = { turn = -9, move = [50, 17] }
+parts.smoke = { turn = 12, move = [-22, -14], scale = [1.6, 1.6] }
+body = { move = [50, 8], scale = [0.62, 0.85] }
+parts.head = { scale = [0.7, 0.7] }
+parts.leg-left = { scale = [1, 0] }
+parts.leg-right = { scale = [1, 0] }
+parts.arm-left = { turn = -62 }
+parts.arm-right = { turn = -62 }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.78
+ease = "out"
+parts.car = { move = [54, 0] }
+parts.wheel-rear = { turn = 360 }
+parts.wheel-front = { turn = 360 }
+parts.visor = {}
+parts.helmet = { move = [26, -30] }
+parts.helmet-side = { move = [26, -30], scale = [0, 1] }
+parts.smoke = { turn = 20, move = [-36, -44], scale = [0.5, 0.5] }
+parts.head = { scale = [0.96, 0.96] }
+parts.arm-left = { turn = 120 }
+parts.arm-right = { turn = -120 }
+parts.helmet-held = { scale = [0, 0] }
+body = { move = [26, -30] }
+
+[[scenes.poses]]
+at = 0.87
+ease = "in"
+parts.car = { move = [70, 0] }
+parts.wheel-rear = { turn = 360 }
+parts.wheel-front = { turn = 360 }
+parts.visor = { move = [0, -9], scale = [1, 0.3] }
+parts.helmet = { move = [0, -46] }
+parts.helmet-side = { move = [0, -46], scale = [0, 1] }
+parts.smoke = { scale = [0, 0] }
+parts.head = { scale = [1, 1] }
+parts.arm-left = { turn = 150, scale = [1, 1.35] }
+parts.arm-right = { turn = -150, scale = [1, 1.35] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.94
+parts.car = { move = [110, 0] }
+parts.wheel-rear = { turn = 360 }
+parts.wheel-front = { turn = 360 }
+parts.visor = {}
+parts.helmet = { move = [0, 58], scale = [0.6, 0.6] }
+parts.helmet-side = { move = [0, 58], scale = [0, 1] }
+parts.smoke = { scale = [0, 0] }
+parts.head = { scale = [1, 1] }
+parts.arm-left = { turn = -35 }
+parts.arm-right = { turn = 35 }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 1
+ease = "in"
+parts.car = { move = [160, 0] }
+parts.wheel-rear = { turn = 360 }
+parts.wheel-front = { turn = 360 }
+parts.visor = {}
+parts.helmet = { move = [-21.5, 46.7], scale = [0.4, 0.4] }
+parts.helmet-side = { move = [-21.5, 46.7], scale = [0, 1] }
+parts.smoke = { scale = [0, 0] }
+parts.head = { scale = [1, 1] }
+parts.helmet-held = { scale = [0, 0] }
+
+# Pit stop: old rear wheel off, fresh one on, go go go.
+[[scenes]]
+name = "pit-stop"
+when = "idle"
+seconds = 7.5
+props = ["car", "wheel-gun"]
+
+[[scenes.poses]]
+at = 0
+parts.helmet-held = { scale = [0, 0] }
+parts.car = { move = [-160, 0] }
+parts.wheel-rear = { turn = -360 }
+parts.wheel-front = { turn = -360 }
+parts.wheel-gun = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.16
+ease = "out"
+parts.car = { turn = 0, move = [62, 0] }
+parts.wheel-rear = {}
+parts.wheel-front = { turn = 0 }
+parts.wheel-gun = { scale = [0, 0] }
+body = { turn = 0 }
+parts.head = { turn = 4 }
+parts.arm-right = { turn = 0, scale = [1, 1] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.22
+parts.car = { turn = -2, move = [62, -3] }
+parts.wheel-rear = { move = [0, 3] }
+parts.wheel-front = { turn = 0 }
+parts.wheel-gun = { move = [0, 0] }
+body = { turn = 4 }
+parts.head = { turn = 6 }
+parts.arm-right = { turn = -20, scale = [1, 1.35] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.25
+parts.car = { turn = -2, move = [62, -3] }
+parts.wheel-rear = { turn = 20, move = [0, 3] }
+parts.wheel-front = { turn = 0 }
+parts.wheel-gun = { turn = 6, move = [2, -1] }
+body = { turn = 4 }
+parts.head = { turn = 6 }
+parts.arm-right = { turn = -20, scale = [1, 1.35] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.28
+parts.car = { turn = -2, move = [62, -3] }
+parts.wheel-rear = { turn = 0, move = [0, 3] }
+parts.wheel-front = { turn = 0 }
+parts.wheel-gun = { move = [0, 0] }
+body = { turn = 4 }
+parts.head = { turn = 6 }
+parts.arm-right = { turn = -20, scale = [1, 1.35] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.31
+parts.car = { turn = -2, move = [62, -3] }
+parts.wheel-rear = { turn = 20, move = [0, 3] }
+parts.wheel-front = { turn = 0 }
+parts.wheel-gun = { turn = 6, move = [2, -1] }
+body = { turn = 4 }
+parts.head = { turn = 6 }
+parts.arm-right = { turn = -20, scale = [1, 1.35] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.45
+ease = "in"
+parts.car = { turn = -2, move = [62, -3] }
+parts.wheel-rear = { turn = -360, move = [-150, 4], scale = [0, 0] }
+parts.wheel-front = { turn = 0 }
+parts.wheel-gun = { move = [5, -23] }
+body = { turn = -3 }
+parts.head = { turn = -8 }
+parts.arm-right = { turn = -60, scale = [1, 1] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.5
+parts.car = { turn = -2, move = [62, -3] }
+parts.wheel-rear = { turn = -360, move = [-150, 4], scale = [0, 0] }
+parts.wheel-front = { turn = 0 }
+parts.wheel-gun = { move = [5, -23] }
+body = { turn = -3 }
+parts.head = { turn = -8 }
+parts.arm-right = { turn = -60, scale = [1, 1] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.62
+ease = "out"
+parts.car = { turn = -2, move = [62, -3] }
+parts.wheel-rear = { move = [0, 3] }
+parts.wheel-front = { turn = 0 }
+parts.wheel-gun = { move = [5, -23] }
+body = { turn = -3 }
+parts.head = { turn = -8 }
+parts.arm-right = { turn = -60, scale = [1, 1] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.67
+parts.car = { turn = -2, move = [62, -3] }
+parts.wheel-rear = { move = [0, 3] }
+parts.wheel-front = { turn = 0 }
+parts.wheel-gun = { move = [0, 0] }
+body = { turn = 4 }
+parts.head = { turn = 6 }
+parts.arm-right = { turn = -20, scale = [1, 1.35] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.7
+parts.car = { turn = -2, move = [62, -3] }
+parts.wheel-rear = { turn = 20, move = [0, 3] }
+parts.wheel-front = { turn = 0 }
+parts.wheel-gun = { turn = 6, move = [2, -1] }
+body = { turn = 4 }
+parts.head = { turn = 6 }
+parts.arm-right = { turn = -20, scale = [1, 1.35] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.73
+parts.car = { turn = -2, move = [62, -3] }
+parts.wheel-rear = { turn = 0, move = [0, 3] }
+parts.wheel-front = { turn = 0 }
+parts.wheel-gun = { move = [0, 0] }
+body = { turn = 4 }
+parts.head = { turn = 6 }
+parts.arm-right = { turn = -20, scale = [1, 1.35] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.76
+parts.car = { turn = -2, move = [62, -3] }
+parts.wheel-rear = { turn = 20, move = [0, 3] }
+parts.wheel-front = { turn = 0 }
+parts.wheel-gun = { turn = 6, move = [2, -1] }
+body = { turn = 4 }
+parts.head = { turn = 6 }
+parts.arm-right = { turn = -20, scale = [1, 1.35] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.82
+ease = "out"
+parts.car = { turn = 0, move = [62, 0] }
+parts.wheel-rear = {}
+parts.wheel-front = { turn = 0 }
+parts.wheel-gun = { move = [0, -56] }
+body = { turn = 0 }
+parts.head = { turn = -5 }
+parts.arm-right = { turn = -140, scale = [1, 1] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 0.86
+parts.car = { turn = 0, move = [62, 0] }
+parts.wheel-rear = {}
+parts.wheel-front = { turn = 0 }
+parts.wheel-gun = { move = [0, -56] }
+body = { turn = 0 }
+parts.head = { turn = -5 }
+parts.arm-right = { turn = -140, scale = [1, 1] }
+parts.helmet-held = { scale = [0, 0] }
+
+[[scenes.poses]]
+at = 1
+ease = "in"
+parts.helmet-held = { scale = [0, 0] }
+parts.car = { move = [160, 0] }
+parts.wheel-rear = { turn = 360 }
+parts.wheel-front = { turn = 360 }
+parts.wheel-gun = { move = [0, -56], scale = [0, 0] }
+parts.arm-right = { turn = -60 }
