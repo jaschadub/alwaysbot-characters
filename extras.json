@@ -80,6 +80,57 @@
       ],
       "popularity": 0
     },
+    "kimma": {
+      "added": "2026-12-27",
+      "files": [
+        {
+          "name": "car.svg",
+          "bytes": 951,
+          "sha256": "06565859057f890385661494509e813012977104bf3e486254728210576e13c3"
+        },
+        {
+          "name": "helmet-side.svg",
+          "bytes": 1415,
+          "sha256": "f2f19daddb674fef555dcc33bd8a68b28e19235f2d359321e5b21e40fe33b267"
+        },
+        {
+          "name": "helmet.svg",
+          "bytes": 1462,
+          "sha256": "96af84b43da06489d1d3a55cb60e0d30834cae5b9fd30a82aa84d56341caa19f"
+        },
+        {
+          "name": "lines.toml",
+          "bytes": 323,
+          "sha256": "d6fb3bd1351be977c16df74ae2c9ec08db250f4fa52496f4dc994df22e2b6945"
+        },
+        {
+          "name": "props.toml",
+          "bytes": 18378,
+          "sha256": "1ac928a32dd90efc5ee37e3d12ab2b30ea0bd202abe2ece29fbb40ab2b4c1774"
+        },
+        {
+          "name": "smoke.svg",
+          "bytes": 461,
+          "sha256": "142c6b2110a3cde2983ac5e54f9b238515f047a14d47d5784a4ccadae477e116"
+        },
+        {
+          "name": "visor.svg",
+          "bytes": 411,
+          "sha256": "9d31830ab7cf8a448c7338377afeef75e7c3ae650f9aebcf6b2248367137a771"
+        },
+        {
+          "name": "wheel-gun.svg",
+          "bytes": 404,
+          "sha256": "5fb2fbdd1bc7196bda3ae81390296326319359e63be01534cbb75679dd6ec46a"
+        },
+        {
+          "name": "wheel.svg",
+          "bytes": 588,
+          "sha256": "58327bd9a60a0f94f8bd5692773766e2df4f1be579203f497fc17e933380de88"
+        }
+      ],
+      "popularity": 0
+    },
     "nib": {
       "added": "2026-12-15",
       "files": [

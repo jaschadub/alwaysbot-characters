@@ -208,6 +208,76 @@
       }
     },
     {
+      "id": "kimma",
+      "name": "KimmA",
+      "description": "A young race driver with a mop of curls who puts his helmet on, lights up the tires and lifts the trophy.",
+      "author": "Jascha Wanger (https://jascha.me)",
+      "license": "CC0-1.0",
+      "revision": "75000801199b",
+      "files": [
+        {
+          "name": "character.toml",
+          "bytes": 2764,
+          "sha256": "c5e550885f4873234ef8437dc909b8c0f9a7c0acb4a733e83236b0a41228c462"
+        },
+        {
+          "name": "arm.svg",
+          "bytes": 724,
+          "sha256": "063ed71eed3bcd0810f6408ed561d3f51c9bc7cd5281a78fecdd5a42c79390e3"
+        },
+        {
+          "name": "bottle.svg",
+          "bytes": 492,
+          "sha256": "32721b540255a3d0fd83ced237c37bec0c297d2c10b5a455d22f95ab4833e80b"
+        },
+        {
+          "name": "fizz.svg",
+          "bytes": 1420,
+          "sha256": "196eeff284aada373807c3e8f2427dd9bfa8a81106c69b00981ded5e118e2bc6"
+        },
+        {
+          "name": "head.svg",
+          "bytes": 2034,
+          "sha256": "6e154a74e2adcaeb64ac53b79cf327188e446db4a4fb257ee517231384fba5d3"
+        },
+        {
+          "name": "helmet-held.svg",
+          "bytes": 1489,
+          "sha256": "e3a5630bc7d711b146160c23d8d899393a295692c8d2564841a14d7d121bab59"
+        },
+        {
+          "name": "leg.svg",
+          "bytes": 617,
+          "sha256": "5f8f80f32766721d3012e84faf711a53cebb19dccb698bfb3171bc355b416e0d"
+        },
+        {
+          "name": "moves.toml",
+          "bytes": 9605,
+          "sha256": "191566aefbc6f27c11f7508ef6764bff7a51249c6852d736f80eacc3a486bcc9"
+        },
+        {
+          "name": "states.toml",
+          "bytes": 2180,
+          "sha256": "9b4362ae2b30445390aba92ddf81627bb109ffa4193c4ea5ef50284873d001b4"
+        },
+        {
+          "name": "torso.svg",
+          "bytes": 1423,
+          "sha256": "cc7a18f624f4d1b8639adfa1c494bd1b0ed6e259adf3f9c04d4f465d430bc884"
+        },
+        {
+          "name": "trophy.svg",
+          "bytes": 1115,
+          "sha256": "cf9b0c932edaeb2d4d06bd5591cadf06a98ab14d1702fe59cfe110240d15fadd"
+        }
+      ],
+      "preview": {
+        "name": "preview.png",
+        "bytes": 24416,
+        "sha256": "b80ba42b725c947b2260618e4b114b6526084b73477f4cd3e3887ebb96bb4dc4"
+      }
+    },
+    {
       "id": "nib",
       "name": "Nib",
       "description": "A honey-colored pocket hamster with enormous cheeks, tiny pink paws, and a dial-up-era dance habit.",
