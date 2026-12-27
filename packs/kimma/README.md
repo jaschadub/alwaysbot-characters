@@ -7,10 +7,10 @@ in simple flat shapes, inspired by young racers at the top of the sport. It is
 unofficial: no driver, team or sponsor made it, approved it or is linked to it.
 
 KimmA has two signature moves, `trophy` (he admires the champion's cup, then
-hoists it over his head in both hands) and `podium` (he shakes a bottle and
+holds it up high and pumps his fist) and `podium` (he shakes a bottle and
 sprays the fizz), and three scenes with props: `helmet` (helmet on, visor
-down, a nod and a wave), `burnout` (he hops into his little car and lights up
-the rear tires) and `pit-stop` (old wheel off, fresh one on). Ask for one with
+down, a nod and a wave), `burnout` (he hops into his little car, lights up
+the rear tires and shoots off) and `pit-stop` (old wheel off, fresh one on). Ask for one with
 `/move helmet` in the chat, or just ask KimmA to put his helmet on. He lifts
 the trophy when he is happy and sprays the fizz when he is excited, now and
 then; the scenes also play by themselves while you are away.
