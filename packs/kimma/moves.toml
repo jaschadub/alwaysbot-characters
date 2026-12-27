@@ -1,0 +1,260 @@
+# KimmA's own moves, read by AlwaysBot versions that have moves; older ones
+# load him without them. The helmet and the car are props, in props.toml.
+
+[traits]
+walk_speed = 1.3
+show_off = 1.3
+
+# Turns are degrees, clockwise for KimmA facing right: an arm that hangs
+# down swings forward with a negative turn. A part a pose leaves out is at
+# rest there, and every move starts and ends at rest. The trophy and the
+# bottle wait behind his head; his helmet is put away while he needs both
+# hands.
+
+# Champion: he admires the trophy, then hoists it over his head in both
+# hands and sways with it.
+[[moves]]
+name = "trophy"
+seconds = 5
+moods = ["happy"]
+
+[[moves.poses]]
+at = 0.08
+ease = "out"
+parts.arm-left = { turn = -42 }
+parts.arm-right = { turn = 42 }
+parts.helmet-held = { scale = [0, 0] }
+parts.trophy = { move = [0, 24] }
+
+[[moves.poses]]
+at = 0.16
+parts.arm-left = { turn = -42 }
+parts.arm-right = { turn = 42 }
+parts.helmet-held = { scale = [0, 0] }
+parts.trophy = { turn = 0, move = [0, 44], scale = [1.1, 1.1] }
+parts.head = { turn = 5, move = [0, 1] }
+
+[[moves.poses]]
+at = 0.28
+parts.arm-left = { turn = -42 }
+parts.arm-right = { turn = 42 }
+parts.helmet-held = { scale = [0, 0] }
+parts.trophy = { turn = 0, move = [0, 44], scale = [1.1, 1.1] }
+parts.head = { turn = 5, move = [0, 1] }
+
+[[moves.poses]]
+at = 0.32
+ease = "in"
+body = { move = [0, 3], scale = [1.05, 0.93] }
+parts.arm-left = { turn = -42 }
+parts.arm-right = { turn = 42 }
+parts.helmet-held = { scale = [0, 0] }
+parts.trophy = { turn = 0, move = [0, 38], scale = [1, 1] }
+
+[[moves.poses]]
+at = 0.4
+ease = "out"
+body = { move = [0, -14] }
+parts.arm-left = { turn = 177, move = [4.5, -22], scale = [1, 2] }
+parts.arm-right = { turn = -177, move = [-4.5, -22], scale = [1, 2] }
+parts.helmet-held = { scale = [0, 0] }
+parts.trophy = { turn = 0, move = [0, -52], scale = [1.5, 1.5] }
+parts.head = { turn = 0 }
+
+[[moves.poses]]
+at = 0.46
+ease = "in"
+body = { move = [0, 0] }
+parts.arm-left = { turn = 177, move = [4.5, -22], scale = [1, 2] }
+parts.arm-right = { turn = -177, move = [-4.5, -22], scale = [1, 2] }
+parts.helmet-held = { scale = [0, 0] }
+parts.trophy = { turn = 0, move = [0, -52], scale = [1.5, 1.5] }
+parts.head = { turn = 0 }
+
+[[moves.poses]]
+at = 0.54
+body = { turn = -4 }
+parts.arm-left = { turn = 177, move = [4.5, -22], scale = [1, 2] }
+parts.arm-right = { turn = -177, move = [-4.5, -22], scale = [1, 2] }
+parts.helmet-held = { scale = [0, 0] }
+parts.trophy = { turn = -5, move = [0, -52], scale = [1.5, 1.5] }
+parts.head = { turn = -4 }
+
+[[moves.poses]]
+at = 0.62
+body = { turn = 4 }
+parts.arm-left = { turn = 177, move = [4.5, -22], scale = [1, 2] }
+parts.arm-right = { turn = -177, move = [-4.5, -22], scale = [1, 2] }
+parts.helmet-held = { scale = [0, 0] }
+parts.trophy = { turn = 5, move = [0, -52], scale = [1.5, 1.5] }
+parts.head = { turn = 4 }
+
+[[moves.poses]]
+at = 0.7
+body = { turn = -4 }
+parts.arm-left = { turn = 177, move = [4.5, -22], scale = [1, 2] }
+parts.arm-right = { turn = -177, move = [-4.5, -22], scale = [1, 2] }
+parts.helmet-held = { scale = [0, 0] }
+parts.trophy = { turn = -5, move = [0, -52], scale = [1.5, 1.5] }
+parts.head = { turn = -4 }
+
+[[moves.poses]]
+at = 0.76
+body = { turn = 4 }
+parts.arm-left = { turn = 177, move = [4.5, -22], scale = [1, 2] }
+parts.arm-right = { turn = -177, move = [-4.5, -22], scale = [1, 2] }
+parts.helmet-held = { scale = [0, 0] }
+parts.trophy = { turn = 5, move = [0, -52], scale = [1.5, 1.5] }
+parts.head = { turn = 4 }
+
+[[moves.poses]]
+at = 0.82
+ease = "out"
+body = { move = [0, -10] }
+parts.arm-left = { turn = 177, move = [4.5, -22], scale = [1, 2] }
+parts.arm-right = { turn = -177, move = [-4.5, -22], scale = [1, 2] }
+parts.helmet-held = { scale = [0, 0] }
+parts.trophy = { turn = 0, move = [0, -54], scale = [1.5, 1.5] }
+parts.head = { turn = 0 }
+
+[[moves.poses]]
+at = 0.88
+ease = "in"
+parts.arm-left = { turn = 177, move = [4.5, -22], scale = [1, 2] }
+parts.arm-right = { turn = -177, move = [-4.5, -22], scale = [1, 2] }
+parts.helmet-held = { scale = [0, 0] }
+parts.trophy = { turn = 0, move = [0, -52], scale = [1.5, 1.5] }
+parts.head = { turn = 0 }
+
+[[moves.poses]]
+at = 0.95
+ease = "in"
+parts.helmet-held = { scale = [0, 0] }
+parts.trophy = { move = [0, -6] }
+parts.arm-left = { turn = 120 }
+parts.arm-right = { turn = -120 }
+
+# On the podium: shake the bottle, then spray the fizz.
+[[moves]]
+name = "podium"
+seconds = 4
+moods = ["excited"]
+
+[[moves.poses]]
+at = 0.12
+ease = "out"
+body = { turn = 0 }
+parts.arm-right = { turn = -105, scale = [1, 1.2] }
+parts.arm-left = { turn = 20 }
+parts.bottle = { turn = 35, move = [50.137, 13.925] }
+parts.helmet-held = { scale = [0, 0] }
+parts.fizz = { scale = [0.05, 0.05] }
+parts.head = { turn = 3 }
+
+[[moves.poses]]
+at = 0.18
+body = { turn = 2 }
+parts.arm-right = { turn = -120, scale = [1, 1.2] }
+parts.arm-left = { turn = 20 }
+parts.bottle = { turn = 43, move = [47.02, 6.4] }
+parts.helmet-held = { scale = [0, 0] }
+parts.fizz = { scale = [0.05, 0.05] }
+parts.head = { turn = 3 }
+
+[[moves.poses]]
+at = 0.24
+body = { turn = -2 }
+parts.arm-right = { turn = -100, scale = [1, 1.2] }
+parts.arm-left = { turn = 20 }
+parts.bottle = { turn = 27, move = [50.726, 16.582] }
+parts.helmet-held = { scale = [0, 0] }
+parts.fizz = { scale = [0.05, 0.05] }
+parts.head = { turn = 3 }
+
+[[moves.poses]]
+at = 0.3
+body = { turn = 2 }
+parts.arm-right = { turn = -120, scale = [1, 1.2] }
+parts.arm-left = { turn = 20 }
+parts.bottle = { turn = 43, move = [47.02, 6.4] }
+parts.helmet-held = { scale = [0, 0] }
+parts.fizz = { scale = [0.05, 0.05] }
+parts.head = { turn = 3 }
+
+[[moves.poses]]
+at = 0.36
+body = { turn = -2 }
+parts.arm-right = { turn = -100, scale = [1, 1.2] }
+parts.arm-left = { turn = 20 }
+parts.bottle = { turn = 27, move = [50.726, 16.582] }
+parts.helmet-held = { scale = [0, 0] }
+parts.fizz = { scale = [0.05, 0.05] }
+parts.head = { turn = 3 }
+
+[[moves.poses]]
+at = 0.44
+ease = "out"
+body = { turn = -3 }
+parts.arm-right = { turn = -120, scale = [1, 1.2] }
+parts.arm-left = { turn = 35 }
+parts.bottle = { turn = 35, move = [47.02, 6.4] }
+parts.helmet-held = { scale = [0, 0] }
+parts.fizz = { turn = 35, move = [60, -17.44], scale = [1.5, 1.5] }
+parts.head = { turn = -4 }
+
+[[moves.poses]]
+at = 0.52
+body = { turn = -4 }
+parts.arm-right = { turn = -114, scale = [1, 1.2] }
+parts.arm-left = { turn = 35 }
+parts.bottle = { turn = 43, move = [48.503, 9.31] }
+parts.helmet-held = { scale = [0, 0] }
+parts.fizz = { turn = 43, move = [60, -12.511], scale = [1.8, 1.8] }
+parts.head = { turn = -4 }
+
+[[moves.poses]]
+at = 0.6
+body = { turn = -2 }
+parts.arm-right = { turn = -126, scale = [1, 1.2] }
+parts.arm-left = { turn = 35 }
+parts.bottle = { turn = 29, move = [45.241, 3.661] }
+parts.helmet-held = { scale = [0, 0] }
+parts.fizz = { turn = 29, move = [56.392, -21.455], scale = [1.6, 1.6] }
+parts.head = { turn = -4 }
+
+[[moves.poses]]
+at = 0.68
+body = { turn = -4 }
+parts.arm-right = { turn = -114, scale = [1, 1.2] }
+parts.arm-left = { turn = 35 }
+parts.bottle = { turn = 43, move = [48.503, 9.31] }
+parts.helmet-held = { scale = [0, 0] }
+parts.fizz = { turn = 43, move = [60, -12.511], scale = [1.9, 1.9] }
+parts.head = { turn = -4 }
+
+[[moves.poses]]
+at = 0.76
+body = { turn = -2 }
+parts.arm-right = { turn = -126, scale = [1, 1.2] }
+parts.arm-left = { turn = 35 }
+parts.bottle = { turn = 29, move = [45.241, 3.661] }
+parts.helmet-held = { scale = [0, 0] }
+parts.fizz = { turn = 29, move = [56.392, -21.455], scale = [1.5, 1.5] }
+parts.head = { turn = -4 }
+
+[[moves.poses]]
+at = 0.84
+ease = "in"
+body = { turn = 0 }
+parts.arm-right = { turn = -118, scale = [1, 1.2] }
+parts.arm-left = { turn = 35 }
+parts.bottle = { turn = 35, move = [47.548, 7.352] }
+parts.helmet-held = { scale = [0, 0] }
+parts.fizz = { turn = 35, move = [60, -16.488], scale = [0.3, 0.3] }
+parts.head = { turn = -4 }
+
+[[moves.poses]]
+at = 0.92
+ease = "in"
+parts.helmet-held = { scale = [0, 0] }
+parts.arm-right = { turn = -90 }
