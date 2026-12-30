@@ -146,7 +146,7 @@
       <a href="https://github.com/jaschadub/alwaysbot-characters" target="_blank" rel="noopener">Store on GitHub</a>
       <a href="https://github.com/jaschadub/alwaysbot-characters/security/advisories/new" target="_blank" rel="noopener">Report a problem privately</a>
     </nav>
-    <p>Each character has its own open license and credit, shown on its card. Store and gallery
+    <p>Each character has its own open license and credit, on its card (the info icon says who made it). Store and gallery
       © <a href="https://jascha.me" target="_blank" rel="noopener">Jascha Wanger</a> and AlwaysBot contributors, Apache 2.0. No trackers, no cookies.</p>
   </footer>
 
@@ -173,6 +173,15 @@
         <button type="button" class="copy">copy</button>
       </div>
     </li>
+  </template>
+
+  <template id="credit">
+    <span class="credit">
+      <button type="button" class="credit__icon" aria-expanded="false">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M10 9.2v4.6M10 6.2v.1"/></svg>
+      </button>
+      <span class="credit__note"><span></span></span>
+    </span>
   </template>
 </body>
 </html>
