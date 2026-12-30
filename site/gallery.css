@@ -374,7 +374,45 @@ h1 {
 .card__name { font-size: 1.4rem; line-height: 1.1; }
 .card__about { margin: 6px 0 8px; color: var(--dim); font-size: 0.95rem; line-height: 1.5; flex: 1; }
 .card__meta { margin: 0 0 12px; font-size: 0.72rem; color: var(--dim); line-height: 1.6; }
-.card__meta b { color: var(--text); font-weight: 700; }
+.card__meta { position: relative; }
+.credit__icon {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin: 0 -3px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--dim);
+  vertical-align: middle;
+  cursor: help;
+}
+.credit__icon:hover, .is-open .credit__icon { color: var(--cyan); }
+.credit__icon svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+/* As wide as the card allows, so it never runs off a phone's screen. The
+   padding lets the pointer cross from the icon to the link in the note. */
+.credit__note {
+  position: absolute;
+  left: 0;
+  bottom: calc(100% - 2px);
+  z-index: 2;
+  max-width: 100%;
+  padding-bottom: 6px;
+  visibility: hidden;
+}
+.is-open .credit__note { visibility: visible; }
+.credit__note > span {
+  display: block;
+  padding: 7px 11px;
+  background: var(--text);
+  color: var(--bg);
+  border-radius: 9px;
+  box-shadow: var(--shadow);
+  overflow-wrap: anywhere;
+}
+.credit__note a { color: inherit; }
 .license {
   display: inline-block;
   padding: 0 7px;

@@ -90,6 +90,52 @@
     return Math.max(1, Math.ceil(bytes / 1024)) + " KB";
   }
 
+  // Who drew it, behind an info icon: shown on hover, on keyboard focus and
+  // on tap. Web addresses in the credit become links.
+  function credit(item, id) {
+    var node = document.getElementById("credit").content.firstElementChild.cloneNode(true);
+    var button = node.querySelector("button");
+    var note = node.querySelector(".credit__note");
+    note.id = "credit-" + id;
+    button.setAttribute("aria-label", "Who made " + item.name);
+    button.setAttribute("aria-controls", note.id);
+
+    var text = note.firstElementChild;
+    text.append("by ");
+    String(item.author || "").split(/(https:\/\/[^\s(),]+)/).forEach(function (part, i) {
+      if (i % 2 === 0) { text.append(part); return; }
+      var link = document.createElement("a");
+      link.href = part;
+      link.target = "_blank";
+      link.rel = "noopener nofollow";
+      link.textContent = part;
+      text.append(link);
+    });
+
+    function show(open) {
+      node.classList.toggle("is-open", open);
+      button.setAttribute("aria-expanded", String(open));
+    }
+    node.addEventListener("pointerenter", function (e) {
+      if (e.pointerType === "mouse") show(true);
+    });
+    node.addEventListener("pointerleave", function (e) {
+      if (e.pointerType === "mouse" && !node.contains(document.activeElement)) show(false);
+    });
+    node.addEventListener("focusin", function () { show(true); });
+    node.addEventListener("focusout", function (e) {
+      if (!node.contains(e.relatedTarget)) show(false);
+    });
+    button.addEventListener("click", function () { show(true); });
+    document.addEventListener("pointerdown", function (e) {
+      if (!node.contains(e.target)) show(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") show(false);
+    });
+    return node;
+  }
+
   function card(item, builtIn) {
     var node = document.getElementById("card").content.firstElementChild.cloneNode(true);
     if (builtIn) node.classList.add("card--built-in");
@@ -118,10 +164,7 @@
     node.querySelector(".card__about").textContent = item.description || "";
 
     var meta = node.querySelector(".card__meta");
-    meta.append("by ");
-    var who = document.createElement("b");
-    who.textContent = item.author;
-    meta.append(who, " · ");
+    meta.append(credit(item, (builtIn ? "built-in-" : "") + item.id));
     var license = document.createElement("span");
     license.className = "license";
     license.textContent = item.license;
