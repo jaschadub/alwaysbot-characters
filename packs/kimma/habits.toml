@@ -1,0 +1,52 @@
+# KimmA's habits, read by AlwaysBot versions that have them; older ones load
+# him without them.
+
+# His eyes stay open while he is happy or drowsy; he still blinks and sleeps.
+open_eyes = true
+
+# Helmet on before a big stunt (helicopter backpack, cannon, zip line,
+# balloon, rope), up from his hand and over the curls with the visor up. The
+# one he carries is put away meanwhile.
+[stunts]
+seconds = 1.3
+hide = ["helmet-held"]
+
+[[stunts.wear]]
+name = "helmet-on"
+image = "helmet-open.svg"
+part = "head"
+x = -2
+y = -5
+width = 68
+height = 64
+pivot = [34, 60]
+
+[[stunts.poses]]
+at = 0
+parts.helmet-on = { move = [-21.5, 46.7], scale = [0.4, 0.4] }
+
+[[stunts.poses]]
+at = 0.24
+ease = "out"
+parts.helmet-on = { move = [0, 58], scale = [0.6, 0.6] }
+parts.arm-left = { turn = -35 }
+parts.arm-right = { turn = 35 }
+
+[[stunts.poses]]
+at = 0.62
+parts.helmet-on = { move = [0, -46] }
+parts.arm-left = { turn = 150, scale = [1, 1.35] }
+parts.arm-right = { turn = -150, scale = [1, 1.35] }
+
+[[stunts.poses]]
+at = 0.84
+ease = "in"
+parts.arm-left = { turn = 150, scale = [1, 1.35] }
+parts.arm-right = { turn = -150, scale = [1, 1.35] }
+
+[[stunts.poses]]
+at = 0.91
+ease = "out"
+body = { scale = [1.04, 0.96] }
+parts.arm-left = { turn = 110 }
+parts.arm-right = { turn = -110 }

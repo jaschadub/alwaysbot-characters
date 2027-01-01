@@ -15,6 +15,9 @@ the rear tires and shoots off) and `pit-stop` (old wheel off, fresh one on). Ask
 the trophy when he is happy and sprays the fizz when he is excited, now and
 then; the scenes also play by themselves while you are away.
 
+Before a big stunt, such as the helicopter backpack, the cannon or the zip
+line, he puts his helmet on, and takes it off once he is back on his feet.
+
 While the bot listens, KimmA holds a hand to his ear, as on team radio; while
 it speaks he talks with his free hand; while it works he taps his chest and
 works the throttle with his foot.
@@ -22,5 +25,6 @@ works the throttle with his foot.
 Drawn by Jascha Wanger (https://jascha.me). Released under CC0 1.0: no
 rights reserved.
 
-His moves are in `moves.toml` and his scenes in `props.toml`; an older
+His moves are in `moves.toml`, his scenes in `props.toml` and his helmet for
+stunts in `habits.toml`; an older
 AlwaysBot shows KimmA without them.
