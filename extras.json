@@ -129,6 +129,18 @@
           "sha256": "58327bd9a60a0f94f8bd5692773766e2df4f1be579203f497fc17e933380de88"
         }
       ],
+      "habit_files": [
+        {
+          "name": "habits.toml",
+          "bytes": 1261,
+          "sha256": "567e72a90a7382a6bb2204b74b2da361e137fc0274b7ccfa223848ab52c990ea"
+        },
+        {
+          "name": "helmet-open.svg",
+          "bytes": 1858,
+          "sha256": "b6f47c01d3bb5c076e889e1cf0a6af67a46f8638e74ac1efd394801f0642990e"
+        }
+      ],
       "popularity": 0
     },
     "nib": {

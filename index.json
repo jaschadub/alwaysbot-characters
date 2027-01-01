@@ -213,12 +213,12 @@
       "description": "A young race driver with a mop of curls who puts his helmet on, lights up the tires and lifts the trophy.",
       "author": "Jascha Wanger (https://jascha.me)",
       "license": "CC0-1.0",
-      "revision": "75000801199b",
+      "revision": "d315b01f4c3b",
       "files": [
         {
           "name": "character.toml",
-          "bytes": 2764,
-          "sha256": "c5e550885f4873234ef8437dc909b8c0f9a7c0acb4a733e83236b0a41228c462"
+          "bytes": 2759,
+          "sha256": "78987932745c7d48019dea334601ad0dda8124eacaf208bd6d2f4e40480c0832"
         },
         {
           "name": "arm.svg",
