@@ -29,7 +29,8 @@ request that adds one folder under `packs/`.
    it starts one of its moves, optional), `states.toml` (its looks while
    listening, speaking and working, and floating; required), `sheet.toml`
    (the style of its Info Sheet, optional), `props.toml` (props and the
-   short scenes it plays with them, optional) with the pictures it names,
+   short scenes it plays with them, optional) and `habits.toml` (eyes that
+   stay open, a helmet for big stunts; optional) with the pictures they name,
    `README.md`,
    `LICENSE` and
    `preview.png` may be in the folder.
